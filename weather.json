@@ -1,7 +1,7 @@
 {
  "week": 14,
- "updated": "2026-12-08T15:49:21.441049+00:00",
- "updated_label": "Tue 12/08, 10:49 AM ET",
+ "updated": "2026-12-08T15:56:48.519398+00:00",
+ "updated_label": "Tue 12/08, 10:56 AM ET",
  "floors": {
   "wind": 12,
   "rain": 40,
@@ -1383,6 +1383,11 @@
      "icon": "\u2195",
      "head": "Field direction",
      "text": "The wind runs along the field, so deep throws and kicks into it are the hardest. The side facing it changes every quarter."
+    },
+    {
+     "icon": "\ud83c\udfdf\ufe0f",
+     "head": "Stadium",
+     "text": "Go lighter on the wind notes above here. The canopy may keep part of this wind off the field, and kicking in 12+ mph recorded wind has held at a normal rate since 2016. Trim the wind downgrades rather than dropping them, since that is a lean from a small sample."
     },
     {
      "icon": "\ud83c\udf27\ufe0f",
