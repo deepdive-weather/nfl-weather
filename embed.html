@@ -232,6 +232,7 @@ function render(D){
    h.push('</div>');
    if(g.field_note)h.push('<p class="fnote">'+esc(g.field_note)+'</p>');
    if(g.kick_note)h.push('<p class="fnote">'+esc(g.kick_note)+'</p>');
+   if(g.venue_note)h.push('<p class="fnote">'+esc(g.venue_note)+'</p>');
   } else if(g.hourly&&g.hourly.length){
    var mx=Math.max(F.wind+6,Math.max.apply(null,g.hourly.map(function(x){return x.wind||0})))*1.1,peak=-1,pv=-1;
    g.hourly.forEach(function(x,i){if((x.wind||0)>pv){pv=x.wind||0;peak=i}});

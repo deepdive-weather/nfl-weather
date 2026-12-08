@@ -1,7 +1,7 @@
 {
  "week": 14,
- "updated": "2026-12-08T15:45:03.272988+00:00",
- "updated_label": "Tue 12/08, 10:45 AM ET",
+ "updated": "2026-12-08T15:49:21.441049+00:00",
+ "updated_label": "Tue 12/08, 10:49 AM ET",
  "floors": {
   "wind": 12,
   "rain": 40,
@@ -139,6 +139,7 @@
    "field_bearing": 162,
    "field_note": "The field runs SSE to NNW.",
    "kick_note": "Kickers: The hard end to kick toward here is the open north end, by the lighthouse. Kickoffs reach the end zone for a touchback 40 percent of the time going north and 48 percent going south.",
+   "venue_note": null,
    "hourly": [
     {
      "t": "2026-12-11T01:15:00+00:00",
@@ -329,6 +330,7 @@
    "field_bearing": 119,
    "field_note": "The field runs ESE to WNW. The wind blows across the field, which pushes the ball sideways on deep throws and kicks.",
    "kick_note": null,
+   "venue_note": null,
    "hourly": [
     {
      "t": "2026-12-13T18:00:00+00:00",
@@ -518,6 +520,7 @@
    "field_bearing": 110,
    "field_note": "The field runs ESE to WNW.",
    "kick_note": null,
+   "venue_note": null,
    "hourly": [
     {
      "t": "2026-12-13T18:00:00+00:00",
@@ -711,6 +714,7 @@
    "field_bearing": 166,
    "field_note": "The field runs SSE to NNW.",
    "kick_note": null,
+   "venue_note": null,
    "hourly": [
     {
      "t": "2026-12-13T18:00:00+00:00",
@@ -904,6 +908,7 @@
    "field_bearing": 140,
    "field_note": "The field runs SE to NW.",
    "kick_note": null,
+   "venue_note": null,
    "hourly": [
     {
      "t": "2026-12-13T18:00:00+00:00",
@@ -1100,6 +1105,7 @@
    "field_bearing": 56,
    "field_note": "The field runs NE to SW. With the wind blowing along the field, one offense has it at its back and the other throws and kicks into it, and they swap every quarter.",
    "kick_note": "Kickers: About 10 mph of crosswind in the 1st quarter. Wind across the field costs field goals more than wind down it, so long kicks are riskier here.",
+   "venue_note": null,
    "hourly": [
     {
      "t": "2026-12-13T18:00:00+00:00",
@@ -1311,6 +1317,7 @@
    "field_bearing": 122,
    "field_note": "The field runs ESE to WNW. With the wind blowing along the field, one offense has it at its back and the other throws and kicks into it, and they swap every quarter.",
    "kick_note": null,
+   "venue_note": "Since 2016 a canopy has covered the seats here, and it may keep some of this wind off the field. Since then, kickers have made field goals at their normal rate when 12 mph or more was recorded, after running about 5 points below normal before the canopy. That is a lean from a small sample, not proven.",
    "hourly": [
     {
      "t": "2026-12-13T18:00:00+00:00",
@@ -1519,6 +1526,7 @@
    "field_bearing": 171,
    "field_note": "The field runs S to N.",
    "kick_note": null,
+   "venue_note": null,
    "hourly": [
     {
      "t": "2026-12-13T18:00:00+00:00",
@@ -1713,6 +1721,7 @@
    "field_bearing": 0,
    "field_note": "The field runs N to S.",
    "kick_note": null,
+   "venue_note": null,
    "hourly": [
     {
      "t": "2026-12-13T21:25:00+00:00",
@@ -1902,6 +1911,7 @@
    "field_bearing": 152,
    "field_note": "The field runs SSE to NNW.",
    "kick_note": null,
+   "venue_note": null,
    "hourly": [
     {
      "t": "2026-12-13T21:25:00+00:00",
@@ -2097,6 +2107,7 @@
    "field_bearing": 141,
    "field_note": "The field runs SE to NW.",
    "kick_note": null,
+   "venue_note": null,
    "hourly": [
     {
      "t": "2026-12-13T18:00:00+00:00",
@@ -2286,6 +2297,7 @@
    "field_bearing": 0,
    "field_note": "The field runs N to S.",
    "kick_note": null,
+   "venue_note": null,
    "hourly": [
     {
      "t": "2026-12-14T01:20:00+00:00",
@@ -2481,6 +2493,7 @@
    "field_bearing": 16,
    "field_note": "The field runs NNE to SSW. With the wind blowing along the field, one offense has it at its back and the other throws and kicks into it, and they swap every quarter.",
    "kick_note": null,
+   "venue_note": null,
    "hourly": [
     {
      "t": "2026-12-15T01:15:00+00:00",
