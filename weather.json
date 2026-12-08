@@ -1,7 +1,7 @@
 {
  "week": 14,
- "updated": "2026-12-08T11:42:58.910380+00:00",
- "updated_label": "Tue 12/08, 6:42 AM ET",
+ "updated": "2026-12-08T11:55:03.985858+00:00",
+ "updated_label": "Tue 12/08, 6:55 AM ET",
  "floors": {
   "wind": 12,
   "rain": 40,
@@ -1770,7 +1770,7 @@
    "open_sides": false,
    "wind": 4,
    "wind_hi": 4,
-   "gust": 8,
+   "gust": 9,
    "gust_max": 9,
    "dir": "NNW",
    "temp": 57,
@@ -1867,7 +1867,7 @@
      "sources": 4,
      "wind": 4,
      "wind_hi": 4,
-     "gust": 8,
+     "gust": 9,
      "dir": "NW",
      "dir_deg": 322,
      "temp": 57,
@@ -1908,7 +1908,7 @@
     {
      "t": "2026-12-13T23:25:00+00:00",
      "wind": 4,
-     "gust": 8,
+     "gust": 9,
      "rain": 0,
      "temp": 57,
      "sources": 4,
@@ -1917,7 +1917,7 @@
     {
      "t": "2026-12-14T00:25:00+00:00",
      "wind": 4,
-     "gust": 8,
+     "gust": 9,
      "rain": 0,
      "temp": 56,
      "sources": 4,
