@@ -1,0 +1,280 @@
+<div id="ddwx">Loading this week's game weather...</div>
+<style>
+#ddwx{--bg:#ffffff;--card:#f6f6f4;--ink:#191919;--ink2:#666666;--line:#e2e2df;--bar:#257de0;
+ --flag:#8a4b00;--flagbg:#fff1dc;font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+ color:var(--ink);background:var(--bg);max-width:760px;margin:0 auto;padding:20px 16px 32px}
+@media (prefers-color-scheme:dark){#ddwx{--bg:#191919;--card:#232323;--ink:#efefef;--ink2:#9c9c9c;
+ --line:#383838;--bar:#338ced;--flag:#ffc46b;--flagbg:#3a2a12}}
+#ddwx h1{font-size:24px;margin:0 0 4px;letter-spacing:-.01em}
+#ddwx .sub{color:var(--ink2);margin:0 0 18px;font-size:14px}
+#ddwx .card{background:var(--card);border-radius:12px;padding:14px 16px;margin:0 0 12px}
+#ddwx .top{display:flex;justify-content:space-between;gap:12px;align-items:baseline;flex-wrap:wrap}
+#ddwx .game{font-weight:650;font-size:16px}
+#ddwx .when{color:var(--ink2);font-size:13px}
+#ddwx .chips{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 4px}
+#ddwx .chip{display:inline-flex;align-items:center;gap:6px;font-size:15px;font-weight:700;padding:6px 14px 6px 10px;
+ border-radius:999px;color:#fff;background:var(--flag);box-shadow:0 1px 2px rgba(0,0,0,.18)}
+#ddwx .chip b{font-weight:800}
+#ddwx .chip .em{font-size:18px;line-height:1}
+#ddwx .chip.wind{background:#0f766e}
+#ddwx .chip.rain{background:#1d4ed8}
+#ddwx .chip.snow{background:#4f46e5}
+#ddwx .chip.heat{background:#c2410c}
+#ddwx .chip.cold{background:#0e7490}
+#ddwx .chip.calm{color:var(--ink2);background:transparent;border:1px solid var(--line);box-shadow:none;font-weight:600;font-size:14px}
+#ddwx .nums{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:12px 0 6px}
+#ddwx .num b{display:block;font-size:22px;font-weight:650;line-height:1.1}
+#ddwx .num span{font-size:12px;color:var(--ink2)}
+#ddwx .meta{font-size:13px;color:var(--ink2);margin:6px 0 0}
+#ddwx .hours{display:flex;gap:10px;align-items:flex-end;height:96px;margin:14px 0 4px;position:relative;
+ border-bottom:1px solid var(--line)}
+#ddwx .floor{position:absolute;left:0;right:0;border-top:1px dashed var(--ink2);opacity:.55}
+#ddwx .floor i{position:absolute;right:0;top:-16px;font-size:11px;color:var(--ink2);font-style:normal}
+#ddwx .hr{flex:1;height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;
+ position:relative;cursor:default;outline:none}
+#ddwx .hr .b{width:28px;max-width:60%;background:var(--bar);border-radius:4px 4px 0 0;min-height:2px}
+#ddwx .hr .v{font-size:11px;color:var(--ink2);margin-bottom:2px}
+#ddwx .hlab{display:flex;gap:10px}
+#ddwx .hlab span{flex:1;text-align:center;font-size:11px;color:var(--ink2)}
+#ddwx .tip{display:none;position:absolute;bottom:100%;left:50%;transform:translateX(-50%);z-index:2;
+ background:var(--ink);color:var(--bg);font-size:12px;padding:6px 8px;border-radius:6px;white-space:nowrap}
+#ddwx .hr:hover .tip,#ddwx .hr:focus .tip{display:block}
+#ddwx .qs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:14px 0 6px}
+#ddwx .pic{position:relative;aspect-ratio:1/1;border-radius:8px;overflow:hidden;background:#4a4a4a center/cover no-repeat}
+#ddwx .pic svg{position:absolute;inset:0;width:100%;height:100%}
+#ddwx .pic .sh{fill:none;stroke:#000;stroke-opacity:.55;stroke-width:3.4;stroke-linecap:round;stroke-linejoin:round}
+#ddwx .pic .ar{fill:none;stroke:#fff;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+#ddwx .pic .n text{fill:#fff;font-size:9px;font-weight:700;text-anchor:middle;paint-order:stroke;stroke:#000;stroke-opacity:.6;stroke-width:1.5px}
+#ddwx .pic .n path{fill:none;stroke:#fff;stroke-width:1.5;stroke-linecap:round}
+#ddwx .qh{margin:6px 0 0;font-size:13px;line-height:1.25}
+#ddwx .qh span{display:block;color:var(--ink2);font-size:11px}
+#ddwx .qw{margin:3px 0 0;font-size:12px;font-weight:600}
+#ddwx .qt{margin:2px 0 0;font-size:12px;color:var(--ink2);line-height:1.35}
+#ddwx .qf{margin:3px 0 0;font-size:12px;font-weight:600;line-height:1.3;color:#0f766e}
+#ddwx .qf.cross{color:#7c3aed}
+#ddwx .qf.light{color:var(--ink2);font-weight:400}
+#ddwx .qf span{font-size:13px}
+#ddwx .fnote{margin:4px 0 0;font-size:13px}
+#ddwx .mv{margin:12px 0 0;padding:10px 12px;background:var(--bg);border:1px solid var(--line);border-radius:8px}
+#ddwx .mvh{margin:0 0 6px;font-size:13px;font-weight:700}
+#ddwx .mvs{display:flex;gap:6px;align-items:flex-end}
+#ddwx .mvc{flex:1;max-width:72px;text-align:center;font-size:12px}
+#ddwx .mvb{position:relative;height:46px;margin:0 auto 3px;width:18px}
+#ddwx .mvb .bar{position:absolute;left:0;right:0;bottom:0;background:#94a3b8;border-radius:4px 4px 0 0}
+#ddwx .mvb .bar.hi{background:#0f766e}
+#ddwx .mvb .ln{position:absolute;left:-8px;right:-8px;border-top:2px dashed #0f766e;opacity:.55}
+#ddwx .mvc b{display:block;font-size:13px}
+#ddwx .mvc b.hi{color:#0f766e}
+#ddwx .mvc span{display:block;color:var(--ink2)}
+#ddwx .mvc span.wet{color:#1d4ed8;font-weight:600}
+#ddwx .mvc em{display:block;font-style:normal;color:var(--ink2);font-size:11px}
+#ddwx .mvc.now em{color:var(--ink);font-weight:700}
+#ddwx .mvk{margin:4px 0 0;font-size:11px;color:var(--ink2)}
+#ddwx .pn{margin:12px 0 0;padding:10px 12px;border-radius:8px;background:#fefce8;border:1px solid #fde68a}
+#ddwx .pnh{margin:0 0 4px;font-size:13px;font-weight:700}
+#ddwx .pni{display:flex;gap:8px;margin:5px 0 0;font-size:13px;line-height:1.4}
+#ddwx .pne{flex:0 0 18px;text-align:center}
+#ddwx .sl{margin:0 0 16px;padding:12px 14px;border-radius:12px;background:var(--card)}
+#ddwx .slh{margin:0;font-size:16px;font-weight:700}
+#ddwx .slu{margin:2px 0 4px;font-size:12px;color:var(--ink2)}
+#ddwx .slg{margin:12px 0 4px;font-size:14px;font-weight:700}
+#ddwx .slg span{font-weight:400;color:var(--ink2);font-size:12px}
+#ddwx .slw{overflow-x:auto}
+#ddwx .slt{width:100%;border-collapse:collapse;font-size:13px;white-space:nowrap}
+#ddwx .slt th{text-align:left;font-size:11px;font-weight:600;color:var(--ink2);padding:3px 8px 3px 0;border-bottom:1px solid var(--line)}
+#ddwx .slt td{padding:5px 8px 5px 0;border-bottom:1px solid var(--line)}
+#ddwx .slt td a{color:var(--ink);font-weight:600;text-decoration:none}
+#ddwx .slt td a:hover{text-decoration:underline}
+#ddwx .slt tr.rf td{color:var(--ink2)}
+#ddwx .slt small{color:var(--ink2)}
+#ddwx .slt small.dn{color:#1d4ed8;font-weight:600}
+#ddwx .slt small.up{color:#c2410c;font-weight:600}
+#ddwx .ip{display:inline-block;padding:1px 8px;border-radius:999px;font-size:12px;font-weight:700}
+#ddwx .ip.big{background:#7c2d12;color:#fff}
+#ddwx .ip.factor{background:#c2410c;color:#fff}
+#ddwx .ip.watch{background:#fde68a;color:#713f12}
+#ddwx .ip.none{background:var(--line);color:var(--ink2)}
+#ddwx .ip.roof{background:transparent;border:1px solid var(--line);color:var(--ink2);font-weight:600}
+#ddwx .slk{margin:8px 0 0;font-size:11px;color:var(--ink2)}
+#ddwx .al{margin:0 0 14px;padding:10px 12px;border-radius:10px;border:1px solid #fdba74;background:#fff7ed}
+#ddwx .alh{margin:0 0 4px;font-size:14px;font-weight:700}
+#ddwx .ali{margin:6px 0 0;font-size:14px;line-height:1.35}
+#ddwx .ali.added{font-weight:600}
+#ddwx .alk{display:inline-block;width:18px;font-weight:700;color:#c2410c}
+#ddwx .ali.dropped .alk{color:var(--ink2)}
+#ddwx .aln{display:inline-block;margin-right:6px;padding:0 6px;border-radius:999px;background:#c2410c;color:#fff;font-size:11px;font-weight:700;vertical-align:1px}
+#ddwx .alt{display:block;margin-left:18px;font-size:11px;font-weight:400;color:var(--ink2)}
+@media (prefers-color-scheme:dark){
+ #ddwx .al{background:#2c1d10;border-color:#7c3a12}
+ #ddwx .pn{background:#2a2711;border-color:#5c5214}
+ #ddwx .mk.dn{background:#13233d;border-color:#28508f}
+ #ddwx .mk.up{background:#2c1d10;border-color:#7c3a12}
+ #ddwx .ev.add{background:#0f3b37;color:#99f6e4}
+ #ddwx .ev.drop{background:#2a2f36;color:#cbd5e1}
+ #ddwx .qf{color:#2dd4bf}
+ #ddwx .qf.cross{color:#c4b5fd}
+ #ddwx .mvb .bar.hi{background:#2dd4bf}
+ #ddwx .mvc b.hi{color:#2dd4bf}
+}
+#ddwx .mvc span.tot{color:var(--ink);font-weight:600;border-top:1px solid var(--line);margin-top:2px;padding-top:2px}
+#ddwx .mk{margin:10px 0 0;padding:7px 10px;border-radius:8px;background:var(--bg);border:1px solid var(--line);font-size:14px}
+#ddwx .mk.dn{border-color:#93c5fd;background:#eff6ff}
+#ddwx .mk.up{border-color:#fdba74;background:#fff7ed}
+#ddwx .mk .mki{margin-right:6px}
+#ddwx .mk .mks{display:block;margin-top:2px;font-size:11px;color:var(--ink2)}
+#ddwx .mvt{margin:6px 0 0;font-size:13px}
+#ddwx .ev{display:inline-block;margin:2px 4px 0 0;padding:2px 8px;border-radius:999px;font-size:12px;font-weight:600}
+#ddwx .ev.add{background:#ccfbf1;color:#115e59}
+#ddwx .ev.drop{background:#f1f5f9;color:#475569}
+@media (max-width:480px){#ddwx .qs{gap:6px}#ddwx .qh{font-size:12px}#ddwx .qw,#ddwx .qt{font-size:11px}}
+#ddwx .trend{font-size:13px;margin:8px 0 0}
+#ddwx .roof{font-size:14px;color:var(--ink2)}
+#ddwx .roof li{margin:2px 0}
+#ddwx .foot{font-size:12px;color:var(--ink2);margin-top:20px;border-top:1px solid var(--line);padding-top:12px}
+#ddwx a{color:var(--bar)}
+@media (max-width:480px){#ddwx .nums{grid-template-columns:repeat(2,1fr)}}
+</style>
+<script>var WXBASE="https://deepdive-weather.github.io/nfl-weather/";
+
+function render(D){
+ var el=document.getElementById('ddwx'),h=[],F=D.floors;
+ function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+ function v(x,u){return x==null?'-':esc(x)+(u||'')}
+ // Three parallel arrows showing where the wind is blowing TO (the forecast gives where it comes from),
+ // longer for stronger wind. Drawn pointing up (north), then turned. The photo is north-up.
+ function arrows(q){
+  if(q.wind==null||q.dir_deg==null||q.wind<3)return '';
+  // Kept inside the bowl, stands to stands (Andy 2026-12-06): 22 to 44 units of a 100-unit photo.
+  var to=(q.dir_deg+180)%360,L=22+Math.min(q.wind,30)/30*22,s='';
+  [41,50,59].forEach(function(x){var a=50+L/2,b=50-L/2,d='M'+x+' '+a+' L'+x+' '+b+' M'+(x-3.5)+' '+(b+5)+' L'+x+' '+b+' L'+(x+3.5)+' '+(b+5);
+   s+='<path class="sh" d="'+d+'"/><path class="ar" d="'+d+'"/>'});
+  return '<g transform="rotate('+to+' 50 50)">'+s+'</g>';
+ }
+ h.push('<h1>NFL Week '+esc(D.week)+' game weather</h1>');
+ h.push('<p class="sub">Updated '+esc(D.updated_label)+'. Five public forecasts blended over each game, kickoff to kickoff plus 4 hours. Refreshed through the week.</p>');
+ // Alerts (step 5): tag changes and big moves, newest first; "new" marks what came in since this
+ // browser last opened the page. Nothing is sent anywhere, it is a note kept in the browser.
+ var AL=(D.alerts||[]).slice(0,8),seen=null;
+ try{seen=localStorage.getItem('ddwxSeen');localStorage.setItem('ddwxSeen',D.updated)}catch(e){}
+ if(AL.length){
+  h.push('<div class="al"><p class="alh">🔔 Latest weather changes</p>'+AL.map(function(a){
+   var t=new Date(a.time),isNew=seen&&a.time>seen,
+       lab=t.toLocaleDateString('en-US',{weekday:'short',timeZone:'America/New_York'})+' '+t.toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit',timeZone:'America/New_York'});
+   return '<p class="ali '+esc(a.kind)+'">'+(isNew?'<span class="aln">new</span>':'')+'<span class="alk">'+(a.kind==='added'?'＋':a.kind==='dropped'?'－':'↕')+'</span>'+
+    esc(a.text)+'<span class="alt">'+esc(lab)+' ET &middot; kickoff '+esc(a.kickoff_label)+'</span></p>'}).join('')+'</div>');
+ }
+ if(!D.games.length&&!D.roofed.length)h.push('<div class="card">No games left this week. Next week\'s slate posts once the lines are out.</div>');
+ // Slate at a glance (step 6, DFS): every game grouped by DFS slate with its lock time, weather impact
+ // first, roofed games at the bottom of each slate. A row jumps to the game's card.
+ var ALL=D.games.map(function(g){return g}).concat(D.roofed.map(function(g){return Object.assign({},g,{roofed:1})}));
+ if(ALL.length>1){
+  var nick=function(t){var w=String(t).split(' ');return w[w.length-1]};
+  var ago=Math.round((Date.now()-new Date(D.updated))/60000);
+  var groups={};ALL.forEach(function(g){(groups[g.slate]=groups[g.slate]||{o:g.slate_order,rows:[]}).rows.push(g)});
+  var names=Object.keys(groups).sort(function(a,b){return groups[a].o-groups[b].o});
+  var rank=function(r){return r.roofed?-1:r.pending?-0.5:(r.impact_score||0)};
+  h.push('<div class="sl"><p class="slh">Slate at a glance</p><p class="slu">Forecast updated '+(ago<1?'just now':ago<120?ago+' min ago':Math.round(ago/60)+' hours ago')+'. Check again close to lock.</p>');
+  names.forEach(function(n){
+   var rows=groups[n].rows.sort(function(a,b){return (rank(b)-rank(a))||(a.kickoff<b.kickoff?-1:1)});
+   var lock=rows.map(function(r){return r.kickoff}).sort()[0],mins=Math.round((new Date(lock)-Date.now())/60000);
+   var lockLab=rows.filter(function(r){return r.kickoff===lock})[0].kickoff_label;
+   h.push('<p class="slg">'+esc(n)+' <span>locks '+esc(lockLab)+(mins>0?' &middot; in '+(mins>=1440?Math.floor(mins/1440)+'d '+Math.floor(mins%1440/60)+'h':Math.floor(mins/60)+'h '+(mins%60)+'m'):' &middot; locked')+'</span></p>');
+   h.push('<div class="slw"><table class="slt"><thead><tr><th>Game</th><th>Kick</th><th>Weather</th><th>Wind</th><th>Rain</th><th>Temp</th><th>Field</th><th>Total</th></tr></thead><tbody>');
+   rows.forEach(function(g){
+    var kick=new Date(g.kickoff).toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit',timeZone:'America/New_York'});
+    var nm=esc(nick(g.away))+' @ '+esc(nick(g.home));
+    if(g.roofed){h.push('<tr class="rf"><td>'+nm+'</td><td>'+kick+'</td><td><span class="ip roof">Roof</span></td><td colspan="5">'+esc(g.roof)+'</td></tr>');return}
+    if(g.pending){h.push('<tr><td><a href="#g'+g.rot+'">'+nm+'</a></td><td>'+kick+'</td><td><span class="ip none">Too early</span></td><td colspan="5">Forecasts not out yet</td></tr>');return}
+    var fk=(g.quarters||[]).map(function(q){return q.field&&q.field.kind}).filter(function(k){return k&&k!=='light'});
+    var fld=!fk.length?'':fk.filter(function(k){return k==='cross'}).length>fk.length/2?'↔ across':'↕ along';
+    var M=g.market||{},mv=M.move;
+    h.push('<tr><td><a href="#g'+g.rot+'">'+nm+'</a></td><td>'+kick+'</td><td><span class="ip '+esc(String(g.impact).toLowerCase())+'">'+esc(g.impact)+'</span></td>'+
+     '<td>'+v(g.wind)+(g.gust!=null?' <small>g'+v(g.gust)+'</small>':'')+'</td><td>'+v(g.rain,'%')+'</td><td>'+v(g.temp)+'&deg;</td><td>'+fld+'</td>'+
+     '<td>'+(M.now!=null?v(M.now)+(mv!=null&&Math.abs(mv)>=0.5?' <small class="'+(mv<0?'dn':'up')+'">'+(mv<0?'&minus;':'+')+v(Math.abs(mv))+'</small>':''):'-')+'</td></tr>');
+   });
+   h.push('</tbody></table></div>');
+  });
+  h.push('<p class="slk">Weather: <b>Big</b> wind and rain together, <b>Factor</b> wind 12+ mph or rain 40%+, <b>Watch</b> snow, cold, heat, gusts 30+ or wind 9 to 11, <b>None</b> nothing to adjust. Wind in mph, g = gusts. Total move is since it reopened.</p></div>');
+ }
+ D.games.forEach(function(g){
+  h.push('<div class="card" id="g'+g.rot+'"><div class="top"><div class="game">'+esc(g.away)+' at '+esc(g.home)+'</div><div class="when">'+esc(g.kickoff_label)+'</div></div>');
+  if(g.pending){h.push('<p class="meta">'+esc(g.place)+'. '+esc(g.note)+'</p></div>');return}
+  // Tags with an emoji, their own colour and the number that earned them (Andy 2026-12-06: "needs to pop").
+  var TAG={'Wind':['💨','wind',v(g.wind)+' mph'],'Rain':['🌧️','rain',v(g.rain,'%')],
+   'Snow':['❄️','snow',v(g.rain,'%')],'Rain or snow':['🌨️','snow',v(g.rain,'%')],
+   'Heat':['🔥','heat',v(g.temp)+'&deg;F'],'Cold':['🥶','cold',v(g.temp)+'&deg;F']};
+  h.push('<div class="chips">'+(g.flags.length?g.flags.map(function(f){var t=TAG[f]||['','',''];
+   return '<span class="chip '+t[1]+'"><span class="em" aria-hidden="true">'+t[0]+'</span>'+esc(f)+' <b>'+t[2]+'</b></span>'}).join('')
+   :'<span class="chip calm"><span class="em" aria-hidden="true">✅</span>No weather factor</span>')+'</div>');
+  h.push('<div class="nums"><div class="num"><b>'+v(g.wind)+' mph</b><span>wind'+(g.dir?' from the '+esc(g.dir):'')+'</span></div>'+
+   '<div class="num"><b>'+v(g.gust)+' mph</b><span>gusts</span></div>'+
+   '<div class="num"><b>'+v(g.rain,'%')+'</b><span>'+(g.snow?'rain or snow chance':'rain chance')+'</span></div>'+
+   '<div class="num"><b>'+v(g.temp)+'&deg;F</b><span>'+v(g.temp_lo)+' to '+v(g.temp_hi)+'&deg;F</span></div></div>');
+  // The game total next to the weather (step 3): where it reopened, where it is, and the move.
+  var M=g.market;
+  if(M&&M.now!=null){
+   var mv=M.move,big=mv!=null&&Math.abs(mv)>=1.5;
+   h.push('<p class="mk'+(big?(mv<0?' dn':' up'):'')+'"><span class="mki" aria-hidden="true">'+(mv==null||Math.abs(mv)<0.5?'➖':mv<0?'📉':'📈')+'</span>'+
+    'Game total <b>'+v(M.now)+'</b>'+(M.open!=null&&mv!=null&&Math.abs(mv)>=0.5?', '+(mv<0?'down ':'up ')+v(Math.abs(mv))+' from '+v(M.open)+' when it reopened '+esc(M.opened_label):
+    M.open!=null?', unchanged since it reopened '+esc(M.opened_label):'')+
+    '<span class="mks">Market as of '+esc(M.as_of)+'</span></p>');
+  }
+  if(g.quarters&&g.quarters.length){
+   h.push('<div class="qs">');
+   g.quarters.forEach(function(q){
+    h.push('<div class="q"><div class="pic"'+(g.img?' style="background-image:url('+esc((typeof WXBASE!=='undefined'?WXBASE:'')+g.img)+')"':'')+'>'+
+     '<svg viewBox="0 0 100 100" aria-hidden="true">'+arrows(q)+'<g class="n"><text x="91" y="12">N</text><path d="M91 15 L91 22 M88.5 17.5 L91 15 L93.5 17.5"/></g></svg></div>'+
+     '<div class="qh"><b>'+esc(q.label)+'</b><span>'+esc(q.clock)+'</span></div>'+
+     '<p class="qw">'+(q.wind==null?'No wind figure':q.wind<3?'Calm':v(q.wind)+' mph from the '+esc(q.dir)+(q.gust!=null?', gusts '+v(q.gust):''))+'</p>'+
+     (q.field?'<p class="qf '+esc(q.field.kind)+'"><span aria-hidden="true">'+({down:'↕',diagonal:'⤢',cross:'↔',light:'·'}[q.field.kind]||'')+'</span> '+esc(q.field.text)+
+       (q.field.kind==='diagonal'?' ('+v(q.field.along)+' mph along, '+v(q.field.across)+' across)':'')+'</p>':'')+
+     '<p class="qt">'+esc(q.text)+'</p></div>')});
+   h.push('</div>');
+   if(g.field_note)h.push('<p class="fnote">'+esc(g.field_note)+'</p>');
+  } else if(g.hourly&&g.hourly.length){
+   var mx=Math.max(F.wind+6,Math.max.apply(null,g.hourly.map(function(x){return x.wind||0})))*1.1,peak=-1,pv=-1;
+   g.hourly.forEach(function(x,i){if((x.wind||0)>pv){pv=x.wind||0;peak=i}});
+   h.push('<div class="hours" aria-label="Wind by hour"><div class="floor" style="bottom:'+(F.wind/mx*100)+'%"><i>'+F.wind+' mph</i></div>');
+   g.hourly.forEach(function(x,i){h.push('<div class="hr" tabindex="0">'+(i===peak?'<span class="v">'+v(x.wind)+'</span>':'')+
+    '<div class="b" style="height:'+((x.wind||0)/mx*100)+'%"></div><span class="tip">'+esc(x.label)+': wind '+v(x.wind)+' mph, gusts '+v(x.gust)+', rain '+v(x.rain,'%')+', '+v(x.temp)+'&deg;F</span></div>')});
+   h.push('</div><div class="hlab">'+g.hourly.map(function(x){return '<span>'+esc(x.label)+'</span>'}).join('')+'</div>');
+  }
+  // Fantasy and prop notes (step 4): short, sourced, no over/under lean.
+  if(g.notes&&g.notes.length){
+   h.push('<div class="pn"><p class="pnh">Fantasy and props</p>'+g.notes.map(function(n){
+    return '<p class="pni"><span class="pne" aria-hidden="true">'+esc(n.icon)+'</span><span><b>'+esc(n.head)+'.</b> '+esc(n.text)+'</span></p>'}).join('')+'</div>');
+  }
+  var w=g.forecast_winds||[];
+  h.push('<p class="meta">'+esc(g.place)+(g.open_sides?' (roof canopy, open sides)':'')+'. '+esc(g.forecasts)+' forecasts'+
+   (w.length>1?', game wind '+w[0]+' to '+w[w.length-1]+' mph, '+esc(g.agreement):'')+'. Wind peaks at '+v(g.wind_hi)+' mph.</p>');
+  // How the forecast moved through the week (step 2, Andy 2026-12-06): a strip of daily readings,
+  // the 12 mph line marked, plus plain sentences and the tags that came or went.
+  if(g.trend&&g.trend.length){
+   var pts=g.trend.concat([{label:'Now',wind:g.wind,rain:g.rain,total:g.market?g.market.now:null,now:1}]),
+       hasT=pts.some(function(p){return p.total!=null}),
+       top=Math.max(F.wind+4,Math.max.apply(null,pts.map(function(p){return p.wind||0})))*1.15;
+   h.push('<div class="mv"><p class="mvh">How the forecast moved</p><div class="mvs">');
+   pts.forEach(function(p){
+    var over=p.wind!=null&&p.wind>=F.wind,wet=p.rain!=null&&p.rain>=F.rain;
+    h.push('<div class="mvc'+(p.now?' now':'')+'" tabindex="0"><div class="mvb"><i class="ln" style="bottom:'+(F.wind/top*100)+'%"></i>'+
+     '<i class="bar'+(over?' hi':'')+'" style="height:'+((p.wind||0)/top*100)+'%"></i></div>'+
+     '<b class="'+(over?'hi':'')+'">'+v(p.wind)+'</b><span class="'+(wet?'wet':'')+'">'+v(p.rain,'%')+'</span>'+
+     (hasT?'<span class="tot">'+v(p.total)+'</span>':'')+'<em>'+esc(p.label)+'</em></div>')});
+   h.push('</div><p class="mvk">Bars: wind in mph, line at '+F.wind+'. Below: rain chance'+(hasT?', then the game total at that time':'')+'.</p>');
+   var c=g.changes||{};
+   if(c.summary&&c.summary.length)h.push('<p class="mvt">'+c.summary.map(esc).join('. ')+'.</p>');
+   if(c.events&&c.events.length)h.push('<p class="mvt">'+c.events.map(function(e){
+    return (e.kind==='added'?'<span class="ev add">＋ ':'<span class="ev drop">－ ')+esc(e.tag)+' tag '+(e.kind==='added'?'added':'dropped')+' '+(e.when==='today'?'today':'on '+esc(e.when))+'</span>'}).join(' ')+'</p>');
+   h.push('</div>');
+  }
+  h.push('</div>');
+ });
+ if(D.roofed.length)h.push('<div class="card roof"><b>Under a roof</b><ul>'+D.roofed.map(function(g){return '<li>'+esc(g.away)+' at '+esc(g.home)+', '+esc(g.kickoff_label)+' ('+esc(g.roof)+')</li>'}).join('')+'</ul></div>');
+ h.push('<div class="foot">A game is tagged when the blend shows wind of '+F.wind+' mph or more, a '+F.rain+' percent chance of rain or snow or more, '+F.heat+'&deg;F or hotter, or '+F.cold+'&deg;F or colder. Wind is the middle of the forecasts\' game-long averages, rain the highest chance during the game. Forecasts change, so check close to kickoff. Quarter times are estimates: about 45 minutes a quarter and a 20-minute halftime. Arrows show where the wind is blowing. Aerial imagery: USDA NAIP via USGS The National Map. Buffalo: New York State orthoimagery 2024 (NYS ITS Geospatial Services), blended with the old stadium&rsquo;s field until a photo of the finished stadium exists. Stadium shapes: &copy; OpenStreetMap contributors. Game total: the middle of three market-setting sportsbooks, opening number taken once both teams finished their previous game. Shown for context, not as a pick. '+
+  'For information only. 21+. Gambling problem? Call 1-800-GAMBLER. <a href="'+'https://deepdivenews.beehiiv.com/'+'">Get the Deep Dive Betting newsletter</a>.</div>');
+ el.innerHTML=h.join('');
+}
+
+fetch("https://deepdive-weather.github.io/nfl-weather/weather.json",{cache:"no-store"}).then(function(r){return r.json()}).then(render)
+ .catch(function(){document.getElementById('ddwx').textContent='Game weather is updating. Try again in a minute.'});
+</script>
