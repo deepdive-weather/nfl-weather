@@ -1,7 +1,7 @@
 {
  "week": 14,
- "updated": "2026-12-09T14:26:43.462241+00:00",
- "updated_label": "Wed 12/09, 9:26 AM ET",
+ "updated": "2026-12-09T14:30:14.889131+00:00",
+ "updated_label": "Wed 12/09, 9:30 AM ET",
  "floors": {
   "wind": 12,
   "rain": 40,
@@ -610,9 +610,9 @@
     }
    ],
    "market": {
-    "open": 43.5,
+    "open": 44.0,
     "now": 43.5,
-    "move": 0.0,
+    "move": -0.5,
     "opened_label": "Sun 12/06",
     "as_of": "Tue 12/08 8:43 AM ET"
    },
@@ -1249,7 +1249,7 @@
     "now": 36.5,
     "move": 0.0,
     "opened_label": "Sun 12/06",
-    "as_of": "Tue 12/08 9:06 PM ET"
+    "as_of": "Wed 12/09 8:41 AM ET"
    },
    "changes": {
     "summary": [
@@ -1475,11 +1475,11 @@
     }
    ],
    "market": {
-    "open": 42.0,
-    "now": 42.5,
-    "move": 0.5,
+    "open": 43.0,
+    "now": 43.0,
+    "move": 0.0,
     "opened_label": "Sun 12/06",
-    "as_of": "Wed 12/09 5:18 AM ET"
+    "as_of": "Mon 12/07 9:59 AM ET"
    },
    "changes": {
     "summary": [
@@ -1908,7 +1908,7 @@
     "now": 40.5,
     "move": 0.0,
     "opened_label": "Sun 12/06",
-    "as_of": "Tue 12/08 11:55 PM ET"
+    "as_of": "Tue 12/08 4:22 PM ET"
    },
    "changes": {
     "summary": [],
@@ -2103,16 +2103,10 @@
      "forecasts": 4,
      "label": "Tue",
      "pulled": "2026-12-09T03:22:45.489180+00:00",
-     "total": 46.5
+     "total": null
     }
    ],
-   "market": {
-    "open": 47.5,
-    "now": 46.5,
-    "move": -1.0,
-    "opened_label": "Sun 12/06",
-    "as_of": "Wed 12/09 1:36 AM ET"
-   },
+   "market": null,
    "changes": {
     "summary": [
      "Wind steady since Tue, about 4 mph",
@@ -2324,7 +2318,7 @@
     "now": 47.0,
     "move": 0.0,
     "opened_label": "Sun 12/06",
-    "as_of": "Wed 12/09 5:24 AM ET"
+    "as_of": "Wed 12/09 9:14 AM ET"
    },
    "changes": {
     "summary": [
@@ -2745,10 +2739,10 @@
    ],
    "market": {
     "open": 40.5,
-    "now": 39.5,
-    "move": -1.0,
+    "now": 39.0,
+    "move": -1.5,
     "opened_label": "Mon 12/07",
-    "as_of": "Tue 12/08 11:50 PM ET"
+    "as_of": "Wed 12/09 5:51 AM ET"
    },
    "changes": {
     "summary": [
