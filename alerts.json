@@ -1,5 +1,16 @@
 [
  {
+  "time": "2026-12-09T21:10:02.965278+00:00",
+  "rot": 123,
+  "game": "New York Giants at Seattle Seahawks",
+  "kickoff": "2026-12-13T16:25:00-05:00",
+  "kickoff_label": "Sun 12/13 4:25 PM ET",
+  "kind": "added",
+  "tag": "Rain",
+  "text": "Rain tag added for New York Giants at Seattle Seahawks (chance 42%, was 38%)",
+  "id": "123-added-Rain-2026-12-09T21:10"
+ },
+ {
   "time": "2026-12-09T09:10:03.104277+00:00",
   "rot": 115,
   "game": "Chicago Bears at Miami Dolphins",
