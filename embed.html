@@ -8,6 +8,11 @@
 #ddwx h1{font-size:24px;margin:0 0 4px;letter-spacing:-.01em}
 #ddwx .sub{color:var(--ink2);margin:0 0 18px;font-size:14px}
 #ddwx .sub.credit{font-size:12px;margin:-12px 0 18px}#ddwx .sub.credit a{color:var(--ink2)}
+#ddwx .signup{display:flex;align-items:center;gap:14px;background:var(--card);border:1px solid var(--line);
+ border-left:4px solid var(--bar);border-radius:10px;padding:12px 14px;margin:0 0 18px;font-size:14px}
+#ddwx .signup .btn{flex:none;background:var(--bar);color:#fff;font-weight:700;text-decoration:none;
+ padding:9px 14px;border-radius:8px;white-space:nowrap}
+@media (max-width:520px){#ddwx .signup{flex-direction:column;align-items:stretch}#ddwx .signup .btn{text-align:center}}
 #ddwx .card{background:var(--card);border-radius:12px;padding:14px 16px;margin:0 0 12px}
 #ddwx .top{display:flex;justify-content:space-between;gap:12px;align-items:baseline;flex-wrap:wrap}
 #ddwx .game{font-weight:650;font-size:16px}
@@ -154,6 +159,7 @@ function render(D){
  h.push('<h1>NFL Week '+esc(D.week)+' game weather</h1>');
  h.push('<p class="sub">Updated '+esc(D.updated_label)+'. Public forecasts blended over each game, kickoff to kickoff plus 4 hours. Refreshed through the week.</p>');
  if(D.credit)h.push('<p class="sub credit">'+D.credit+'</p>');
+ if(typeof WXBASE==='undefined')h.push('<div class="signup"><div><b>Know when the weather turns.</b> Get the Sunday weather read in your inbox: which games the wind or rain could swing, plus the Deep Dive&rsquo;s bets. Free.</div><a class="btn" href="'+'https://deepdivenews.beehiiv.com/subscribe?utm_source=nfl-weather-page&utm_medium=website&utm_campaign=signup-box'+'" target="_blank" rel="noopener">Get it free</a></div>');
  // Alerts (step 5): tag changes and big moves, newest first; "new" marks what came in since this
  // browser last opened the page. Nothing is sent anywhere, it is a note kept in the browser.
  var AL=(D.alerts||[]).slice(0,8),seen=null;
