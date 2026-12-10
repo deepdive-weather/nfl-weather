@@ -1,7 +1,7 @@
 {
  "week": 14,
- "updated": "2026-12-10T12:10:02.294976+00:00",
- "updated_label": "Thu 12/10, 7:10 AM ET",
+ "updated": "2026-12-10T14:36:39.012790+00:00",
+ "updated_label": "Thu 12/10, 9:36 AM ET",
  "floors": {
   "wind": 12,
   "rain": 40,
@@ -24,8 +24,8 @@
    "gust": 11,
    "gust_max": 11,
    "dir": "NNE",
-   "temp": 37,
-   "temp_lo": 35,
+   "temp": 36,
+   "temp_lo": 33,
    "temp_hi": 38,
    "rain": 2,
    "precip_in": 0.0,
@@ -36,7 +36,7 @@
     3,
     5,
     5,
-    7
+    6
    ],
    "agreement": "forecasts agree",
    "img": "img/NE.jpg",
@@ -49,19 +49,18 @@
      "sources": 4,
      "wind": 5,
      "wind_hi": 5,
-     "gust": 9,
+     "gust": 10,
      "dir": "NE",
-     "dir_deg": 42,
+     "dir_deg": 43,
      "temp": 37,
      "rain": 1,
      "precip_in": 0.0,
      "snow": false,
      "text": "37\u00b0F, feels like 33\u00b0F. Dry.",
      "field": {
-      "kind": "diagonal",
-      "text": "Diagonal toward the SSE end zone",
-      "end": "SSE",
-      "along": 3,
+      "kind": "cross",
+      "text": "Crosswind, sideline to sideline",
+      "along": 2,
       "across": 4
      },
      "clock": "8:15 PM to 9:00 PM"
@@ -73,14 +72,14 @@
      "sources": 4,
      "wind": 5,
      "wind_hi": 5,
-     "gust": 9,
+     "gust": 10,
      "dir": "NNE",
-     "dir_deg": 21,
-     "temp": 37,
+     "dir_deg": 26,
+     "temp": 36,
      "rain": 1,
      "precip_in": 0.0,
      "snow": false,
-     "text": "37\u00b0F, feels like 33\u00b0F. Dry.",
+     "text": "36\u00b0F, feels like 32\u00b0F. Dry.",
      "field": {
       "kind": "diagonal",
       "text": "Diagonal toward the SSE end zone",
@@ -99,12 +98,12 @@
      "wind_hi": 5,
      "gust": 9,
      "dir": "NNE",
-     "dir_deg": 14,
-     "temp": 37,
-     "rain": 2,
+     "dir_deg": 17,
+     "temp": 36,
+     "rain": 1,
      "precip_in": 0.0,
      "snow": false,
-     "text": "37\u00b0F, feels like 33\u00b0F. Dry.",
+     "text": "36\u00b0F, feels like 32\u00b0F. Dry.",
      "field": {
       "kind": "diagonal",
       "text": "Diagonal toward the SSE end zone",
@@ -121,14 +120,14 @@
      "sources": 4,
      "wind": 5,
      "wind_hi": 5,
-     "gust": 10,
+     "gust": 9,
      "dir": "NNE",
-     "dir_deg": 20,
-     "temp": 37,
+     "dir_deg": 19,
+     "temp": 36,
      "rain": 2,
      "precip_in": 0.0,
      "snow": false,
-     "text": "37\u00b0F, feels like 33\u00b0F. Dry.",
+     "text": "36\u00b0F, feels like 32\u00b0F. Dry.",
      "field": {
       "kind": "diagonal",
       "text": "Diagonal toward the SSE end zone",
@@ -147,7 +146,7 @@
     {
      "t": "2026-12-11T01:15:00+00:00",
      "wind": 5,
-     "gust": 9,
+     "gust": 10,
      "rain": 1,
      "temp": 37,
      "sources": 4,
@@ -156,27 +155,27 @@
     {
      "t": "2026-12-11T02:15:00+00:00",
      "wind": 5,
-     "gust": 9,
-     "rain": 2,
-     "temp": 37,
+     "gust": 10,
+     "rain": 1,
+     "temp": 36,
      "sources": 4,
      "label": "9 PM"
     },
     {
      "t": "2026-12-11T03:15:00+00:00",
      "wind": 5,
-     "gust": 10,
+     "gust": 9,
      "rain": 2,
-     "temp": 37,
+     "temp": 36,
      "sources": 4,
      "label": "10 PM"
     },
     {
      "t": "2026-12-11T04:15:00+00:00",
      "wind": 5,
-     "gust": 11,
+     "gust": 10,
      "rain": 2,
-     "temp": 36,
+     "temp": 35,
      "sources": 4,
      "label": "11 PM"
     }
@@ -2481,7 +2480,7 @@
     "now": 46.5,
     "move": -0.5,
     "opened_label": "Sun 12/06",
-    "as_of": "Thu 12/10 1:50 AM ET"
+    "as_of": "Thu 12/10 7:19 AM ET"
    },
    "changes": {
     "summary": [

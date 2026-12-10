@@ -76,6 +76,10 @@
 #ddwx .mvc em{display:block;font-style:normal;color:var(--ink2);font-size:11px}
 #ddwx .mvc.now em{color:var(--ink);font-weight:700}
 #ddwx .mvk{margin:4px 0 0;font-size:11px;color:var(--ink2)}
+#ddwx .mvc.lab{flex:none;max-width:none;text-align:right;padding-right:8px;white-space:nowrap}
+#ddwx .mvc.lab .mvb{width:1px}
+#ddwx .mvc.lab b,#ddwx .mvc.lab span,#ddwx .mvc.lab span.tot,#ddwx .mvc.lab em{color:var(--ink2);font-weight:600}
+#ddwx .mvc.lab b{font-size:12px;line-height:19px}
 #ddwx .pn{margin:12px 0 0;padding:10px 12px;border-radius:8px;background:#fefce8;border:1px solid #fde68a}
 #ddwx .pnh{margin:0 0 4px;font-size:13px;font-weight:700}
 #ddwx .pni{display:flex;gap:8px;margin:5px 0 0;font-size:13px;line-height:1.4}
@@ -264,13 +268,16 @@ function render(D){
        hasT=pts.some(function(p){return p.total!=null}),
        top=Math.max(F.wind+4,Math.max.apply(null,pts.map(function(p){return p.wind||0})))*1.15;
    h.push('<div class="mv"><p class="mvh">How the forecast moved</p><div class="mvs">');
+   // row labels (Andy 2026-12-10): say which number is which
+   h.push('<div class="mvc lab"><div class="mvb"></div><b>Wind (mph)</b><span>Rain chance</span>'+
+    (hasT?'<span class="tot">Game total</span>':'')+'<em>Forecast as of</em></div>');
    pts.forEach(function(p){
     var over=p.wind!=null&&p.wind>=F.wind,wet=p.rain!=null&&p.rain>=F.rain;
     h.push('<div class="mvc'+(p.now?' now':'')+'" tabindex="0"><div class="mvb"><i class="ln" style="bottom:'+(F.wind/top*100)+'%"></i>'+
      '<i class="bar'+(over?' hi':'')+'" style="height:'+((p.wind||0)/top*100)+'%"></i></div>'+
      '<b class="'+(over?'hi':'')+'">'+v(p.wind)+'</b><span class="'+(wet?'wet':'')+'">'+v(p.rain,'%')+'</span>'+
      (hasT?'<span class="tot">'+v(p.total)+'</span>':'')+'<em>'+esc(p.label)+'</em></div>')});
-   h.push('</div><p class="mvk">Bars: wind in mph, line at '+F.wind+'. Below: rain chance'+(hasT?', then the game total at that time':'')+'.</p>');
+   h.push('</div><p class="mvk">Bars show the game wind. The dashed line marks '+F.wind+' mph, where wind starts to matter.</p>');
    var c=g.changes||{};
    if(c.summary&&c.summary.length)h.push('<p class="mvt">'+c.summary.map(esc).join('. ')+'.</p>');
    if(c.events&&c.events.length)h.push('<p class="mvt">'+c.events.map(function(e){
