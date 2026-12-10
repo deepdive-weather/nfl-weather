@@ -1,5 +1,16 @@
 [
  {
+  "time": "2026-12-10T15:10:03.142186+00:00",
+  "rot": 115,
+  "game": "Chicago Bears at Miami Dolphins",
+  "kickoff": "2026-12-13T13:00:00-05:00",
+  "kickoff_label": "Sun 12/13 1:00 PM ET",
+  "kind": "added",
+  "tag": "Rain",
+  "text": "Rain tag added for Chicago Bears at Miami Dolphins (chance 40%, was 34%)",
+  "id": "115-added-Rain-2026-12-10T15:10"
+ },
+ {
   "time": "2026-12-10T09:10:02.386563+00:00",
   "rot": 111,
   "game": "New Orleans Saints at Carolina Panthers",
