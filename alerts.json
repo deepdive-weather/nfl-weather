@@ -1,5 +1,16 @@
 [
  {
+  "time": "2026-12-10T21:10:02.484217+00:00",
+  "rot": 131,
+  "game": "Pittsburgh Steelers at Jacksonville Jaguars",
+  "kickoff": "2026-12-14T20:15:00-05:00",
+  "kickoff_label": "Mon 12/14 8:15 PM ET",
+  "kind": "added",
+  "tag": "Wind",
+  "text": "Wind tag added for Pittsburgh Steelers at Jacksonville Jaguars (wind 12 mph, was 10)",
+  "id": "131-added-Wind-2026-12-10T21:10"
+ },
+ {
   "time": "2026-12-10T15:10:03.142186+00:00",
   "rot": 115,
   "game": "Chicago Bears at Miami Dolphins",
