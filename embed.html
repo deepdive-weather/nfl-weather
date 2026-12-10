@@ -99,6 +99,11 @@
 #ddwx .slt small{color:var(--ink2)}
 #ddwx .slt small.dn{color:#1d4ed8;font-weight:600}
 #ddwx .slt small.up{color:#c2410c;font-weight:600}
+#ddwx .slt .hl{display:inline-block;padding:0 6px;border-radius:5px;font-weight:700}
+#ddwx .slt .hl.hw{background:#fde2e2;color:#b91c1c}
+#ddwx .slt .hl.hr{background:#fdebc8;color:#92400e}
+#ddwx .slt .hl.hx{background:#fef9c3;color:#713f12}
+#ddwx .slt small.hl{font-size:11px}
 #ddwx .ip{display:inline-block;padding:1px 8px;border-radius:999px;font-size:12px;font-weight:700}
 #ddwx .ip.big{background:#7c2d12;color:#fff}
 #ddwx .ip.factor{background:#c2410c;color:#fff}
@@ -127,6 +132,9 @@
  #ddwx .mvc b.hi{color:#f87171}
  #ddwx .mvb .ln{border-top-color:#f87171}
  #ddwx .mvc span.wet{color:#fbbf24}
+ #ddwx .slt .hl.hw{background:#3b1414;color:#fca5a5}
+ #ddwx .slt .hl.hr{background:#3a2410;color:#fcd34d}
+ #ddwx .slt .hl.hx{background:#33300f;color:#fde68a}
 }
 #ddwx .mvc span.tot{color:var(--ink);font-weight:600;border-top:1px solid var(--line);margin-top:2px;padding-top:2px}
 #ddwx .mk{margin:10px 0 0;padding:7px 10px;border-radius:8px;background:var(--bg);border:1px solid var(--line);font-size:14px}
@@ -202,13 +210,21 @@ function render(D){
     var fk=(g.quarters||[]).map(function(q){return q.field&&q.field.kind}).filter(function(k){return k&&k!=='light'});
     var fld=!fk.length?'':fk.filter(function(k){return k==='cross'}).length>fk.length/2?'↔ across':'↕ along';
     var M=g.market||{},mv=M.move;
+    // Highlight the number that set the tag (Andy 2026-12-10), same rules as impact() and flags():
+    // Big/Factor = wind 12+ (red) and rain 40%+ (amber), Watch = wind 9-11, gusts 30+, snow, heat or cold (pale yellow).
+    var fl=g.flags||[],has=function(t){return fl.indexOf(t)>=0},watch=g.impact==='Watch';
+    var wc=has('Wind')?'hw':(watch&&g.wind!=null&&g.wind>=9?'hx':''),
+        gc=watch&&g.gust!=null&&g.gust>=30?'hx':'',
+        rc=(has('Rain')||has('Rain or snow'))?'hr':(has('Snow')?'hx':''),
+        tc=(has('Heat')||has('Cold'))?'hx':'';
+    var hl=function(c,s){return c?'<span class="hl '+c+'">'+s+'</span>':s};
     h.push('<tr><td><a href="#g'+g.rot+'">'+nm+'</a></td><td>'+kick+'</td><td><span class="ip '+esc(String(g.impact).toLowerCase())+'">'+esc(g.impact)+'</span></td>'+
-     '<td>'+v(g.wind)+(g.gust!=null?' <small>g'+v(g.gust)+'</small>':'')+'</td><td>'+v(g.rain,'%')+'</td><td>'+v(g.temp)+'&deg;</td><td>'+fld+'</td>'+
+     '<td>'+hl(wc,v(g.wind))+(g.gust!=null?' <small'+(gc?' class="hl '+gc+'"':'')+'>g'+v(g.gust)+'</small>':'')+'</td><td>'+hl(rc,v(g.rain,'%'))+'</td><td>'+hl(tc,v(g.temp)+'&deg;')+'</td><td>'+fld+'</td>'+
      '<td>'+(M.now!=null?v(M.now)+(mv!=null&&Math.abs(mv)>=0.5?' <small class="'+(mv<0?'dn':'up')+'">'+(mv<0?'&minus;':'+')+v(Math.abs(mv))+'</small>':''):'-')+'</td></tr>');
    });
    h.push('</tbody></table></div>');
   });
-  h.push('<p class="slk">Weather: <b>Big</b> wind and rain together, <b>Factor</b> wind 12+ mph or rain 40%+, <b>Watch</b> snow, cold, heat, gusts 30+ or wind 9 to 11, <b>None</b> nothing to adjust. Wind in mph, g = gusts. Total move is since it reopened.</p></div>');
+  h.push('<p class="slk">Weather: <b>Big</b> wind and rain together, <b>Factor</b> wind 12+ mph or rain 40%+, <b>Watch</b> snow, cold, heat, gusts 30+ or wind 9 to 11, <b>None</b> nothing to adjust. Highlighted numbers are what set the tag. Wind in mph, g = gusts. Total move is since it reopened.</p></div>');
  }
  D.games.forEach(function(g){
   h.push('<div class="card" id="g'+g.rot+'"><div class="top"><div class="game">'+esc(g.away)+' at '+esc(g.home)+'</div><div class="when">'+esc(g.kickoff_label)+'</div></div>');
