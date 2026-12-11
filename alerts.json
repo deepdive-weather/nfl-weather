@@ -1,5 +1,16 @@
 [
  {
+  "time": "2026-12-11T06:10:02.251716+00:00",
+  "rot": 111,
+  "game": "New Orleans Saints at Carolina Panthers",
+  "kickoff": "2026-12-13T13:00:00-05:00",
+  "kickoff_label": "Sun 12/13 1:00 PM ET",
+  "kind": "dropped",
+  "tag": "Rain",
+  "text": "Rain tag dropped for New Orleans Saints at Carolina Panthers (chance 36%, was 42%)",
+  "id": "111-dropped-Rain-2026-12-11T06:10"
+ },
+ {
   "time": "2026-12-10T21:10:02.484217+00:00",
   "rot": 131,
   "game": "Pittsburgh Steelers at Jacksonville Jaguars",
