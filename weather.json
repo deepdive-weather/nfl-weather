@@ -1,7 +1,7 @@
 {
  "week": 14,
- "updated": "2026-12-12T09:10:02.320582+00:00",
- "updated_label": "Sat 12/12, 4:10 AM ET",
+ "updated": "2026-12-12T12:10:02.314337+00:00",
+ "updated_label": "Sat 12/12, 7:10 AM ET",
  "floors": {
   "wind": 12,
   "rain": 40,
@@ -27,7 +27,7 @@
    "temp": 55,
    "temp_lo": 52,
    "temp_hi": 57,
-   "rain": 1,
+   "rain": 2,
    "precip_in": 0.0,
    "snow": false,
    "flags": [],
@@ -54,7 +54,7 @@
      "dir": "S",
      "dir_deg": 187,
      "temp": 54,
-     "rain": 1,
+     "rain": 2,
      "precip_in": 0.0,
      "snow": false,
      "text": "54\u00b0F. Dry.",
@@ -77,7 +77,7 @@
      "dir": "S",
      "dir_deg": 184,
      "temp": 55,
-     "rain": 1,
+     "rain": 2,
      "precip_in": 0.0,
      "snow": false,
      "text": "55\u00b0F. Dry.",
@@ -100,7 +100,7 @@
      "dir": "S",
      "dir_deg": 180,
      "temp": 55,
-     "rain": 1,
+     "rain": 2,
      "precip_in": 0.0,
      "snow": false,
      "text": "55\u00b0F. Dry.",
@@ -123,7 +123,7 @@
      "dir": "S",
      "dir_deg": 174,
      "temp": 55,
-     "rain": 0,
+     "rain": 2,
      "precip_in": 0.0,
      "snow": false,
      "text": "55\u00b0F. Dry.",
@@ -146,7 +146,7 @@
      "t": "2026-12-13T18:00:00+00:00",
      "wind": 9,
      "gust": 21,
-     "rain": 1,
+     "rain": 2,
      "temp": 54,
      "sources": 5,
      "label": "1 PM"
@@ -155,7 +155,7 @@
      "t": "2026-12-13T19:00:00+00:00",
      "wind": 9,
      "gust": 20,
-     "rain": 1,
+     "rain": 2,
      "temp": 55,
      "sources": 5,
      "label": "2 PM"
@@ -164,7 +164,7 @@
      "t": "2026-12-13T20:00:00+00:00",
      "wind": 8,
      "gust": 20,
-     "rain": 0,
+     "rain": 2,
      "temp": 55,
      "sources": 5,
      "label": "3 PM"
@@ -173,7 +173,7 @@
      "t": "2026-12-13T21:00:00+00:00",
      "wind": 7,
      "gust": 18,
-     "rain": 0,
+     "rain": 2,
      "temp": 55,
      "sources": 5,
      "label": "4 PM"
@@ -239,7 +239,7 @@
    "changes": {
     "summary": [
      "Wind steady since Tue, about 8 mph",
-     "Rain chance steady since Tue, about 1%"
+     "Rain chance steady since Tue, about 2%"
     ],
     "events": []
    },
@@ -271,7 +271,7 @@
    "temp": 54,
    "temp_lo": 51,
    "temp_hi": 56,
-   "rain": 1,
+   "rain": 2,
    "precip_in": 0.0,
    "snow": false,
    "flags": [],
@@ -321,7 +321,7 @@
      "dir": "S",
      "dir_deg": 179,
      "temp": 54,
-     "rain": 1,
+     "rain": 2,
      "precip_in": 0.0,
      "snow": false,
      "text": "54\u00b0F. Dry.",
@@ -344,7 +344,7 @@
      "dir": "S",
      "dir_deg": 172,
      "temp": 54,
-     "rain": 1,
+     "rain": 2,
      "precip_in": 0.0,
      "snow": false,
      "text": "54\u00b0F. Dry.",
@@ -367,7 +367,7 @@
      "dir": "SSE",
      "dir_deg": 161,
      "temp": 54,
-     "rain": 0,
+     "rain": 2,
      "precip_in": 0.0,
      "snow": false,
      "text": "54\u00b0F. Dry.",
@@ -399,7 +399,7 @@
      "t": "2026-12-13T19:00:00+00:00",
      "wind": 8,
      "gust": 17,
-     "rain": 1,
+     "rain": 2,
      "temp": 54,
      "sources": 5,
      "label": "2 PM"
@@ -408,7 +408,7 @@
      "t": "2026-12-13T20:00:00+00:00",
      "wind": 9,
      "gust": 18,
-     "rain": 0,
+     "rain": 2,
      "temp": 54,
      "sources": 5,
      "label": "3 PM"
@@ -417,7 +417,7 @@
      "t": "2026-12-13T21:00:00+00:00",
      "wind": 9,
      "gust": 18,
-     "rain": 0,
+     "rain": 2,
      "temp": 53,
      "sources": 5,
      "label": "4 PM"
@@ -483,7 +483,7 @@
    "changes": {
     "summary": [
      "Wind steady since Tue, about 8 mph",
-     "Rain chance steady since Tue, about 1%"
+     "Rain chance steady since Tue, about 2%"
     ],
     "events": []
    },
@@ -515,7 +515,7 @@
    "temp": 53,
    "temp_lo": 49,
    "temp_hi": 55,
-   "rain": 1,
+   "rain": 2,
    "precip_in": 0.0,
    "snow": false,
    "flags": [],
@@ -590,7 +590,7 @@
      "dir": "S",
      "dir_deg": 177,
      "temp": 53,
-     "rain": 1,
+     "rain": 2,
      "precip_in": 0.0,
      "snow": false,
      "text": "53\u00b0F. Dry.",
@@ -614,7 +614,7 @@
      "dir": "S",
      "dir_deg": 172,
      "temp": 52,
-     "rain": 0,
+     "rain": 2,
      "precip_in": 0.0,
      "snow": false,
      "text": "52\u00b0F. Dry.",
@@ -655,7 +655,7 @@
      "t": "2026-12-13T20:00:00+00:00",
      "wind": 8,
      "gust": 19,
-     "rain": 0,
+     "rain": 2,
      "temp": 53,
      "sources": 5,
      "label": "3 PM"
@@ -664,7 +664,7 @@
      "t": "2026-12-13T21:00:00+00:00",
      "wind": 8,
      "gust": 18,
-     "rain": 0,
+     "rain": 2,
      "temp": 51,
      "sources": 5,
      "label": "4 PM"
@@ -730,7 +730,7 @@
    "changes": {
     "summary": [
      "Wind steady since Tue, about 8 mph",
-     "Rain chance steady since Tue, about 1%"
+     "Rain chance steady since Tue, about 2%"
     ],
     "events": []
    },
@@ -762,7 +762,7 @@
    "temp": 55,
    "temp_lo": 54,
    "temp_hi": 60,
-   "rain": 68,
+   "rain": 46,
    "precip_in": 0.01,
    "snow": false,
    "flags": [
@@ -791,7 +791,7 @@
      "dir": "ENE",
      "dir_deg": 71,
      "temp": 55,
-     "rain": 12,
+     "rain": 13,
      "precip_in": 0.0,
      "snow": false,
      "text": "55\u00b0F. Dry.",
@@ -837,10 +837,10 @@
      "dir": "ENE",
      "dir_deg": 78,
      "temp": 55,
-     "rain": 64,
+     "rain": 42,
      "precip_in": 0.0,
      "snow": false,
-     "text": "55\u00b0F. Rain possible (64 percent, little if any).",
+     "text": "55\u00b0F. Rain possible (42 percent, little if any).",
      "field": {
       "kind": "light",
       "text": "Too light to matter",
@@ -860,10 +860,10 @@
      "dir": "ENE",
      "dir_deg": 73,
      "temp": 56,
-     "rain": 68,
+     "rain": 46,
      "precip_in": 0.0,
      "snow": false,
-     "text": "56\u00b0F. Rain possible (68 percent, little if any).",
+     "text": "56\u00b0F. Rain possible (46 percent, little if any).",
      "field": {
       "kind": "cross",
       "text": "Crosswind, sideline to sideline",
@@ -882,7 +882,7 @@
      "t": "2026-12-13T18:00:00+00:00",
      "wind": 3,
      "gust": 9,
-     "rain": 12,
+     "rain": 13,
      "temp": 55,
      "sources": 5,
      "label": "1 PM"
@@ -900,7 +900,7 @@
      "t": "2026-12-13T20:00:00+00:00",
      "wind": 5,
      "gust": 9,
-     "rain": 64,
+     "rain": 42,
      "temp": 56,
      "sources": 5,
      "label": "3 PM"
@@ -909,7 +909,7 @@
      "t": "2026-12-13T21:00:00+00:00",
      "wind": 5,
      "gust": 9,
-     "rain": 68,
+     "rain": 46,
      "temp": 56,
      "sources": 5,
      "label": "4 PM"
@@ -979,7 +979,7 @@
    "changes": {
     "summary": [
      "Wind steady since Tue, about 4 mph",
-     "Rain chance up since Tue (27% to 68%)"
+     "Rain chance up since Tue (27% to 46%)"
     ],
     "events": [
      {
@@ -1118,10 +1118,10 @@
      "dir": "SSW",
      "dir_deg": 209,
      "temp": 47,
-     "rain": 56,
+     "rain": 50,
      "precip_in": 0.0,
      "snow": false,
-     "text": "47\u00b0F, feels like 42\u00b0F. Rain possible (56 percent, little if any).",
+     "text": "47\u00b0F, feels like 42\u00b0F. Rain possible (50 percent, little if any).",
      "field": {
       "kind": "down",
       "text": "Down the field toward the NE end zone",
@@ -1159,7 +1159,7 @@
      "t": "2026-12-13T20:00:00+00:00",
      "wind": 10,
      "gust": 19,
-     "rain": 56,
+     "rain": 49,
      "temp": 47,
      "sources": 5,
      "label": "3 PM"
@@ -1168,7 +1168,7 @@
      "t": "2026-12-13T21:00:00+00:00",
      "wind": 9,
      "gust": 19,
-     "rain": 56,
+     "rain": 50,
      "temp": 47,
      "sources": 5,
      "label": "4 PM"
@@ -1284,7 +1284,7 @@
    "temp": 80,
    "temp_lo": 75,
    "temp_hi": 82,
-   "rain": 46,
+   "rain": 47,
    "precip_in": 0.0,
    "snow": false,
    "flags": [
@@ -1386,10 +1386,10 @@
      "dir": "ESE",
      "dir_deg": 114,
      "temp": 79,
-     "rain": 42,
+     "rain": 43,
      "precip_in": 0.0,
      "snow": false,
-     "text": "79\u00b0F. Rain possible (42 percent, little if any).",
+     "text": "79\u00b0F. Rain possible (43 percent, little if any).",
      "field": {
       "kind": "down",
       "text": "Down the field toward the WNW end zone",
@@ -1436,7 +1436,7 @@
      "t": "2026-12-13T21:00:00+00:00",
      "wind": 17,
      "gust": 25,
-     "rain": 39,
+     "rain": 43,
      "temp": 79,
      "sources": 5,
      "label": "4 PM"
@@ -1513,7 +1513,7 @@
    "changes": {
     "summary": [
      "Wind steady since Tue, about 18 mph",
-     "Rain chance steady since Tue, about 46%"
+     "Rain chance steady since Tue, about 47%"
     ],
     "events": [
      {
@@ -1675,7 +1675,7 @@
      "dir": "S",
      "dir_deg": 174,
      "temp": 53,
-     "rain": 0,
+     "rain": 1,
      "precip_in": 0.0,
      "snow": false,
      "text": "53\u00b0F. Dry.",
@@ -1716,7 +1716,7 @@
      "t": "2026-12-13T20:00:00+00:00",
      "wind": 8,
      "gust": 19,
-     "rain": 0,
+     "rain": 1,
      "temp": 54,
      "sources": 5,
      "label": "3 PM"
@@ -1725,7 +1725,7 @@
      "t": "2026-12-13T21:00:00+00:00",
      "wind": 6,
      "gust": 17,
-     "rain": 0,
+     "rain": 1,
      "temp": 53,
      "sources": 5,
      "label": "4 PM"
@@ -1852,10 +1852,10 @@
      "dir": "S",
      "dir_deg": 175,
      "temp": 47,
-     "rain": 77,
+     "rain": 70,
      "precip_in": 0.01,
      "snow": false,
-     "text": "47\u00b0F. Rain likely (77 percent, little if any).",
+     "text": "47\u00b0F. Rain likely (70 percent, little if any).",
      "field": {
       "kind": "down",
       "text": "Down the field toward the N end zone",
@@ -1876,10 +1876,10 @@
      "dir": "S",
      "dir_deg": 176,
      "temp": 47,
-     "rain": 74,
+     "rain": 70,
      "precip_in": 0.01,
      "snow": false,
-     "text": "47\u00b0F. Rain likely (74 percent, little if any).",
+     "text": "47\u00b0F. Rain likely (70 percent, little if any).",
      "field": {
       "kind": "down",
       "text": "Down the field toward the N end zone",
@@ -1946,7 +1946,7 @@
      "t": "2026-12-13T21:25:00+00:00",
      "wind": 5,
      "gust": 13,
-     "rain": 77,
+     "rain": 70,
      "temp": 47,
      "sources": 5,
      "label": "4 PM"
@@ -2312,7 +2312,7 @@
    "temp": 47,
    "temp_lo": 47,
    "temp_hi": 49,
-   "rain": 95,
+   "rain": 87,
    "precip_in": 0.07,
    "snow": false,
    "flags": [
@@ -2341,10 +2341,10 @@
      "dir": "SSW",
      "dir_deg": 205,
      "temp": 47,
-     "rain": 74,
+     "rain": 76,
      "precip_in": 0.01,
      "snow": false,
-     "text": "47\u00b0F, feels like 44\u00b0F. Rain likely (74 percent, little if any).",
+     "text": "47\u00b0F, feels like 44\u00b0F. Rain likely (76 percent, little if any).",
      "field": {
       "kind": "cross",
       "text": "Crosswind, sideline to sideline",
@@ -2362,12 +2362,12 @@
      "wind_hi": 7,
      "gust": 18,
      "dir": "SSW",
-     "dir_deg": 202,
+     "dir_deg": 203,
      "temp": 47,
-     "rain": 84,
+     "rain": 86,
      "precip_in": 0.01,
      "snow": false,
-     "text": "47\u00b0F, feels like 44\u00b0F. Rain likely (84 percent, little if any).",
+     "text": "47\u00b0F, feels like 44\u00b0F. Rain likely (86 percent, little if any).",
      "field": {
       "kind": "cross",
       "text": "Crosswind, sideline to sideline",
@@ -2387,10 +2387,10 @@
      "dir": "SSW",
      "dir_deg": 197,
      "temp": 47,
-     "rain": 95,
+     "rain": 87,
      "precip_in": 0.01,
      "snow": false,
-     "text": "47\u00b0F, feels like 44\u00b0F. Rain likely (95 percent, little if any).",
+     "text": "47\u00b0F, feels like 44\u00b0F. Rain likely (87 percent, little if any).",
      "field": {
       "kind": "diagonal",
       "text": "Diagonal toward the NW end zone",
@@ -2409,12 +2409,12 @@
      "wind_hi": 5,
      "gust": 13,
      "dir": "S",
-     "dir_deg": 190,
+     "dir_deg": 191,
      "temp": 47,
-     "rain": 95,
+     "rain": 87,
      "precip_in": 0.01,
      "snow": false,
-     "text": "47\u00b0F. Rain likely (95 percent, little if any).",
+     "text": "47\u00b0F. Rain likely (87 percent, little if any).",
      "field": {
       "kind": "diagonal",
       "text": "Diagonal toward the NW end zone",
@@ -2434,7 +2434,7 @@
      "t": "2026-12-13T18:00:00+00:00",
      "wind": 7,
      "gust": 18,
-     "rain": 74,
+     "rain": 76,
      "temp": 47,
      "sources": 5,
      "label": "1 PM"
@@ -2443,7 +2443,7 @@
      "t": "2026-12-13T19:00:00+00:00",
      "wind": 6,
      "gust": 17,
-     "rain": 84,
+     "rain": 86,
      "temp": 47,
      "sources": 5,
      "label": "2 PM"
@@ -2452,7 +2452,7 @@
      "t": "2026-12-13T20:00:00+00:00",
      "wind": 5,
      "gust": 13,
-     "rain": 95,
+     "rain": 87,
      "temp": 47,
      "sources": 5,
      "label": "3 PM"
@@ -2461,7 +2461,7 @@
      "t": "2026-12-13T21:00:00+00:00",
      "wind": 4,
      "gust": 12,
-     "rain": 95,
+     "rain": 87,
      "temp": 47,
      "sources": 5,
      "label": "4 PM"
@@ -2535,7 +2535,7 @@
    "changes": {
     "summary": [
      "Wind steady since Tue, about 6 mph",
-     "Rain chance up since Tue (78% to 95%)"
+     "Rain chance steady since Tue, about 87%"
     ],
     "events": []
    },
@@ -2806,16 +2806,16 @@
    "slate_order": 3,
    "place": "EverBank Stadium, Jacksonville, Florida",
    "open_sides": false,
-   "wind": 7,
-   "wind_hi": 9,
+   "wind": 9,
+   "wind_hi": 10,
    "gust": 16,
    "gust_max": 17,
-   "dir": "SSE",
-   "temp": 65,
+   "dir": "S",
+   "temp": 66,
    "temp_lo": 61,
-   "temp_hi": 67,
+   "temp_hi": 68,
    "rain": 90,
-   "precip_in": 0.75,
+   "precip_in": 0.62,
    "snow": false,
    "flags": [
     "Rain"
@@ -2823,11 +2823,12 @@
    "forecasts": 5,
    "forecast_winds": [
     4,
-    5,
+    6,
     9,
-    10
+    10,
+    15
    ],
-   "agreement": "forecasts differ a little",
+   "agreement": "forecasts split",
    "img": "img/JAX.jpg",
    "img_across_m": 340,
    "quarters": [
@@ -2835,12 +2836,12 @@
      "label": "1st quarter",
      "start": "2026-12-15T01:15:00+00:00",
      "end": "2026-12-15T02:00:00+00:00",
-     "sources": 4,
-     "wind": 7,
-     "wind_hi": 7,
+     "sources": 5,
+     "wind": 9,
+     "wind_hi": 9,
      "gust": 16,
      "dir": "S",
-     "dir_deg": 180,
+     "dir_deg": 189,
      "temp": 66,
      "rain": 90,
      "precip_in": 0.06,
@@ -2850,8 +2851,8 @@
       "kind": "down",
       "text": "Down the field toward the NNE end zone",
       "end": "NNE",
-      "along": 7,
-      "across": 2
+      "along": 9,
+      "across": 1
      },
      "clock": "8:15 PM to 9:00 PM"
     },
@@ -2859,23 +2860,23 @@
      "label": "2nd quarter",
      "start": "2026-12-15T02:00:00+00:00",
      "end": "2026-12-15T02:45:00+00:00",
-     "sources": 4,
-     "wind": 8,
-     "wind_hi": 8,
+     "sources": 5,
+     "wind": 9,
+     "wind_hi": 9,
      "gust": 13,
      "dir": "S",
-     "dir_deg": 172,
+     "dir_deg": 181,
      "temp": 66,
      "rain": 88,
-     "precip_in": 0.06,
+     "precip_in": 0.07,
      "snow": false,
-     "text": "66\u00b0F. Rain likely (88 percent, light, about 0.06 in).",
+     "text": "66\u00b0F. Rain likely (88 percent, light, about 0.07 in).",
      "field": {
       "kind": "down",
       "text": "Down the field toward the NNE end zone",
       "end": "NNE",
-      "along": 7,
-      "across": 3
+      "along": 9,
+      "across": 2
      },
      "clock": "9:00 PM to 9:45 PM"
     },
@@ -2883,23 +2884,23 @@
      "label": "3rd quarter",
      "start": "2026-12-15T03:05:00+00:00",
      "end": "2026-12-15T03:50:00+00:00",
-     "sources": 4,
-     "wind": 6,
-     "wind_hi": 6,
+     "sources": 5,
+     "wind": 8,
+     "wind_hi": 8,
      "gust": 13,
-     "dir": "SSE",
-     "dir_deg": 168,
+     "dir": "SSW",
+     "dir_deg": 192,
      "temp": 65,
      "rain": 88,
-     "precip_in": 0.21,
+     "precip_in": 0.14,
      "snow": false,
-     "text": "65\u00b0F. Rain likely (88 percent, steady, about 0.21 in).",
+     "text": "65\u00b0F. Rain likely (88 percent, steady, about 0.14 in).",
      "field": {
       "kind": "down",
       "text": "Down the field toward the NNE end zone",
       "end": "NNE",
-      "along": 5,
-      "across": 3
+      "along": 8,
+      "across": 1
      },
      "clock": "10:05 PM to 10:50 PM"
     },
@@ -2907,66 +2908,66 @@
      "label": "4th quarter",
      "start": "2026-12-15T03:50:00+00:00",
      "end": "2026-12-15T04:35:00+00:00",
-     "sources": 4,
-     "wind": 6,
-     "wind_hi": 6,
+     "sources": 5,
+     "wind": 8,
+     "wind_hi": 8,
      "gust": 13,
-     "dir": "SSE",
-     "dir_deg": 163,
+     "dir": "S",
+     "dir_deg": 190,
      "temp": 65,
      "rain": 88,
-     "precip_in": 0.21,
+     "precip_in": 0.13,
      "snow": false,
-     "text": "65\u00b0F. Rain likely (88 percent, steady, about 0.21 in).",
+     "text": "65\u00b0F. Rain likely (88 percent, steady, about 0.13 in).",
      "field": {
-      "kind": "diagonal",
-      "text": "Diagonal toward the NNE end zone",
+      "kind": "down",
+      "text": "Down the field toward the NNE end zone",
       "end": "NNE",
-      "along": 5,
-      "across": 3
+      "along": 8,
+      "across": 1
      },
      "clock": "10:50 PM to 11:35 PM"
     }
    ],
    "field_bearing": 16,
-   "field_note": "The field runs NNE to SSW.",
+   "field_note": "The field runs NNE to SSW. With the wind blowing along the field, one offense has it at its back and the other throws and kicks into it, and they swap every quarter.",
    "kick_note": null,
    "venue_note": null,
    "hourly": [
     {
      "t": "2026-12-15T01:15:00+00:00",
-     "wind": 8,
+     "wind": 9,
      "gust": 16,
      "rain": 90,
      "temp": 66,
-     "sources": 4,
+     "sources": 5,
      "label": "8 PM"
     },
     {
      "t": "2026-12-15T02:15:00+00:00",
-     "wind": 7,
+     "wind": 8,
      "gust": 13,
      "rain": 88,
-     "temp": 65,
-     "sources": 4,
+     "temp": 66,
+     "sources": 5,
      "label": "9 PM"
     },
     {
      "t": "2026-12-15T03:15:00+00:00",
-     "wind": 6,
+     "wind": 8,
      "gust": 13,
      "rain": 88,
      "temp": 65,
-     "sources": 4,
+     "sources": 5,
      "label": "10 PM"
     },
     {
      "t": "2026-12-15T04:15:00+00:00",
-     "wind": 6,
+     "wind": 8,
      "gust": 13,
      "rain": 88,
      "temp": 65,
-     "sources": 4,
+     "sources": 5,
      "label": "11 PM"
     }
    ],
@@ -3038,7 +3039,7 @@
    },
    "changes": {
     "summary": [
-     "Wind down 3 mph since Tue (10 to 7)",
+     "Wind steady since Tue, about 9 mph",
      "Rain chance up since Tue (40% to 90%)"
     ],
     "events": [
