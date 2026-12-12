@@ -1,5 +1,27 @@
 [
  {
+  "time": "2026-12-12T18:10:02.215078+00:00",
+  "rot": 111,
+  "game": "New Orleans Saints at Carolina Panthers",
+  "kickoff": "2026-12-13T13:00:00-05:00",
+  "kickoff_label": "Sun 12/13 1:00 PM ET",
+  "kind": "dropped",
+  "tag": "Rain",
+  "text": "Rain tag dropped for New Orleans Saints at Carolina Panthers (chance 37%, was 46%)",
+  "id": "111-dropped-Rain-2026-12-12T18:10"
+ },
+ {
+  "time": "2026-12-12T18:10:02.215078+00:00",
+  "rot": 115,
+  "game": "Chicago Bears at Miami Dolphins",
+  "kickoff": "2026-12-13T13:00:00-05:00",
+  "kickoff_label": "Sun 12/13 1:00 PM ET",
+  "kind": "dropped",
+  "tag": "Rain",
+  "text": "Rain tag dropped for Chicago Bears at Miami Dolphins (chance 30%, was 46%)",
+  "id": "115-dropped-Rain-2026-12-12T18:10"
+ },
+ {
   "time": "2026-12-12T06:10:02.372219+00:00",
   "rot": 113,
   "game": "Atlanta Falcons at Cleveland Browns",
