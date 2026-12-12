@@ -1,5 +1,16 @@
 [
  {
+  "time": "2026-12-12T06:10:02.372219+00:00",
+  "rot": 113,
+  "game": "Atlanta Falcons at Cleveland Browns",
+  "kickoff": "2026-12-13T13:00:00-05:00",
+  "kickoff_label": "Sun 12/13 1:00 PM ET",
+  "kind": "dropped",
+  "tag": "Wind",
+  "text": "Wind tag dropped for Atlanta Falcons at Cleveland Browns (wind 11 mph, was 12)",
+  "id": "113-dropped-Wind-2026-12-12T06:10"
+ },
+ {
   "time": "2026-12-12T00:10:02.222963+00:00",
   "rot": 131,
   "game": "Pittsburgh Steelers at Jacksonville Jaguars",
