@@ -1,5 +1,16 @@
 [
  {
+  "time": "2026-12-12T00:10:02.222963+00:00",
+  "rot": 131,
+  "game": "Pittsburgh Steelers at Jacksonville Jaguars",
+  "kickoff": "2026-12-14T20:15:00-05:00",
+  "kickoff_label": "Mon 12/14 8:15 PM ET",
+  "kind": "dropped",
+  "tag": "Wind",
+  "text": "Wind tag dropped for Pittsburgh Steelers at Jacksonville Jaguars (wind 10 mph, was 12)",
+  "id": "131-dropped-Wind-2026-12-12T00:10"
+ },
+ {
   "time": "2026-12-11T09:10:02.262455+00:00",
   "rot": 111,
   "game": "New Orleans Saints at Carolina Panthers",
