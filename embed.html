@@ -3,8 +3,9 @@
 #ddwx{--bg:#ffffff;--card:#f6f6f4;--ink:#191919;--ink2:#666666;--line:#e2e2df;--bar:#257de0;
  --flag:#8a4b00;--flagbg:#fff1dc;font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
  color:var(--ink);background:var(--bg);max-width:760px;margin:0 auto;padding:20px 16px 32px}
-@media (prefers-color-scheme:dark){#ddwx{--bg:#191919;--card:#232323;--ink:#efefef;--ink2:#9c9c9c;
- --line:#383838;--bar:#338ced;--flag:#ffc46b;--flagbg:#3a2a12}}
+@media (prefers-color-scheme:dark){html:not(.wxlight) #ddwx{--bg:#191919;--card:#232323;--ink:#efefef;--ink2:#9c9c9c;
+ --line:#383838;--bar:#338ced;--flag:#ffc46b;--flagbg:#3a2a12}}html.wxdark #ddwx{--bg:#191919;--card:#232323;--ink:#efefef;--ink2:#9c9c9c;
+ --line:#383838;--bar:#338ced;--flag:#ffc46b;--flagbg:#3a2a12}
 #ddwx h1{font-size:24px;margin:0 0 4px;letter-spacing:-.01em}
 #ddwx .sub{color:var(--ink2);margin:0 0 18px;font-size:14px}
 #ddwx .sub.credit{font-size:12px;margin:-12px 0 18px}#ddwx .sub.credit a{color:var(--ink2)}
@@ -120,22 +121,42 @@
 #ddwx .aln{display:inline-block;margin-right:6px;padding:0 6px;border-radius:999px;background:#c2410c;color:#fff;font-size:11px;font-weight:700;vertical-align:1px}
 #ddwx .alt{display:block;margin-left:18px;font-size:11px;font-weight:400;color:var(--ink2)}
 @media (prefers-color-scheme:dark){
- #ddwx .al{background:#2c1d10;border-color:#7c3a12}
- #ddwx .pn{background:#2a2711;border-color:#5c5214}
- #ddwx .mk.dn{background:#13233d;border-color:#28508f}
- #ddwx .mk.up{background:#2c1d10;border-color:#7c3a12}
- #ddwx .ev.add{background:#3a2410;color:#fcd34d}
- #ddwx .ev.drop{background:#2a2f36;color:#cbd5e1}
- #ddwx .qf{color:#2dd4bf}
- #ddwx .qf.cross{color:#c4b5fd}
- #ddwx .mvb .bar.hi{background:#f87171}
- #ddwx .mvc b.hi{color:#f87171}
- #ddwx .mvb .ln{border-top-color:#f87171}
- #ddwx .mvc span.wet{color:#fbbf24}
- #ddwx .slt .hl.hw{background:#3b1414;color:#fca5a5}
- #ddwx .slt .hl.hr{background:#3a2410;color:#fcd34d}
- #ddwx .slt .hl.hx{background:#33300f;color:#fde68a}
+ html:not(.wxlight) #ddwx .al{background:#2c1d10;border-color:#7c3a12}
+ html:not(.wxlight) #ddwx .pn{background:#2a2711;border-color:#5c5214}
+ html:not(.wxlight) #ddwx .mk.dn{background:#13233d;border-color:#28508f}
+ html:not(.wxlight) #ddwx .mk.up{background:#2c1d10;border-color:#7c3a12}
+ html:not(.wxlight) #ddwx .ev.add{background:#3a2410;color:#fcd34d}
+ html:not(.wxlight) #ddwx .ev.drop{background:#2a2f36;color:#cbd5e1}
+ html:not(.wxlight) #ddwx .qf{color:#2dd4bf}
+ html:not(.wxlight) #ddwx .qf.cross{color:#c4b5fd}
+ html:not(.wxlight) #ddwx .mvb .bar.hi{background:#f87171}
+ html:not(.wxlight) #ddwx .mvc b.hi{color:#f87171}
+ html:not(.wxlight) #ddwx .mvb .ln{border-top-color:#f87171}
+ html:not(.wxlight) #ddwx .mvc span.wet{color:#fbbf24}
+ html:not(.wxlight) #ddwx .slt .hl.hw{background:#3b1414;color:#fca5a5}
+ html:not(.wxlight) #ddwx .slt .hl.hr{background:#3a2410;color:#fcd34d}
+ html:not(.wxlight) #ddwx .slt .hl.hx{background:#33300f;color:#fde68a}
+ html:not(.wxlight) #ddwx .slt small.dn{color:#93c5fd}
+ html:not(.wxlight) #ddwx .slt small.up{color:#fb923c}
 }
+ html.wxdark #ddwx .al{background:#2c1d10;border-color:#7c3a12}
+ html.wxdark #ddwx .pn{background:#2a2711;border-color:#5c5214}
+ html.wxdark #ddwx .mk.dn{background:#13233d;border-color:#28508f}
+ html.wxdark #ddwx .mk.up{background:#2c1d10;border-color:#7c3a12}
+ html.wxdark #ddwx .ev.add{background:#3a2410;color:#fcd34d}
+ html.wxdark #ddwx .ev.drop{background:#2a2f36;color:#cbd5e1}
+ html.wxdark #ddwx .qf{color:#2dd4bf}
+ html.wxdark #ddwx .qf.cross{color:#c4b5fd}
+ html.wxdark #ddwx .mvb .bar.hi{background:#f87171}
+ html.wxdark #ddwx .mvc b.hi{color:#f87171}
+ html.wxdark #ddwx .mvb .ln{border-top-color:#f87171}
+ html.wxdark #ddwx .mvc span.wet{color:#fbbf24}
+ html.wxdark #ddwx .slt .hl.hw{background:#3b1414;color:#fca5a5}
+ html.wxdark #ddwx .slt .hl.hr{background:#3a2410;color:#fcd34d}
+ html.wxdark #ddwx .slt .hl.hx{background:#33300f;color:#fde68a}
+ html.wxdark #ddwx .slt small.dn{color:#93c5fd}
+ html.wxdark #ddwx .slt small.up{color:#fb923c}
+
 #ddwx .mvc span.tot{color:var(--ink);font-weight:600;border-top:1px solid var(--line);margin-top:2px;padding-top:2px}
 #ddwx .mk{margin:10px 0 0;padding:7px 10px;border-radius:8px;background:var(--bg);border:1px solid var(--line);font-size:14px}
 #ddwx .mk.dn{border-color:#93c5fd;background:#eff6ff}
@@ -153,6 +174,10 @@
 #ddwx .foot{font-size:12px;color:var(--ink2);margin-top:20px;border-top:1px solid var(--line);padding-top:12px}
 #ddwx a{color:var(--bar)}
 @media (max-width:480px){#ddwx .nums{grid-template-columns:repeat(2,1fr)}}
+#ddwx .hd{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+#ddwx .mode{flex:none;margin-top:2px;font-family:inherit;font-size:13px;font-weight:600;line-height:1;color:var(--ink);background:var(--card);
+ border:1px solid var(--line);border-radius:999px;padding:7px 12px;cursor:pointer}
+#ddwx .mode:hover{border-color:var(--ink2)}
 </style>
 <script>var WXBASE="https://deepdive-weather.github.io/nfl-weather/";
 
@@ -170,7 +195,12 @@ function render(D){
    s+='<path class="sh" d="'+d+'"/><path class="ar" d="'+d+'"/>'});
   return '<g transform="rotate('+to+' 50 50)">'+s+'</g>';
  }
- h.push('<h1>NFL Week '+esc(D.week)+' game weather</h1>');
+ // Dark/Light button on the full page only (the newsletter embed follows the reader's device).
+ var isDark=function(){var c=document.documentElement.classList;return c.contains('wxdark')||(!c.contains('wxlight')&&window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)};
+ var modeBtn=typeof WXBASE==='undefined'?'<button class="mode" type="button" onclick="wxMode(this)">'+(isDark()?'☀️ Light':'🌙 Dark')+'</button>':'';
+ window.wxMode=function(b){var dark=!isDark(),c=document.documentElement.classList;c.toggle('wxdark',dark);c.toggle('wxlight',!dark);
+  try{localStorage.setItem('ddwxTheme',dark?'dark':'light')}catch(e){}b.textContent=dark?'☀️ Light':'🌙 Dark'};
+ h.push('<div class="hd"><h1>NFL Week '+esc(D.week)+' game weather</h1>'+modeBtn+'</div>');
  h.push('<p class="sub">Updated '+esc(D.updated_label)+'. Public forecasts blended over each game, kickoff to kickoff plus 4 hours. Refreshed through the week.</p>');
  if(D.credit)h.push('<p class="sub credit">'+D.credit+'</p>');
  if(typeof WXBASE==='undefined')h.push('<div class="signup"><div><b>Know when the weather turns.</b> Get the Sunday weather read in your inbox: which games the wind or rain could swing, plus the Deep Dive&rsquo;s bets. Free.</div><a class="btn" href="'+'https://deepdivenews.beehiiv.com/subscribe?utm_source=nfl-weather-page&utm_medium=website&utm_campaign=signup-box'+'" target="_blank" rel="noopener">Get it free</a></div>');
