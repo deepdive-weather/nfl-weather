@@ -183,6 +183,9 @@
 
 function render(D){
  var el=document.getElementById('ddwx'),h=[],F=D.floors;
+ // Games come off 2 hours after they end, checked when the page opens, not only at the next rebuild (Andy 2026-12-15).
+ var on=function(x){return new Date(x.kickoff).getTime()+18900000>Date.now()};
+ D.games=D.games.filter(on);D.roofed=D.roofed.filter(on);D.alerts=(D.alerts||[]).filter(on);
  function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
  function v(x,u){return x==null?'-':esc(x)+(u||'')}
  // Three parallel arrows showing where the wind is blowing TO (the forecast gives where it comes from),
