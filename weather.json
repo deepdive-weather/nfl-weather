@@ -1,7 +1,7 @@
 {
  "week": 15,
- "updated": "2026-12-17T21:10:02.735264+00:00",
- "updated_label": "Thu 12/17, 4:10 PM ET",
+ "updated": "2026-12-18T00:10:03.113329+00:00",
+ "updated_label": "Thu 12/17, 7:10 PM ET",
  "floors": {
   "wind": 12,
   "rain": 40,
@@ -49,11 +49,11 @@
      "start": "2026-12-18T01:15:00+00:00",
      "end": "2026-12-18T02:00:00+00:00",
      "sources": 5,
-     "wind": 5,
-     "wind_hi": 5,
+     "wind": 4,
+     "wind_hi": 4,
      "gust": 7,
      "dir": "W",
-     "dir_deg": 276,
+     "dir_deg": 275,
      "temp": 66,
      "rain": 0,
      "precip_in": 0.0,
@@ -71,7 +71,7 @@
      "wind_hi": 5,
      "gust": 7,
      "dir": "WNW",
-     "dir_deg": 299,
+     "dir_deg": 298,
      "temp": 64,
      "rain": 0,
      "precip_in": 0.0,
@@ -85,11 +85,11 @@
      "start": "2026-12-18T03:05:00+00:00",
      "end": "2026-12-18T03:50:00+00:00",
      "sources": 5,
-     "wind": 4,
-     "wind_hi": 4,
-     "gust": 6,
+     "wind": 3,
+     "wind_hi": 3,
+     "gust": 5,
      "dir": "NNW",
-     "dir_deg": 333,
+     "dir_deg": 337,
      "temp": 62,
      "rain": 0,
      "precip_in": 0.0,
@@ -103,11 +103,11 @@
      "start": "2026-12-18T03:50:00+00:00",
      "end": "2026-12-18T04:35:00+00:00",
      "sources": 5,
-     "wind": 4,
-     "wind_hi": 5,
-     "gust": 6,
-     "dir": "NNW",
-     "dir_deg": 347,
+     "wind": 3,
+     "wind_hi": 4,
+     "gust": 5,
+     "dir": "N",
+     "dir_deg": 350,
      "temp": 62,
      "rain": 0,
      "precip_in": 0.0,
@@ -133,7 +133,7 @@
     },
     {
      "t": "2026-12-18T02:15:00+00:00",
-     "wind": 5,
+     "wind": 4,
      "gust": 7,
      "rain": 0,
      "temp": 63,
@@ -142,8 +142,8 @@
     },
     {
      "t": "2026-12-18T03:15:00+00:00",
-     "wind": 4,
-     "gust": 6,
+     "wind": 3,
+     "gust": 5,
      "rain": 0,
      "temp": 62,
      "sources": 5,
@@ -246,7 +246,7 @@
    "flags": [],
    "forecasts": 5,
    "forecast_winds": [
-    0,
+    1,
     4,
     6,
     6,
@@ -265,7 +265,7 @@
      "wind_hi": 6,
      "gust": 9,
      "dir": "NW",
-     "dir_deg": 317,
+     "dir_deg": 316,
      "temp": 39,
      "rain": 0,
      "precip_in": 0.0,
@@ -289,7 +289,7 @@
      "wind_hi": 6,
      "gust": 11,
      "dir": "NW",
-     "dir_deg": 315,
+     "dir_deg": 314,
      "temp": 38,
      "rain": 0,
      "precip_in": 0.0,
@@ -313,7 +313,7 @@
      "wind_hi": 6,
      "gust": 13,
      "dir": "NW",
-     "dir_deg": 310,
+     "dir_deg": 309,
      "temp": 35,
      "rain": 0,
      "precip_in": 0.0,
@@ -323,7 +323,7 @@
       "kind": "diagonal",
       "text": "Diagonal toward the S end zone",
       "end": "S",
-      "along": 5,
+      "along": 4,
       "across": 4
      },
      "clock": "6:50 PM to 7:35 PM"
@@ -337,7 +337,7 @@
      "wind_hi": 6,
      "gust": 13,
      "dir": "NW",
-     "dir_deg": 309,
+     "dir_deg": 310,
      "temp": 34,
      "rain": 0,
      "precip_in": 0.0,
@@ -381,7 +381,7 @@
      "wind": 6,
      "gust": 13,
      "rain": 0,
-     "temp": 35,
+     "temp": 34,
      "sources": 5,
      "label": "7 PM"
     },
@@ -390,7 +390,7 @@
      "wind": 5,
      "gust": 11,
      "rain": 0,
-     "temp": 34,
+     "temp": 33,
      "sources": 5,
      "label": "8 PM"
     }
@@ -487,7 +487,7 @@
     7,
     10,
     12,
-    13,
+    12,
     15
    ],
    "agreement": "forecasts differ a little",
@@ -502,8 +502,8 @@
      "wind": 11,
      "wind_hi": 12,
      "gust": 24,
-     "dir": "SW",
-     "dir_deg": 214,
+     "dir": "SSW",
+     "dir_deg": 213,
      "temp": 31,
      "rain": 10,
      "precip_in": 0.0,
@@ -523,11 +523,11 @@
      "start": "2026-12-20T02:05:00+00:00",
      "end": "2026-12-20T02:50:00+00:00",
      "sources": 5,
-     "wind": 12,
-     "wind_hi": 12,
+     "wind": 11,
+     "wind_hi": 11,
      "gust": 24,
      "dir": "SW",
-     "dir_deg": 214,
+     "dir_deg": 215,
      "temp": 31,
      "rain": 10,
      "precip_in": 0.0,
@@ -537,8 +537,8 @@
       "kind": "diagonal",
       "text": "Diagonal toward the NNW end zone",
       "end": "NNW",
-      "along": 8,
-      "across": 9
+      "along": 7,
+      "across": 8
      },
      "clock": "9:05 PM to 9:50 PM"
     },
@@ -555,7 +555,7 @@
      "temp": 31,
      "rain": 10,
      "precip_in": 0.0,
-     "snow": false,
+     "snow": true,
      "text": "31\u00b0F, feels like 22\u00b0F. Dry.",
      "field": {
       "kind": "diagonal",
@@ -571,29 +571,29 @@
      "start": "2026-12-20T03:55:00+00:00",
      "end": "2026-12-20T04:40:00+00:00",
      "sources": 5,
-     "wind": 13,
-     "wind_hi": 13,
+     "wind": 12,
+     "wind_hi": 12,
      "gust": 26,
-     "dir": "SW",
+     "dir": "SSW",
      "dir_deg": 214,
      "temp": 31,
      "rain": 10,
      "precip_in": 0.0,
-     "snow": false,
-     "text": "31\u00b0F, feels like 21\u00b0F. Dry.",
+     "snow": true,
+     "text": "31\u00b0F, feels like 22\u00b0F. Dry.",
      "field": {
       "kind": "diagonal",
       "text": "Diagonal toward the NNW end zone",
       "end": "NNW",
-      "along": 9,
-      "across": 10
+      "along": 8,
+      "across": 9
      },
      "clock": "10:55 PM to 11:40 PM"
     }
    ],
    "field_bearing": 167,
    "field_note": "The field runs SSE to NNW. With the wind blowing along the field, one offense has it at its back and the other throws and kicks into it, and they swap every quarter.",
-   "kick_note": "Kickers: About 10 mph of crosswind in the 4th quarter. Wind across the field costs field goals more than wind down it, so long kicks are riskier here.",
+   "kick_note": null,
    "venue_note": null,
    "hourly": [
     {
@@ -616,7 +616,7 @@
     },
     {
      "t": "2026-12-20T03:20:00+00:00",
-     "wind": 13,
+     "wind": 12,
      "gust": 26,
      "rain": 10,
      "temp": 31,
@@ -723,12 +723,12 @@
    "place": "Northwest Stadium, Landover, Maryland",
    "open_sides": false,
    "wind": 8,
-   "wind_hi": 8,
+   "wind_hi": 9,
    "gust": 17,
    "gust_max": 18,
-   "dir": "SW",
-   "temp": 46,
-   "temp_lo": 43,
+   "dir": "WSW",
+   "temp": 47,
+   "temp_lo": 44,
    "temp_hi": 49,
    "rain": 0,
    "precip_in": 0.0,
@@ -736,7 +736,7 @@
    "flags": [],
    "forecasts": 4,
    "forecast_winds": [
-    7,
+    8,
     8,
     8,
     9
@@ -750,21 +750,21 @@
      "start": "2026-12-20T18:00:00+00:00",
      "end": "2026-12-20T18:45:00+00:00",
      "sources": 4,
-     "wind": 8,
-     "wind_hi": 8,
+     "wind": 9,
+     "wind_hi": 9,
      "gust": 17,
-     "dir": "SW",
-     "dir_deg": 236,
-     "temp": 46,
+     "dir": "WSW",
+     "dir_deg": 237,
+     "temp": 47,
      "rain": 0,
      "precip_in": 0.0,
      "snow": false,
-     "text": "46\u00b0F, feels like 42\u00b0F. Dry.",
+     "text": "47\u00b0F, feels like 43\u00b0F. Dry.",
      "field": {
       "kind": "cross",
       "text": "Crosswind, sideline to sideline",
       "along": 4,
-      "across": 7
+      "across": 8
      },
      "clock": "1:00 PM to 1:45 PM"
     },
@@ -773,21 +773,22 @@
      "start": "2026-12-20T18:45:00+00:00",
      "end": "2026-12-20T19:30:00+00:00",
      "sources": 4,
-     "wind": 8,
-     "wind_hi": 8,
+     "wind": 9,
+     "wind_hi": 9,
      "gust": 17,
      "dir": "WSW",
-     "dir_deg": 238,
-     "temp": 46,
+     "dir_deg": 240,
+     "temp": 47,
      "rain": 0,
      "precip_in": 0.0,
      "snow": false,
-     "text": "46\u00b0F, feels like 42\u00b0F. Dry.",
+     "text": "47\u00b0F, feels like 43\u00b0F. Dry.",
      "field": {
-      "kind": "cross",
-      "text": "Crosswind, sideline to sideline",
-      "along": 4,
-      "across": 7
+      "kind": "diagonal",
+      "text": "Diagonal toward the ESE end zone",
+      "end": "ESE",
+      "along": 5,
+      "across": 8
      },
      "clock": "1:45 PM to 2:30 PM"
     },
@@ -797,19 +798,19 @@
      "end": "2026-12-20T20:35:00+00:00",
      "sources": 4,
      "wind": 8,
-     "wind_hi": 8,
+     "wind_hi": 9,
      "gust": 16,
-     "dir": "SW",
-     "dir_deg": 233,
-     "temp": 46,
+     "dir": "WSW",
+     "dir_deg": 236,
+     "temp": 47,
      "rain": 0,
      "precip_in": 0.0,
      "snow": false,
-     "text": "46\u00b0F, feels like 42\u00b0F. Dry.",
+     "text": "47\u00b0F, feels like 43\u00b0F. Dry.",
      "field": {
       "kind": "cross",
       "text": "Crosswind, sideline to sideline",
-      "along": 3,
+      "along": 4,
       "across": 7
      },
      "clock": "2:50 PM to 3:35 PM"
@@ -823,17 +824,17 @@
      "wind_hi": 8,
      "gust": 15,
      "dir": "SW",
-     "dir_deg": 226,
-     "temp": 46,
+     "dir_deg": 233,
+     "temp": 47,
      "rain": 0,
      "precip_in": 0.0,
      "snow": false,
-     "text": "46\u00b0F, feels like 42\u00b0F. Dry.",
+     "text": "47\u00b0F, feels like 43\u00b0F. Dry.",
      "field": {
       "kind": "cross",
       "text": "Crosswind, sideline to sideline",
-      "along": 2,
-      "across": 8
+      "along": 3,
+      "across": 7
      },
      "clock": "3:35 PM to 4:20 PM"
     }
@@ -845,19 +846,19 @@
    "hourly": [
     {
      "t": "2026-12-20T18:00:00+00:00",
-     "wind": 8,
+     "wind": 9,
      "gust": 17,
      "rain": 0,
-     "temp": 46,
+     "temp": 47,
      "sources": 4,
      "label": "1 PM"
     },
     {
      "t": "2026-12-20T19:00:00+00:00",
-     "wind": 8,
+     "wind": 9,
      "gust": 16,
      "rain": 0,
-     "temp": 46,
+     "temp": 47,
      "sources": 4,
      "label": "2 PM"
     },
@@ -866,7 +867,7 @@
      "wind": 8,
      "gust": 15,
      "rain": 0,
-     "temp": 46,
+     "temp": 47,
      "sources": 4,
      "label": "3 PM"
     },
@@ -953,24 +954,26 @@
    "slate_order": 1,
    "place": "Lambeau Field, Green Bay, Wisconsin",
    "open_sides": false,
-   "wind": 10,
-   "wind_hi": 10,
+   "wind": 12,
+   "wind_hi": 12,
    "gust": 25,
    "gust_max": 27,
    "dir": "WSW",
    "temp": 39,
-   "temp_lo": 35,
-   "temp_hi": 41,
+   "temp_lo": 37,
+   "temp_hi": 40,
    "rain": 1,
    "precip_in": 0.0,
    "snow": false,
-   "flags": [],
+   "flags": [
+    "Wind"
+   ],
    "forecasts": 4,
    "forecast_winds": [
-    9,
     10,
-    10,
-    12
+    11,
+    12,
+    13
    ],
    "agreement": "forecasts agree",
    "img": "img/GB.jpg",
@@ -981,22 +984,21 @@
      "start": "2026-12-20T18:00:00+00:00",
      "end": "2026-12-20T18:45:00+00:00",
      "sources": 4,
-     "wind": 10,
-     "wind_hi": 10,
+     "wind": 12,
+     "wind_hi": 12,
      "gust": 22,
      "dir": "WSW",
-     "dir_deg": 240,
+     "dir_deg": 245,
      "temp": 38,
      "rain": 1,
      "precip_in": 0.0,
      "snow": false,
-     "text": "38\u00b0F, feels like 31\u00b0F. Dry.",
+     "text": "38\u00b0F, feels like 30\u00b0F. Dry.",
      "field": {
-      "kind": "diagonal",
-      "text": "Diagonal toward the N end zone",
-      "end": "N",
+      "kind": "cross",
+      "text": "Crosswind, sideline to sideline",
       "along": 5,
-      "across": 9
+      "across": 11
      },
      "clock": "1:00 PM to 1:45 PM"
     },
@@ -1005,8 +1007,8 @@
      "start": "2026-12-20T18:45:00+00:00",
      "end": "2026-12-20T19:30:00+00:00",
      "sources": 4,
-     "wind": 10,
-     "wind_hi": 10,
+     "wind": 12,
+     "wind_hi": 12,
      "gust": 22,
      "dir": "WSW",
      "dir_deg": 242,
@@ -1014,12 +1016,12 @@
      "rain": 1,
      "precip_in": 0.0,
      "snow": false,
-     "text": "38\u00b0F, feels like 31\u00b0F. Dry.",
+     "text": "38\u00b0F, feels like 30\u00b0F. Dry.",
      "field": {
       "kind": "cross",
       "text": "Crosswind, sideline to sideline",
-      "along": 5,
-      "across": 9
+      "along": 6,
+      "across": 11
      },
      "clock": "1:45 PM to 2:30 PM"
     },
@@ -1028,11 +1030,11 @@
      "start": "2026-12-20T19:50:00+00:00",
      "end": "2026-12-20T20:35:00+00:00",
      "sources": 4,
-     "wind": 10,
-     "wind_hi": 10,
+     "wind": 12,
+     "wind_hi": 12,
      "gust": 24,
      "dir": "WSW",
-     "dir_deg": 242,
+     "dir_deg": 243,
      "temp": 39,
      "rain": 1,
      "precip_in": 0.0,
@@ -1042,7 +1044,7 @@
       "kind": "cross",
       "text": "Crosswind, sideline to sideline",
       "along": 5,
-      "across": 9
+      "across": 11
      },
      "clock": "2:50 PM to 3:35 PM"
     },
@@ -1051,34 +1053,33 @@
      "start": "2026-12-20T20:35:00+00:00",
      "end": "2026-12-20T21:20:00+00:00",
      "sources": 4,
-     "wind": 10,
-     "wind_hi": 10,
+     "wind": 11,
+     "wind_hi": 12,
      "gust": 24,
      "dir": "WSW",
-     "dir_deg": 237,
+     "dir_deg": 247,
      "temp": 39,
      "rain": 1,
      "precip_in": 0.0,
      "snow": false,
      "text": "39\u00b0F, feels like 32\u00b0F. Dry.",
      "field": {
-      "kind": "diagonal",
-      "text": "Diagonal toward the N end zone",
-      "end": "N",
-      "along": 5,
-      "across": 8
+      "kind": "cross",
+      "text": "Crosswind, sideline to sideline",
+      "along": 4,
+      "across": 10
      },
      "clock": "3:35 PM to 4:20 PM"
     }
    ],
    "field_bearing": 0,
    "field_note": "The field runs N to S. The wind blows across the field, which pushes the ball sideways on deep throws and kicks.",
-   "kick_note": null,
+   "kick_note": "Kickers: About 11 mph of crosswind in the 1st quarter. Wind across the field costs field goals more than wind down it, so long kicks are riskier here.",
    "venue_note": null,
    "hourly": [
     {
      "t": "2026-12-20T18:00:00+00:00",
-     "wind": 10,
+     "wind": 12,
      "gust": 22,
      "rain": 1,
      "temp": 38,
@@ -1087,7 +1088,7 @@
     },
     {
      "t": "2026-12-20T19:00:00+00:00",
-     "wind": 10,
+     "wind": 12,
      "gust": 22,
      "rain": 1,
      "temp": 39,
@@ -1096,7 +1097,7 @@
     },
     {
      "t": "2026-12-20T20:00:00+00:00",
-     "wind": 10,
+     "wind": 12,
      "gust": 24,
      "rain": 1,
      "temp": 39,
@@ -1105,10 +1106,10 @@
     },
     {
      "t": "2026-12-20T21:00:00+00:00",
-     "wind": 10,
+     "wind": 11,
      "gust": 21,
      "rain": 1,
-     "temp": 38,
+     "temp": 39,
      "sources": 4,
      "label": "4 PM"
     }
@@ -1162,7 +1163,7 @@
    },
    "changes": {
     "summary": [
-     "Wind steady since Mon, about 10 mph",
+     "Wind steady since Mon, about 12 mph",
      "Rain chance steady since Mon, about 1%"
     ],
     "events": [
@@ -1175,18 +1176,28 @@
       "kind": "dropped",
       "tag": "Wind",
       "when": "Wed"
+     },
+     {
+      "kind": "added",
+      "tag": "Wind",
+      "when": "today"
      }
     ]
    },
    "notes": [
     {
-     "icon": "\u2705",
-     "head": "No adjustment",
-     "text": "Nothing here should change a fantasy lineup or a prop. Play it as a normal game."
+     "icon": "\ud83c\udfaf",
+     "head": "Passing",
+     "text": "Wind like this lowers passing efficiency (about 7.3 to 6.9 yards per attempt at 12 to 14 mph in past games). Yardage and deep targets take the hit more than volume, since teams swap only about 2 to 3 passes per side for runs even past 20 mph."
+    },
+    {
+     "icon": "\ud83e\uddb5",
+     "head": "Kicking",
+     "text": "Kicks get less reliable in steady wind, extra points included (about 95 to 90 percent at 15 mph in one model). Kicker props and long field goals are the most exposed."
     }
    ],
-   "impact": "Watch",
-   "impact_score": 1
+   "impact": "Factor",
+   "impact_score": 2
   },
   {
    "rot": 411,
@@ -1205,7 +1216,7 @@
    "gust_max": 14,
    "dir": "SW",
    "temp": 52,
-   "temp_lo": 51,
+   "temp_lo": 50,
    "temp_hi": 55,
    "rain": 0,
    "precip_in": 0.0,
@@ -1231,7 +1242,7 @@
      "wind_hi": 6,
      "gust": 12,
      "dir": "SW",
-     "dir_deg": 227,
+     "dir_deg": 223,
      "temp": 51,
      "rain": 0,
      "precip_in": 0.0,
@@ -1240,7 +1251,7 @@
      "field": {
       "kind": "cross",
       "text": "Crosswind, sideline to sideline",
-      "along": 0,
+      "along": 1,
       "across": 6
      },
      "clock": "1:00 PM to 1:45 PM"
@@ -1254,7 +1265,7 @@
      "wind_hi": 6,
      "gust": 12,
      "dir": "SW",
-     "dir_deg": 228,
+     "dir_deg": 224,
      "temp": 52,
      "rain": 0,
      "precip_in": 0.0,
@@ -1263,7 +1274,7 @@
      "field": {
       "kind": "cross",
       "text": "Crosswind, sideline to sideline",
-      "along": 0,
+      "along": 1,
       "across": 6
      },
      "clock": "1:45 PM to 2:30 PM"
@@ -1277,7 +1288,7 @@
      "wind_hi": 6,
      "gust": 12,
      "dir": "SW",
-     "dir_deg": 225,
+     "dir_deg": 223,
      "temp": 52,
      "rain": 0,
      "precip_in": 0.0,
@@ -1434,10 +1445,10 @@
    "wind_hi": 9,
    "gust": 18,
    "gust_max": 19,
-   "dir": "WSW",
+   "dir": "W",
    "temp": 42,
-   "temp_lo": 37,
-   "temp_hi": 47,
+   "temp_lo": 38,
+   "temp_hi": 46,
    "rain": 2,
    "precip_in": 0.0,
    "snow": false,
@@ -1485,7 +1496,7 @@
      "wind_hi": 9,
      "gust": 18,
      "dir": "WSW",
-     "dir_deg": 256,
+     "dir_deg": 257,
      "temp": 42,
      "rain": 2,
      "precip_in": 0.0,
@@ -1508,7 +1519,7 @@
      "wind_hi": 9,
      "gust": 18,
      "dir": "WSW",
-     "dir_deg": 256,
+     "dir_deg": 257,
      "temp": 42,
      "rain": 2,
      "precip_in": 0.0,
@@ -1527,11 +1538,11 @@
      "start": "2026-12-20T20:35:00+00:00",
      "end": "2026-12-20T21:20:00+00:00",
      "sources": 4,
-     "wind": 9,
+     "wind": 8,
      "wind_hi": 9,
      "gust": 18,
      "dir": "WSW",
-     "dir_deg": 253,
+     "dir_deg": 255,
      "temp": 42,
      "rain": 2,
      "precip_in": 0.0,
@@ -1541,7 +1552,7 @@
       "kind": "cross",
       "text": "Crosswind, sideline to sideline",
       "along": 0,
-      "across": 9
+      "across": 8
      },
      "clock": "3:35 PM to 4:20 PM"
     }
@@ -1675,8 +1686,8 @@
    "flags": [],
    "forecasts": 4,
    "forecast_winds": [
-    6,
     8,
+    9,
     9,
     10
    ],
@@ -1739,7 +1750,7 @@
      "wind_hi": 9,
      "gust": 16,
      "dir": "SW",
-     "dir_deg": 220,
+     "dir_deg": 219,
      "temp": 54,
      "rain": 0,
      "precip_in": 0.0,
@@ -1761,8 +1772,8 @@
      "wind": 8,
      "wind_hi": 9,
      "gust": 17,
-     "dir": "SW",
-     "dir_deg": 215,
+     "dir": "SSW",
+     "dir_deg": 214,
      "temp": 55,
      "rain": 0,
      "precip_in": 0.0,
@@ -1898,7 +1909,7 @@
    "gust": 10,
    "gust_max": 11,
    "dir": "NE",
-   "temp": 63,
+   "temp": 64,
    "temp_lo": 62,
    "temp_hi": 66,
    "rain": 0,
@@ -1910,7 +1921,7 @@
     6,
     6,
     6,
-    7
+    8
    ],
    "agreement": "forecasts agree",
    "img": "img/TB.jpg",
@@ -1925,31 +1936,7 @@
      "wind_hi": 6,
      "gust": 10,
      "dir": "NE",
-     "dir_deg": 35,
-     "temp": 62,
-     "rain": 0,
-     "precip_in": 0.0,
-     "snow": false,
-     "text": "62\u00b0F. Dry.",
-     "field": {
-      "kind": "diagonal",
-      "text": "Diagonal toward the S end zone",
-      "end": "S",
-      "along": 5,
-      "across": 3
-     },
-     "clock": "1:00 PM to 1:45 PM"
-    },
-    {
-     "label": "2nd quarter",
-     "start": "2026-12-20T18:45:00+00:00",
-     "end": "2026-12-20T19:30:00+00:00",
-     "sources": 4,
-     "wind": 6,
-     "wind_hi": 6,
-     "gust": 10,
-     "dir": "NE",
-     "dir_deg": 37,
+     "dir_deg": 40,
      "temp": 62,
      "rain": 0,
      "precip_in": 0.0,
@@ -1962,12 +1949,12 @@
       "along": 5,
       "across": 4
      },
-     "clock": "1:45 PM to 2:30 PM"
+     "clock": "1:00 PM to 1:45 PM"
     },
     {
-     "label": "3rd quarter",
-     "start": "2026-12-20T19:50:00+00:00",
-     "end": "2026-12-20T20:35:00+00:00",
+     "label": "2nd quarter",
+     "start": "2026-12-20T18:45:00+00:00",
+     "end": "2026-12-20T19:30:00+00:00",
      "sources": 4,
      "wind": 6,
      "wind_hi": 6,
@@ -1986,18 +1973,18 @@
       "along": 5,
       "across": 4
      },
-     "clock": "2:50 PM to 3:35 PM"
+     "clock": "1:45 PM to 2:30 PM"
     },
     {
-     "label": "4th quarter",
-     "start": "2026-12-20T20:35:00+00:00",
-     "end": "2026-12-20T21:20:00+00:00",
+     "label": "3rd quarter",
+     "start": "2026-12-20T19:50:00+00:00",
+     "end": "2026-12-20T20:35:00+00:00",
      "sources": 4,
      "wind": 6,
      "wind_hi": 6,
      "gust": 10,
      "dir": "NE",
-     "dir_deg": 44,
+     "dir_deg": 46,
      "temp": 64,
      "rain": 0,
      "precip_in": 0.0,
@@ -2009,6 +1996,30 @@
       "end": "S",
       "along": 4,
       "across": 4
+     },
+     "clock": "2:50 PM to 3:35 PM"
+    },
+    {
+     "label": "4th quarter",
+     "start": "2026-12-20T20:35:00+00:00",
+     "end": "2026-12-20T21:20:00+00:00",
+     "sources": 4,
+     "wind": 6,
+     "wind_hi": 6,
+     "gust": 10,
+     "dir": "NE",
+     "dir_deg": 51,
+     "temp": 64,
+     "rain": 0,
+     "precip_in": 0.0,
+     "snow": false,
+     "text": "64\u00b0F. Dry.",
+     "field": {
+      "kind": "diagonal",
+      "text": "Diagonal toward the S end zone",
+      "end": "S",
+      "along": 4,
+      "across": 5
      },
      "clock": "3:35 PM to 4:20 PM"
     }
@@ -2032,7 +2043,7 @@
      "wind": 6,
      "gust": 10,
      "rain": 0,
-     "temp": 63,
+     "temp": 64,
      "sources": 4,
      "label": "2 PM"
     },
@@ -2128,12 +2139,12 @@
    "slate_order": 1,
    "place": "Acrisure Stadium, Pittsburgh, Pennsylvania",
    "open_sides": false,
-   "wind": 13,
+   "wind": 14,
    "wind_hi": 14,
    "gust": 24,
    "gust_max": 26,
    "dir": "SW",
-   "temp": 42,
+   "temp": 43,
    "temp_lo": 41,
    "temp_hi": 44,
    "rain": 2,
@@ -2145,7 +2156,7 @@
    "forecasts": 4,
    "forecast_winds": [
     9,
-    12,
+    13,
     14,
     15
    ],
@@ -2162,7 +2173,7 @@
      "wind_hi": 14,
      "gust": 22,
      "dir": "SW",
-     "dir_deg": 233,
+     "dir_deg": 230,
      "temp": 42,
      "rain": 2,
      "precip_in": 0.0,
@@ -2171,7 +2182,7 @@
      "field": {
       "kind": "cross",
       "text": "Crosswind, sideline to sideline",
-      "along": 3,
+      "along": 4,
       "across": 14
      },
      "clock": "1:00 PM to 1:45 PM"
@@ -2185,7 +2196,7 @@
      "wind_hi": 14,
      "gust": 22,
      "dir": "SW",
-     "dir_deg": 233,
+     "dir_deg": 231,
      "temp": 42,
      "rain": 2,
      "precip_in": 0.0,
@@ -2204,11 +2215,11 @@
      "start": "2026-12-20T19:50:00+00:00",
      "end": "2026-12-20T20:35:00+00:00",
      "sources": 4,
-     "wind": 13,
+     "wind": 14,
      "wind_hi": 14,
      "gust": 23,
      "dir": "SW",
-     "dir_deg": 233,
+     "dir_deg": 232,
      "temp": 43,
      "rain": 1,
      "precip_in": 0.0,
@@ -2218,7 +2229,7 @@
       "kind": "cross",
       "text": "Crosswind, sideline to sideline",
       "along": 3,
-      "across": 13
+      "across": 14
      },
      "clock": "2:50 PM to 3:35 PM"
     },
@@ -2231,12 +2242,12 @@
      "wind_hi": 13,
      "gust": 24,
      "dir": "SW",
-     "dir_deg": 232,
-     "temp": 42,
+     "dir_deg": 230,
+     "temp": 43,
      "rain": 1,
      "precip_in": 0.0,
      "snow": false,
-     "text": "42\u00b0F, feels like 35\u00b0F. Dry.",
+     "text": "43\u00b0F, feels like 36\u00b0F. Dry.",
      "field": {
       "kind": "cross",
       "text": "Crosswind, sideline to sideline",
@@ -2265,7 +2276,7 @@
      "wind": 14,
      "gust": 22,
      "rain": 1,
-     "temp": 42,
+     "temp": 43,
      "sources": 4,
      "label": "2 PM"
     },
@@ -2283,7 +2294,7 @@
      "wind": 13,
      "gust": 24,
      "rain": 1,
-     "temp": 42,
+     "temp": 43,
      "sources": 4,
      "label": "4 PM"
     }
@@ -2323,7 +2334,7 @@
    },
    "changes": {
     "summary": [
-     "Wind steady since Mon, about 13 mph",
+     "Wind up 3 mph since Mon (11 to 14)",
      "Rain chance steady since Mon, about 2%"
     ],
     "events": [
@@ -2392,12 +2403,12 @@
      "wind_hi": 7,
      "gust": 12,
      "dir": "SSE",
-     "dir_deg": 168,
-     "temp": 69,
+     "dir_deg": 165,
+     "temp": 70,
      "rain": 0,
      "precip_in": 0.0,
      "snow": false,
-     "text": "69\u00b0F. Dry.",
+     "text": "70\u00b0F. Dry.",
      "field": null,
      "clock": "4:25 PM to 5:10 PM"
     },
@@ -2410,7 +2421,7 @@
      "wind_hi": 7,
      "gust": 12,
      "dir": "SSE",
-     "dir_deg": 162,
+     "dir_deg": 158,
      "temp": 69,
      "rain": 0,
      "precip_in": 0.0,
@@ -2427,8 +2438,8 @@
      "wind": 7,
      "wind_hi": 7,
      "gust": 12,
-     "dir": "S",
-     "dir_deg": 169,
+     "dir": "SSE",
+     "dir_deg": 164,
      "temp": 68,
      "rain": 0,
      "precip_in": 0.0,
@@ -2446,7 +2457,7 @@
      "wind_hi": 10,
      "gust": 12,
      "dir": "S",
-     "dir_deg": 179,
+     "dir_deg": 182,
      "temp": 68,
      "rain": 6,
      "precip_in": 0.0,
@@ -2466,7 +2477,7 @@
      "wind": 7,
      "gust": 12,
      "rain": 0,
-     "temp": 69,
+     "temp": 70,
      "sources": 4,
      "label": "4 PM"
     },
@@ -2577,7 +2588,7 @@
    "gust_max": 43,
    "dir": "S",
    "temp": 58,
-   "temp_lo": 52,
+   "temp_lo": 54,
    "temp_hi": 60,
    "rain": 0,
    "precip_in": 0.0,
@@ -2587,9 +2598,9 @@
    ],
    "forecasts": 4,
    "forecast_winds": [
-    15,
+    16,
     20,
-    22,
+    23,
     23
    ],
    "agreement": "forecasts differ a little",
@@ -2601,21 +2612,21 @@
      "start": "2026-12-22T01:15:00+00:00",
      "end": "2026-12-22T02:00:00+00:00",
      "sources": 4,
-     "wind": 22,
-     "wind_hi": 22,
+     "wind": 21,
+     "wind_hi": 21,
      "gust": 42,
      "dir": "S",
-     "dir_deg": 184,
-     "temp": 58,
+     "dir_deg": 185,
+     "temp": 57,
      "rain": 0,
      "precip_in": 0.0,
      "snow": false,
-     "text": "58\u00b0F. Dry.",
+     "text": "57\u00b0F. Dry.",
      "field": {
       "kind": "diagonal",
       "text": "Diagonal toward the NW end zone",
       "end": "NW",
-      "along": 15,
+      "along": 14,
       "across": 16
      },
      "clock": "8:15 PM to 9:00 PM"
@@ -2624,54 +2635,6 @@
      "label": "2nd quarter",
      "start": "2026-12-22T02:00:00+00:00",
      "end": "2026-12-22T02:45:00+00:00",
-     "sources": 4,
-     "wind": 21,
-     "wind_hi": 21,
-     "gust": 42,
-     "dir": "S",
-     "dir_deg": 184,
-     "temp": 58,
-     "rain": 0,
-     "precip_in": 0.0,
-     "snow": false,
-     "text": "58\u00b0F. Dry.",
-     "field": {
-      "kind": "diagonal",
-      "text": "Diagonal toward the NW end zone",
-      "end": "NW",
-      "along": 14,
-      "across": 15
-     },
-     "clock": "9:00 PM to 9:45 PM"
-    },
-    {
-     "label": "3rd quarter",
-     "start": "2026-12-22T03:05:00+00:00",
-     "end": "2026-12-22T03:50:00+00:00",
-     "sources": 4,
-     "wind": 21,
-     "wind_hi": 21,
-     "gust": 42,
-     "dir": "S",
-     "dir_deg": 186,
-     "temp": 58,
-     "rain": 0,
-     "precip_in": 0.0,
-     "snow": false,
-     "text": "58\u00b0F. Dry.",
-     "field": {
-      "kind": "diagonal",
-      "text": "Diagonal toward the NW end zone",
-      "end": "NW",
-      "along": 14,
-      "across": 16
-     },
-     "clock": "10:05 PM to 10:50 PM"
-    },
-    {
-     "label": "4th quarter",
-     "start": "2026-12-22T03:50:00+00:00",
-     "end": "2026-12-22T04:35:00+00:00",
      "sources": 4,
      "wind": 21,
      "wind_hi": 21,
@@ -2690,17 +2653,65 @@
       "along": 13,
       "across": 16
      },
+     "clock": "9:00 PM to 9:45 PM"
+    },
+    {
+     "label": "3rd quarter",
+     "start": "2026-12-22T03:05:00+00:00",
+     "end": "2026-12-22T03:50:00+00:00",
+     "sources": 4,
+     "wind": 22,
+     "wind_hi": 22,
+     "gust": 42,
+     "dir": "S",
+     "dir_deg": 187,
+     "temp": 58,
+     "rain": 0,
+     "precip_in": 0.0,
+     "snow": false,
+     "text": "58\u00b0F. Dry.",
+     "field": {
+      "kind": "diagonal",
+      "text": "Diagonal toward the NW end zone",
+      "end": "NW",
+      "along": 14,
+      "across": 17
+     },
+     "clock": "10:05 PM to 10:50 PM"
+    },
+    {
+     "label": "4th quarter",
+     "start": "2026-12-22T03:50:00+00:00",
+     "end": "2026-12-22T04:35:00+00:00",
+     "sources": 4,
+     "wind": 22,
+     "wind_hi": 22,
+     "gust": 42,
+     "dir": "S",
+     "dir_deg": 188,
+     "temp": 58,
+     "rain": 0,
+     "precip_in": 0.0,
+     "snow": false,
+     "text": "58\u00b0F. Dry.",
+     "field": {
+      "kind": "diagonal",
+      "text": "Diagonal toward the NW end zone",
+      "end": "NW",
+      "along": 14,
+      "across": 17
+     },
      "clock": "10:50 PM to 11:35 PM"
     }
    ],
    "field_bearing": 137,
    "field_note": "The field runs SE to NW. With the wind blowing along the field, one offense has it at its back and the other throws and kicks into it, and they swap every quarter.",
-   "kick_note": "Kickers: About 16 mph of crosswind in the 1st quarter. Wind across the field costs field goals more than wind down it, so long kicks are riskier here. The hard end to kick toward here is the north end zone. Since 2015, extra points have gone in 92 percent of the time going north and 98 percent going south. Today the wind blows toward that end, which should help kicks going that way.",
+   "kick_note": "Kickers: About 17 mph of crosswind in the 3rd quarter. Wind across the field costs field goals more than wind down it, so long kicks are riskier here. The hard end to kick toward here is the north end zone. Since 2015, extra points have gone in 92 percent of the time going north and 98 percent going south. Today the wind blows toward that end, which should help kicks going that way.",
    "venue_note": null,
    "hourly": [
     {
      "t": "2026-12-22T01:15:00+00:00",
-     "wind": 22,
+     "wind": 21,
      "gust": 42,
      "rain": 0,
      "temp": 58,
@@ -2718,7 +2729,7 @@
     },
     {
      "t": "2026-12-22T03:15:00+00:00",
-     "wind": 21,
+     "wind": 22,
      "gust": 42,
      "rain": 0,
      "temp": 58,
@@ -2861,6 +2872,17 @@
   }
  ],
  "alerts": [
+  {
+   "time": "2026-12-18T00:10:03.113329+00:00",
+   "rot": 409,
+   "game": "Miami Dolphins at Green Bay Packers",
+   "kickoff": "2026-12-20T13:00:00-05:00",
+   "kickoff_label": "Sun 12/20 1:00 PM ET",
+   "kind": "added",
+   "tag": "Wind",
+   "text": "Wind tag added for Miami Dolphins at Green Bay Packers (wind 12 mph, was 10)",
+   "id": "409-added-Wind-2026-12-18T00:10"
+  },
   {
    "time": "2026-12-17T21:10:02.735264+00:00",
    "rot": 405,
