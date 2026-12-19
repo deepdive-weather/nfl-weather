@@ -1,7 +1,7 @@
 {
  "week": 15,
- "updated": "2026-12-19T03:10:03.143244+00:00",
- "updated_label": "Fri 12/18, 10:10 PM ET",
+ "updated": "2026-12-19T06:10:02.553322+00:00",
+ "updated_label": "Sat 12/19, 1:10 AM ET",
  "floors": {
   "wind": 12,
   "rain": 40,
@@ -23,7 +23,7 @@
    "wind": 5,
    "wind_hi": 6,
    "gust": 13,
-   "gust_max": 13,
+   "gust_max": 16,
    "dir": "NW",
    "temp": 35,
    "temp_lo": 32,
@@ -35,7 +35,7 @@
    "forecasts": 5,
    "forecast_winds": [
     2,
-    4,
+    5,
     5,
     6,
     6
@@ -49,21 +49,21 @@
      "start": "2026-12-19T22:00:00+00:00",
      "end": "2026-12-19T22:45:00+00:00",
      "sources": 5,
-     "wind": 5,
-     "wind_hi": 5,
+     "wind": 6,
+     "wind_hi": 6,
      "gust": 13,
      "dir": "NW",
-     "dir_deg": 317,
-     "temp": 37,
+     "dir_deg": 319,
+     "temp": 38,
      "rain": 0,
      "precip_in": 0.0,
      "snow": false,
-     "text": "37\u00b0F, feels like 33\u00b0F. Dry.",
+     "text": "38\u00b0F, feels like 33\u00b0F. Dry.",
      "field": {
       "kind": "diagonal",
       "text": "Diagonal toward the S end zone",
       "end": "S",
-      "along": 4,
+      "along": 5,
       "across": 3
      },
      "clock": "5:00 PM to 5:45 PM"
@@ -74,10 +74,10 @@
      "end": "2026-12-19T23:30:00+00:00",
      "sources": 5,
      "wind": 5,
-     "wind_hi": 5,
+     "wind_hi": 6,
      "gust": 13,
      "dir": "NW",
-     "dir_deg": 316,
+     "dir_deg": 317,
      "temp": 37,
      "rain": 0,
      "precip_in": 0.0,
@@ -148,10 +148,10 @@
    "hourly": [
     {
      "t": "2026-12-19T22:00:00+00:00",
-     "wind": 5,
+     "wind": 6,
      "gust": 13,
      "rain": 0,
-     "temp": 37,
+     "temp": 38,
      "sources": 5,
      "label": "5 PM"
     },
@@ -230,6 +230,18 @@
      "forecasts": 5,
      "label": "Thu",
      "pulled": "2026-12-18T03:10:17.172228+00:00",
+     "total": 39.0
+    },
+    {
+     "wind": 5,
+     "rain": 0,
+     "temp": 35,
+     "gust": 13,
+     "dir": "NW",
+     "flags": [],
+     "forecasts": 5,
+     "label": "Fri",
+     "pulled": "2026-12-19T03:10:03.143244+00:00",
      "total": 39.0
     }
    ],
@@ -481,6 +493,18 @@
      "label": "Thu",
      "pulled": "2026-12-18T03:10:17.172228+00:00",
      "total": 56.5
+    },
+    {
+     "wind": 9,
+     "rain": 18,
+     "temp": 29,
+     "gust": 26,
+     "dir": "SSW",
+     "flags": [],
+     "forecasts": 5,
+     "label": "Fri",
+     "pulled": "2026-12-19T03:10:03.143244+00:00",
+     "total": 56.5
     }
    ],
    "market": {
@@ -504,7 +528,7 @@
      {
       "kind": "dropped",
       "tag": "Wind",
-      "when": "today"
+      "when": "Fri"
      }
     ]
    },
@@ -735,6 +759,18 @@
      "forecasts": 4,
      "label": "Thu",
      "pulled": "2026-12-18T03:10:17.172228+00:00",
+     "total": 41.5
+    },
+    {
+     "wind": 8,
+     "rain": 0,
+     "temp": 46,
+     "gust": 16,
+     "dir": "SW",
+     "flags": [],
+     "forecasts": 5,
+     "label": "Fri",
+     "pulled": "2026-12-19T03:10:03.143244+00:00",
      "total": 41.5
     }
    ],
@@ -984,6 +1020,20 @@
      "label": "Thu",
      "pulled": "2026-12-18T03:10:17.172228+00:00",
      "total": 42.5
+    },
+    {
+     "wind": 12,
+     "rain": 18,
+     "temp": 38,
+     "gust": 26,
+     "dir": "W",
+     "flags": [
+      "Wind"
+     ],
+     "forecasts": 5,
+     "label": "Fri",
+     "pulled": "2026-12-19T03:10:03.143244+00:00",
+     "total": 42.5
     }
    ],
    "market": {
@@ -1012,7 +1062,7 @@
      {
       "kind": "added",
       "tag": "Wind",
-      "when": "today"
+      "when": "Fri"
      }
     ]
    },
@@ -1248,6 +1298,18 @@
      "forecasts": 4,
      "label": "Thu",
      "pulled": "2026-12-18T03:10:17.172228+00:00",
+     "total": 56.0
+    },
+    {
+     "wind": 8,
+     "rain": 0,
+     "temp": 51,
+     "gust": 18,
+     "dir": "SW",
+     "flags": [],
+     "forecasts": 5,
+     "label": "Fri",
+     "pulled": "2026-12-19T03:10:03.143244+00:00",
      "total": 56.0
     }
    ],
@@ -1492,6 +1554,18 @@
      "forecasts": 4,
      "label": "Thu",
      "pulled": "2026-12-18T03:10:17.172228+00:00",
+     "total": 41.5
+    },
+    {
+     "wind": 8,
+     "rain": 0,
+     "temp": 41,
+     "gust": 16,
+     "dir": "WSW",
+     "flags": [],
+     "forecasts": 5,
+     "label": "Fri",
+     "pulled": "2026-12-19T03:10:03.143244+00:00",
      "total": 41.5
     }
    ],
@@ -1741,6 +1815,18 @@
      "label": "Thu",
      "pulled": "2026-12-18T03:10:17.172228+00:00",
      "total": 48.0
+    },
+    {
+     "wind": 11,
+     "rain": 0,
+     "temp": 54,
+     "gust": 21,
+     "dir": "SW",
+     "flags": [],
+     "forecasts": 5,
+     "label": "Fri",
+     "pulled": "2026-12-19T03:10:03.143244+00:00",
+     "total": 48.0
     }
    ],
    "market": {
@@ -1989,6 +2075,18 @@
      "label": "Thu",
      "pulled": "2026-12-18T03:10:17.172228+00:00",
      "total": 42.5
+    },
+    {
+     "wind": 5,
+     "rain": 0,
+     "temp": 63,
+     "gust": 11,
+     "dir": "NE",
+     "flags": [],
+     "forecasts": 5,
+     "label": "Fri",
+     "pulled": "2026-12-19T03:10:03.143244+00:00",
+     "total": 42.5
     }
    ],
    "market": {
@@ -2224,6 +2322,18 @@
      "label": "Thu",
      "pulled": "2026-12-18T03:10:17.172228+00:00",
      "total": 39.0
+    },
+    {
+     "wind": 11,
+     "rain": 0,
+     "temp": 42,
+     "gust": 28,
+     "dir": "SW",
+     "flags": [],
+     "forecasts": 5,
+     "label": "Fri",
+     "pulled": "2026-12-19T03:10:03.143244+00:00",
+     "total": 39.0
     }
    ],
    "market": {
@@ -2247,7 +2357,7 @@
      {
       "kind": "dropped",
       "tag": "Wind",
-      "when": "today"
+      "when": "Fri"
      }
     ]
    },
@@ -2305,7 +2415,7 @@
      "wind_hi": 9,
      "gust": 11,
      "dir": "S",
-     "dir_deg": 178,
+     "dir_deg": 177,
      "temp": 70,
      "rain": 0,
      "precip_in": 0.0,
@@ -2359,7 +2469,7 @@
      "wind_hi": 10,
      "gust": 12,
      "dir": "S",
-     "dir_deg": 182,
+     "dir_deg": 181,
      "temp": 67,
      "rain": 3,
      "precip_in": 0.0,
@@ -2385,7 +2495,7 @@
     },
     {
      "t": "2026-12-20T22:25:00+00:00",
-     "wind": 9,
+     "wind": 10,
      "gust": 12,
      "rain": 0,
      "temp": 68,
@@ -2459,6 +2569,18 @@
      "label": "Thu",
      "pulled": "2026-12-18T03:10:17.172228+00:00",
      "total": 51.5
+    },
+    {
+     "wind": 9,
+     "rain": 5,
+     "temp": 68,
+     "gust": 12,
+     "dir": "S",
+     "flags": [],
+     "forecasts": 5,
+     "label": "Fri",
+     "pulled": "2026-12-19T03:10:03.143244+00:00",
+     "total": 51.5
     }
    ],
    "market": {
@@ -2496,9 +2618,9 @@
    "slate_order": 3,
    "place": "Arrowhead Stadium, Kansas City, Missouri",
    "open_sides": false,
-   "wind": 21,
-   "wind_hi": 22,
-   "gust": 45,
+   "wind": 20,
+   "wind_hi": 20,
+   "gust": 44,
    "gust_max": 46,
    "dir": "S",
    "temp": 57,
@@ -2510,11 +2632,12 @@
    "flags": [
     "Wind"
    ],
-   "forecasts": 4,
+   "forecasts": 5,
    "forecast_winds": [
     16,
+    19,
     20,
-    23,
+    22,
     23
    ],
    "agreement": "forecasts differ a little",
@@ -2525,12 +2648,12 @@
      "label": "1st quarter",
      "start": "2026-12-22T01:15:00+00:00",
      "end": "2026-12-22T02:00:00+00:00",
-     "sources": 4,
-     "wind": 22,
-     "wind_hi": 22,
-     "gust": 43,
+     "sources": 5,
+     "wind": 20,
+     "wind_hi": 20,
+     "gust": 42,
      "dir": "S",
-     "dir_deg": 182,
+     "dir_deg": 183,
      "temp": 57,
      "rain": 0,
      "precip_in": 0.0,
@@ -2540,8 +2663,8 @@
       "kind": "diagonal",
       "text": "Diagonal toward the NW end zone",
       "end": "NW",
-      "along": 16,
-      "across": 16
+      "along": 14,
+      "across": 14
      },
      "clock": "8:15 PM to 9:00 PM"
     },
@@ -2549,10 +2672,10 @@
      "label": "2nd quarter",
      "start": "2026-12-22T02:00:00+00:00",
      "end": "2026-12-22T02:45:00+00:00",
-     "sources": 4,
-     "wind": 21,
-     "wind_hi": 21,
-     "gust": 43,
+     "sources": 5,
+     "wind": 20,
+     "wind_hi": 20,
+     "gust": 42,
      "dir": "S",
      "dir_deg": 184,
      "temp": 57,
@@ -2573,10 +2696,10 @@
      "label": "3rd quarter",
      "start": "2026-12-22T03:05:00+00:00",
      "end": "2026-12-22T03:50:00+00:00",
-     "sources": 4,
-     "wind": 21,
-     "wind_hi": 21,
-     "gust": 44,
+     "sources": 5,
+     "wind": 20,
+     "wind_hi": 20,
+     "gust": 43,
      "dir": "S",
      "dir_deg": 186,
      "temp": 57,
@@ -2588,8 +2711,8 @@
       "kind": "diagonal",
       "text": "Diagonal toward the NW end zone",
       "end": "NW",
-      "along": 14,
-      "across": 16
+      "along": 13,
+      "across": 15
      },
      "clock": "10:05 PM to 10:50 PM"
     },
@@ -2597,10 +2720,10 @@
      "label": "4th quarter",
      "start": "2026-12-22T03:50:00+00:00",
      "end": "2026-12-22T04:35:00+00:00",
-     "sources": 4,
-     "wind": 21,
-     "wind_hi": 21,
-     "gust": 44,
+     "sources": 5,
+     "wind": 20,
+     "wind_hi": 20,
+     "gust": 43,
      "dir": "S",
      "dir_deg": 187,
      "temp": 57,
@@ -2613,50 +2736,50 @@
       "text": "Diagonal toward the NW end zone",
       "end": "NW",
       "along": 13,
-      "across": 16
+      "across": 15
      },
      "clock": "10:50 PM to 11:35 PM"
     }
    ],
    "field_bearing": 137,
    "field_note": "The field runs SE to NW. With the wind blowing along the field, one offense has it at its back and the other throws and kicks into it, and they swap every quarter.",
-   "kick_note": "Kickers: About 16 mph of crosswind in the 1st quarter. Wind across the field costs field goals more than wind down it, so long kicks are riskier here. The hard end to kick toward here is the north end zone. Since 2015, extra points have gone in 92 percent of the time going north and 98 percent going south. Today the wind blows toward that end, which should help kicks going that way.",
+   "kick_note": "Kickers: About 15 mph of crosswind in the 2nd quarter. Wind across the field costs field goals more than wind down it, so long kicks are riskier here. The hard end to kick toward here is the north end zone. Since 2015, extra points have gone in 92 percent of the time going north and 98 percent going south. Today the wind blows toward that end, which should help kicks going that way.",
    "venue_note": null,
    "hourly": [
     {
      "t": "2026-12-22T01:15:00+00:00",
-     "wind": 22,
-     "gust": 43,
+     "wind": 20,
+     "gust": 42,
      "rain": 0,
      "temp": 57,
-     "sources": 4,
+     "sources": 5,
      "label": "8 PM"
     },
     {
      "t": "2026-12-22T02:15:00+00:00",
-     "wind": 21,
-     "gust": 44,
+     "wind": 20,
+     "gust": 43,
      "rain": 0,
      "temp": 57,
-     "sources": 4,
+     "sources": 5,
      "label": "9 PM"
     },
     {
      "t": "2026-12-22T03:15:00+00:00",
-     "wind": 21,
-     "gust": 44,
+     "wind": 20,
+     "gust": 43,
      "rain": 0,
      "temp": 57,
-     "sources": 4,
+     "sources": 5,
      "label": "10 PM"
     },
     {
      "t": "2026-12-22T04:15:00+00:00",
-     "wind": 21,
-     "gust": 45,
+     "wind": 20,
+     "gust": 44,
      "rain": 0,
      "temp": 57,
-     "sources": 4,
+     "sources": 5,
      "label": "11 PM"
     }
    ],
@@ -2716,6 +2839,20 @@
      "label": "Thu",
      "pulled": "2026-12-18T03:10:17.172228+00:00",
      "total": 37.5
+    },
+    {
+     "wind": 21,
+     "rain": 0,
+     "temp": 57,
+     "gust": 45,
+     "dir": "S",
+     "flags": [
+      "Wind"
+     ],
+     "forecasts": 4,
+     "label": "Fri",
+     "pulled": "2026-12-19T03:10:03.143244+00:00",
+     "total": 37.5
     }
    ],
    "market": {
@@ -2727,7 +2864,7 @@
    },
    "changes": {
     "summary": [
-     "Wind up 4 mph since Mon (17 to 21)",
+     "Wind up 3 mph since Mon (17 to 20)",
      "Rain chance steady since Mon, about 0%"
     ],
     "events": []
