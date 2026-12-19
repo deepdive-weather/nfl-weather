@@ -1,5 +1,16 @@
 [
  {
+  "time": "2026-12-19T09:10:02.514564+00:00",
+  "rot": 409,
+  "game": "Miami Dolphins at Green Bay Packers",
+  "kickoff": "2026-12-20T13:00:00-05:00",
+  "kickoff_label": "Sun 12/20 1:00 PM ET",
+  "kind": "dropped",
+  "tag": "Wind",
+  "text": "Wind tag dropped for Miami Dolphins at Green Bay Packers (wind 11 mph, was 12)",
+  "id": "409-dropped-Wind-2026-12-19T09:10"
+ },
+ {
   "time": "2026-12-19T03:10:03.143244+00:00",
   "rot": 409,
   "game": "Miami Dolphins at Green Bay Packers",
