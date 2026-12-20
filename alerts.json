@@ -55,17 +55,6 @@
   "id": "409-added-Wind-2026-12-18T18:10"
  },
  {
-  "time": "2026-12-18T15:10:06.195238+00:00",
-  "rot": 405,
-  "game": "Chicago Bears at Buffalo Bills",
-  "kickoff": "2026-12-19T20:20:00-05:00",
-  "kickoff_label": "Sat 12/19 8:20 PM ET",
-  "kind": "dropped",
-  "tag": "Wind",
-  "text": "Wind tag dropped for Chicago Bears at Buffalo Bills (wind 11 mph, was 12)",
-  "id": "405-dropped-Wind-2026-12-18T15:10"
- },
- {
   "time": "2026-12-18T12:10:02.389377+00:00",
   "rot": 409,
   "game": "Miami Dolphins at Green Bay Packers",
@@ -108,17 +97,6 @@
   "tag": "Wind",
   "text": "Wind tag added for Miami Dolphins at Green Bay Packers (wind 12 mph, was 10)",
   "id": "409-added-Wind-2026-12-18T00:10"
- },
- {
-  "time": "2026-12-17T21:10:02.735264+00:00",
-  "rot": 405,
-  "game": "Chicago Bears at Buffalo Bills",
-  "kickoff": "2026-12-19T20:20:00-05:00",
-  "kickoff_label": "Sat 12/19 8:20 PM ET",
-  "kind": "added",
-  "tag": "Wind",
-  "text": "Wind tag added for Chicago Bears at Buffalo Bills (wind 12 mph, was 11)",
-  "id": "405-added-Wind-2026-12-17T21:10"
  },
  {
   "time": "2026-12-17T06:10:02.446587+00:00",
