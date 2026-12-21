@@ -1,7 +1,7 @@
 {
  "week": 15,
- "updated": "2026-12-21T03:10:02.713169+00:00",
- "updated_label": "Sun 12/20, 10:10 PM ET",
+ "updated": "2026-12-21T06:10:02.510389+00:00",
+ "updated_label": "Mon 12/21, 1:10 AM ET",
  "floors": {
   "wind": 12,
   "rain": 40,
@@ -36,7 +36,7 @@
    ],
    "forecasts": 5,
    "forecast_winds": [
-    19,
+    18,
     20,
     20,
     20,
@@ -79,7 +79,7 @@
      "wind_hi": 20,
      "gust": 41,
      "dir": "S",
-     "dir_deg": 184,
+     "dir_deg": 183,
      "temp": 55,
      "rain": 0,
      "precip_in": 0.0,
@@ -90,7 +90,7 @@
       "text": "Diagonal toward the NW end zone",
       "end": "NW",
       "along": 14,
-      "across": 15
+      "across": 14
      },
      "clock": "9:00 PM to 9:45 PM"
     },
@@ -187,20 +187,6 @@
    ],
    "trend": [
     {
-     "wind": 20,
-     "rain": 0,
-     "temp": 54,
-     "gust": 48,
-     "dir": "SSW",
-     "flags": [
-      "Wind"
-     ],
-     "forecasts": 3,
-     "label": "Tue",
-     "pulled": "2026-12-15T13:39:07.462393+00:00",
-     "total": 39.0
-    },
-    {
      "wind": 19,
      "rain": 1,
      "temp": 56,
@@ -255,6 +241,20 @@
      "label": "Sat",
      "pulled": "2026-12-20T03:10:02.572801+00:00",
      "total": 37.5
+    },
+    {
+     "wind": 20,
+     "rain": 0,
+     "temp": 56,
+     "gust": 45,
+     "dir": "S",
+     "flags": [
+      "Wind"
+     ],
+     "forecasts": 5,
+     "label": "Sun",
+     "pulled": "2026-12-21T03:10:02.713169+00:00",
+     "total": 37.5
     }
    ],
    "market": {
@@ -266,8 +266,8 @@
    },
    "changes": {
     "summary": [
-     "Wind steady since Tue, about 20 mph",
-     "Rain chance steady since Tue, about 0%"
+     "Wind steady since Wed, about 20 mph",
+     "Rain chance steady since Wed, about 0%"
     ],
     "events": []
    },
