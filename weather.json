@@ -1,7 +1,7 @@
 {
  "week": 15,
- "updated": "2026-12-21T00:10:02.793824+00:00",
- "updated_label": "Sun 12/20, 7:10 PM ET",
+ "updated": "2026-12-21T03:10:02.713169+00:00",
+ "updated_label": "Sun 12/20, 10:10 PM ET",
  "floors": {
   "wind": 12,
   "rain": 40,
@@ -9,241 +9,6 @@
   "cold": 25
  },
  "games": [
-  {
-   "rot": 425,
-   "away": "Dallas Cowboys",
-   "home": "Los Angeles Rams",
-   "kickoff": "2026-12-20T16:25:00-05:00",
-   "week": 15,
-   "kickoff_label": "Sun 12/20 4:25 PM ET",
-   "slate": "Sunday main slate",
-   "slate_order": 1,
-   "place": "SoFi Stadium, Inglewood, California",
-   "open_sides": true,
-   "wind": 6,
-   "wind_hi": 7,
-   "gust": 11,
-   "gust_max": 14,
-   "dir": "S",
-   "temp": 68,
-   "temp_lo": 64,
-   "temp_hi": 73,
-   "rain": 9,
-   "precip_in": 0.0,
-   "snow": false,
-   "flags": [],
-   "forecasts": 5,
-   "forecast_winds": [
-    6,
-    6,
-    7,
-    9
-   ],
-   "agreement": "forecasts agree",
-   "img": "img/LAR.jpg",
-   "img_across_m": 660,
-   "quarters": [
-    {
-     "label": "1st quarter",
-     "start": "2026-12-20T21:25:00+00:00",
-     "end": "2026-12-20T22:10:00+00:00",
-     "sources": 3,
-     "wind": 5,
-     "wind_hi": 6,
-     "gust": 10,
-     "dir": "SSE",
-     "dir_deg": 161,
-     "temp": 69,
-     "rain": 3,
-     "precip_in": 0.0,
-     "snow": false,
-     "text": "69\u00b0F. Dry.",
-     "field": null,
-     "clock": "4:25 PM to 5:10 PM"
-    },
-    {
-     "label": "2nd quarter",
-     "start": "2026-12-20T22:10:00+00:00",
-     "end": "2026-12-20T22:55:00+00:00",
-     "sources": 3,
-     "wind": 6,
-     "wind_hi": 6,
-     "gust": 10,
-     "dir": "SSE",
-     "dir_deg": 161,
-     "temp": 69,
-     "rain": 3,
-     "precip_in": 0.0,
-     "snow": false,
-     "text": "69\u00b0F. Dry.",
-     "field": null,
-     "clock": "5:10 PM to 5:55 PM"
-    },
-    {
-     "label": "3rd quarter",
-     "start": "2026-12-20T23:15:00+00:00",
-     "end": "2026-12-21T00:00:00+00:00",
-     "sources": 3,
-     "wind": 8,
-     "wind_hi": 8,
-     "gust": 11,
-     "dir": "S",
-     "dir_deg": 173,
-     "temp": 68,
-     "rain": 2,
-     "precip_in": 0.0,
-     "snow": false,
-     "text": "68\u00b0F. Dry.",
-     "field": null,
-     "clock": "6:15 PM to 7:00 PM"
-    },
-    {
-     "label": "4th quarter",
-     "start": "2026-12-21T00:00:00+00:00",
-     "end": "2026-12-21T00:45:00+00:00",
-     "sources": 4,
-     "wind": 7,
-     "wind_hi": 7,
-     "gust": 11,
-     "dir": "S",
-     "dir_deg": 184,
-     "temp": 68,
-     "rain": 5,
-     "precip_in": 0.0,
-     "snow": false,
-     "text": "68\u00b0F. Dry.",
-     "field": null,
-     "clock": "7:00 PM to 7:45 PM"
-    }
-   ],
-   "field_bearing": null,
-   "field_note": null,
-   "kick_note": null,
-   "venue_note": null,
-   "hourly": [
-    {
-     "t": "2026-12-20T21:25:00+00:00",
-     "wind": 5,
-     "gust": 10,
-     "rain": 3,
-     "temp": 69,
-     "sources": 3,
-     "label": "4 PM"
-    },
-    {
-     "t": "2026-12-20T22:25:00+00:00",
-     "wind": 7,
-     "gust": 11,
-     "rain": 3,
-     "temp": 69,
-     "sources": 3,
-     "label": "5 PM"
-    },
-    {
-     "t": "2026-12-20T23:25:00+00:00",
-     "wind": 7,
-     "gust": 11,
-     "rain": 5,
-     "temp": 68,
-     "sources": 4,
-     "label": "6 PM"
-    },
-    {
-     "t": "2026-12-21T00:25:00+00:00",
-     "wind": 7,
-     "gust": 11,
-     "rain": 5,
-     "temp": 66,
-     "sources": 4,
-     "label": "7 PM"
-    }
-   ],
-   "trend": [
-    {
-     "wind": 4,
-     "rain": 1,
-     "temp": 70,
-     "gust": 6,
-     "dir": "SSW",
-     "flags": [],
-     "forecasts": 4,
-     "label": "Tue",
-     "pulled": "2026-12-15T13:39:07.462393+00:00",
-     "total": 51.5
-    },
-    {
-     "wind": 7,
-     "rain": 4,
-     "temp": 69,
-     "gust": 9,
-     "dir": "S",
-     "flags": [],
-     "forecasts": 4,
-     "label": "Wed",
-     "pulled": "2026-12-17T03:10:02.930832+00:00",
-     "total": 51.5
-    },
-    {
-     "wind": 8,
-     "rain": 6,
-     "temp": 68,
-     "gust": 12,
-     "dir": "S",
-     "flags": [],
-     "forecasts": 4,
-     "label": "Thu",
-     "pulled": "2026-12-18T03:10:17.172228+00:00",
-     "total": 51.5
-    },
-    {
-     "wind": 9,
-     "rain": 5,
-     "temp": 68,
-     "gust": 12,
-     "dir": "S",
-     "flags": [],
-     "forecasts": 5,
-     "label": "Fri",
-     "pulled": "2026-12-19T03:10:03.143244+00:00",
-     "total": 51.5
-    },
-    {
-     "wind": 6,
-     "rain": 4,
-     "temp": 68,
-     "gust": 11,
-     "dir": "S",
-     "flags": [],
-     "forecasts": 5,
-     "label": "Sat",
-     "pulled": "2026-12-20T03:10:02.572801+00:00",
-     "total": 51.5
-    }
-   ],
-   "market": {
-    "open": 51.0,
-    "now": 51.5,
-    "move": 0.5,
-    "opened_label": "Sun 12/13",
-    "as_of": "Sat 12/19 8:47 PM ET"
-   },
-   "changes": {
-    "summary": [
-     "Wind steady since Tue, about 6 mph",
-     "Rain chance steady since Tue, about 9%"
-    ],
-    "events": []
-   },
-   "notes": [
-    {
-     "icon": "\u2705",
-     "head": "No adjustment",
-     "text": "Nothing here should change a fantasy lineup or a prop. Play it as a normal game."
-    }
-   ],
-   "impact": "None",
-   "impact_score": 0
-  },
   {
    "rot": 431,
    "away": "New England Patriots",
@@ -258,10 +23,10 @@
    "wind": 20,
    "wind_hi": 21,
    "gust": 45,
-   "gust_max": 49,
-   "dir": "SSW",
+   "gust_max": 47,
+   "dir": "S",
    "temp": 56,
-   "temp_lo": 54,
+   "temp_lo": 53,
    "temp_hi": 59,
    "rain": 0,
    "precip_in": 0.0,
@@ -272,9 +37,9 @@
    "forecasts": 5,
    "forecast_winds": [
     19,
-    19,
     20,
-    21,
+    20,
+    20,
     22
    ],
    "agreement": "forecasts agree",
@@ -288,14 +53,14 @@
      "sources": 5,
      "wind": 20,
      "wind_hi": 20,
-     "gust": 40,
+     "gust": 41,
      "dir": "S",
      "dir_deg": 182,
-     "temp": 56,
+     "temp": 55,
      "rain": 0,
      "precip_in": 0.0,
      "snow": false,
-     "text": "56\u00b0F. Dry.",
+     "text": "55\u00b0F. Dry.",
      "field": {
       "kind": "diagonal",
       "text": "Diagonal toward the NW end zone",
@@ -336,7 +101,7 @@
      "sources": 5,
      "wind": 21,
      "wind_hi": 21,
-     "gust": 42,
+     "gust": 43,
      "dir": "S",
      "dir_deg": 189,
      "temp": 56,
@@ -360,9 +125,9 @@
      "sources": 5,
      "wind": 20,
      "wind_hi": 21,
-     "gust": 42,
+     "gust": 43,
      "dir": "SSW",
-     "dir_deg": 194,
+     "dir_deg": 193,
      "temp": 56,
      "rain": 0,
      "precip_in": 0.0,
@@ -395,7 +160,7 @@
     {
      "t": "2026-12-22T02:15:00+00:00",
      "wind": 20,
-     "gust": 42,
+     "gust": 43,
      "rain": 0,
      "temp": 56,
      "sources": 5,
@@ -404,7 +169,7 @@
     {
      "t": "2026-12-22T03:15:00+00:00",
      "wind": 20,
-     "gust": 42,
+     "gust": 43,
      "rain": 0,
      "temp": 56,
      "sources": 5,
@@ -415,7 +180,7 @@
      "wind": 20,
      "gust": 45,
      "rain": 0,
-     "temp": 57,
+     "temp": 56,
      "sources": 5,
      "label": "11 PM"
     }
@@ -528,28 +293,6 @@
   }
  ],
  "roofed": [
-  {
-   "rot": 423,
-   "away": "New York Jets",
-   "home": "Arizona Cardinals",
-   "kickoff": "2026-12-20T16:05:00-05:00",
-   "week": 15,
-   "kickoff_label": "Sun 12/20 4:05 PM ET",
-   "slate": "Sunday main slate",
-   "slate_order": 1,
-   "roof": "retractable roof, expected closed"
-  },
-  {
-   "rot": 427,
-   "away": "Denver Broncos",
-   "home": "Las Vegas Raiders",
-   "kickoff": "2026-12-20T16:25:00-05:00",
-   "week": 15,
-   "kickoff_label": "Sun 12/20 4:25 PM ET",
-   "slate": "Sunday main slate",
-   "slate_order": 1,
-   "roof": "dome"
-  },
   {
    "rot": 429,
    "away": "Detroit Lions",
