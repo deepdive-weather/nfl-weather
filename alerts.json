@@ -1,5 +1,16 @@
 [
  {
+  "time": "2026-12-24T21:10:02.432159+00:00",
+  "rot": 101,
+  "game": "Houston Texans at Philadelphia Eagles",
+  "kickoff": "2026-12-24T20:15:00-05:00",
+  "kickoff_label": "Thu 12/24 8:15 PM ET",
+  "kind": "added",
+  "tag": "Wind",
+  "text": "Wind tag added for Houston Texans at Philadelphia Eagles (wind 12 mph, was 11)",
+  "id": "101-added-Wind-2026-12-24T21:10"
+ },
+ {
   "time": "2026-12-24T12:10:02.311327+00:00",
   "rot": 101,
   "game": "Houston Texans at Philadelphia Eagles",
