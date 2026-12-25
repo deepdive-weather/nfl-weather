@@ -1,5 +1,16 @@
 [
  {
+  "time": "2026-12-25T06:10:02.741788+00:00",
+  "rot": 121,
+  "game": "Los Angeles Chargers at Miami Dolphins",
+  "kickoff": "2026-12-27T13:00:00-05:00",
+  "kickoff_label": "Sun 12/27 1:00 PM ET",
+  "kind": "dropped",
+  "tag": "Rain",
+  "text": "Rain tag dropped for Los Angeles Chargers at Miami Dolphins (chance 34%, was 48%)",
+  "id": "121-dropped-Rain-2026-12-25T06:10"
+ },
+ {
   "time": "2026-12-25T03:10:03.257704+00:00",
   "rot": 111,
   "game": "Carolina Panthers at Pittsburgh Steelers",
