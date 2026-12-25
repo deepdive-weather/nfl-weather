@@ -1,5 +1,16 @@
 [
  {
+  "time": "2026-12-25T03:10:03.257704+00:00",
+  "rot": 111,
+  "game": "Carolina Panthers at Pittsburgh Steelers",
+  "kickoff": "2026-12-27T13:00:00-05:00",
+  "kickoff_label": "Sun 12/27 1:00 PM ET",
+  "kind": "added",
+  "tag": "Rain",
+  "text": "Rain tag added for Carolina Panthers at Pittsburgh Steelers (chance 40%, was 32%)",
+  "id": "111-added-Rain-2026-12-25T03:10"
+ },
+ {
   "time": "2026-12-24T21:10:02.432159+00:00",
   "rot": 101,
   "game": "Houston Texans at Philadelphia Eagles",
