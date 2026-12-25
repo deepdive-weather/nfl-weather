@@ -1,5 +1,16 @@
 [
  {
+  "time": "2026-12-25T09:10:02.324265+00:00",
+  "rot": 111,
+  "game": "Carolina Panthers at Pittsburgh Steelers",
+  "kickoff": "2026-12-27T13:00:00-05:00",
+  "kickoff_label": "Sun 12/27 1:00 PM ET",
+  "kind": "dropped",
+  "tag": "Rain",
+  "text": "Rain tag dropped for Carolina Panthers at Pittsburgh Steelers (chance 38%, was 40%)",
+  "id": "111-dropped-Rain-2026-12-25T09:10"
+ },
+ {
   "time": "2026-12-25T06:10:02.741788+00:00",
   "rot": 121,
   "game": "Los Angeles Chargers at Miami Dolphins",
@@ -20,61 +31,6 @@
   "tag": "Rain",
   "text": "Rain tag added for Carolina Panthers at Pittsburgh Steelers (chance 40%, was 32%)",
   "id": "111-added-Rain-2026-12-25T03:10"
- },
- {
-  "time": "2026-12-24T21:10:02.432159+00:00",
-  "rot": 101,
-  "game": "Houston Texans at Philadelphia Eagles",
-  "kickoff": "2026-12-24T20:15:00-05:00",
-  "kickoff_label": "Thu 12/24 8:15 PM ET",
-  "kind": "added",
-  "tag": "Wind",
-  "text": "Wind tag added for Houston Texans at Philadelphia Eagles (wind 12 mph, was 11)",
-  "id": "101-added-Wind-2026-12-24T21:10"
- },
- {
-  "time": "2026-12-24T12:10:02.311327+00:00",
-  "rot": 101,
-  "game": "Houston Texans at Philadelphia Eagles",
-  "kickoff": "2026-12-24T20:15:00-05:00",
-  "kickoff_label": "Thu 12/24 8:15 PM ET",
-  "kind": "dropped",
-  "tag": "Wind",
-  "text": "Wind tag dropped for Houston Texans at Philadelphia Eagles (wind 10 mph, was 12)",
-  "id": "101-dropped-Wind-2026-12-24T12:10"
- },
- {
-  "time": "2026-12-24T03:10:02.937496+00:00",
-  "rot": 101,
-  "game": "Houston Texans at Philadelphia Eagles",
-  "kickoff": "2026-12-24T20:15:00-05:00",
-  "kickoff_label": "Thu 12/24 8:15 PM ET",
-  "kind": "added",
-  "tag": "Wind",
-  "text": "Wind tag added for Houston Texans at Philadelphia Eagles (wind 12 mph, was 10)",
-  "id": "101-added-Wind-2026-12-24T03:10"
- },
- {
-  "time": "2026-12-23T21:10:03.014146+00:00",
-  "rot": 101,
-  "game": "Houston Texans at Philadelphia Eagles",
-  "kickoff": "2026-12-24T20:15:00-05:00",
-  "kickoff_label": "Thu 12/24 8:15 PM ET",
-  "kind": "dropped",
-  "tag": "Wind",
-  "text": "Wind tag dropped for Houston Texans at Philadelphia Eagles (wind 10 mph, was 12)",
-  "id": "101-dropped-Wind-2026-12-23T21:10"
- },
- {
-  "time": "2026-12-23T15:10:03.053929+00:00",
-  "rot": 101,
-  "game": "Houston Texans at Philadelphia Eagles",
-  "kickoff": "2026-12-24T20:15:00-05:00",
-  "kickoff_label": "Thu 12/24 8:15 PM ET",
-  "kind": "added",
-  "tag": "Wind",
-  "text": "Wind tag added for Houston Texans at Philadelphia Eagles (wind 12 mph, was 10)",
-  "id": "101-added-Wind-2026-12-23T15:10"
  },
  {
   "time": "2026-12-23T15:10:03.053929+00:00",
