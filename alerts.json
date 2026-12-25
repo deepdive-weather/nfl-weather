@@ -1,5 +1,16 @@
 [
  {
+  "time": "2026-12-25T18:10:02.922225+00:00",
+  "rot": 119,
+  "game": "Cleveland Browns at Baltimore Ravens",
+  "kickoff": "2026-12-27T13:00:00-05:00",
+  "kickoff_label": "Sun 12/27 1:00 PM ET",
+  "kind": "added",
+  "tag": "Rain",
+  "text": "Rain tag added for Cleveland Browns at Baltimore Ravens (chance 43%, was 36%)",
+  "id": "119-added-Rain-2026-12-25T18:10"
+ },
+ {
   "time": "2026-12-25T09:10:02.324265+00:00",
   "rot": 111,
   "game": "Carolina Panthers at Pittsburgh Steelers",
