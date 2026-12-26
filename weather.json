@@ -1,7 +1,7 @@
 {
  "week": 16,
- "updated": "2026-12-26T09:10:02.647734+00:00",
- "updated_label": "Sat 12/26, 4:10 AM ET",
+ "updated": "2026-12-26T12:10:02.464225+00:00",
+ "updated_label": "Sat 12/26, 7:10 AM ET",
  "floors": {
   "wind": 12,
   "rain": 40,
@@ -55,7 +55,7 @@
      "dir": "E",
      "dir_deg": 82,
      "temp": 46,
-     "rain": 3,
+     "rain": 4,
      "precip_in": 0.0,
      "snow": false,
      "text": "46\u00b0F, feels like 43\u00b0F. Dry.",
@@ -76,9 +76,9 @@
      "wind_hi": 6,
      "gust": 14,
      "dir": "E",
-     "dir_deg": 82,
+     "dir_deg": 87,
      "temp": 46,
-     "rain": 3,
+     "rain": 4,
      "precip_in": 0.0,
      "snow": false,
      "text": "46\u00b0F, feels like 43\u00b0F. Dry.",
@@ -98,17 +98,17 @@
      "wind": 6,
      "wind_hi": 6,
      "gust": 14,
-     "dir": "ENE",
-     "dir_deg": 78,
+     "dir": "E",
+     "dir_deg": 83,
      "temp": 46,
-     "rain": 8,
+     "rain": 6,
      "precip_in": 0.0,
      "snow": false,
      "text": "46\u00b0F, feels like 43\u00b0F. Dry.",
      "field": {
       "kind": "cross",
       "text": "Crosswind, sideline to sideline",
-      "along": 1,
+      "along": 2,
       "across": 6
      },
      "clock": "2:50 PM to 3:35 PM"
@@ -146,7 +146,7 @@
      "t": "2026-12-27T18:00:00+00:00",
      "wind": 6,
      "gust": 13,
-     "rain": 3,
+     "rain": 4,
      "temp": 46,
      "sources": 5,
      "label": "1 PM"
@@ -155,7 +155,7 @@
      "t": "2026-12-27T19:00:00+00:00",
      "wind": 6,
      "gust": 14,
-     "rain": 2,
+     "rain": 4,
      "temp": 47,
      "sources": 5,
      "label": "2 PM"
@@ -164,7 +164,7 @@
      "t": "2026-12-27T20:00:00+00:00",
      "wind": 6,
      "gust": 14,
-     "rain": 7,
+     "rain": 5,
      "temp": 46,
      "sources": 5,
      "label": "3 PM"
@@ -273,7 +273,7 @@
    "temp": 45,
    "temp_lo": 43,
    "temp_hi": 46,
-   "rain": 11,
+   "rain": 10,
    "precip_in": 0.0,
    "snow": false,
    "flags": [],
@@ -323,7 +323,7 @@
      "dir": "ESE",
      "dir_deg": 119,
      "temp": 45,
-     "rain": 9,
+     "rain": 10,
      "precip_in": 0.0,
      "snow": false,
      "text": "45\u00b0F. Dry.",
@@ -346,7 +346,7 @@
      "dir": "E",
      "dir_deg": 99,
      "temp": 45,
-     "rain": 8,
+     "rain": 7,
      "precip_in": 0.0,
      "snow": false,
      "text": "45\u00b0F, feels like 42\u00b0F. Dry.",
@@ -402,7 +402,7 @@
      "t": "2026-12-27T19:00:00+00:00",
      "wind": 5,
      "gust": 7,
-     "rain": 6,
+     "rain": 7,
      "temp": 45,
      "sources": 5,
      "label": "2 PM"
@@ -411,7 +411,7 @@
      "t": "2026-12-27T20:00:00+00:00",
      "wind": 4,
      "gust": 10,
-     "rain": 8,
+     "rain": 7,
      "temp": 45,
      "sources": 5,
      "label": "3 PM"
@@ -486,7 +486,7 @@
    "changes": {
     "summary": [
      "Wind steady since Mon, about 5 mph",
-     "Rain chance steady since Mon, about 11%"
+     "Rain chance steady since Mon, about 10%"
     ],
     "events": []
    },
@@ -546,7 +546,7 @@
      "dir": "NNE",
      "dir_deg": 18,
      "temp": 77,
-     "rain": 14,
+     "rain": 16,
      "precip_in": 0.01,
      "snow": false,
      "text": "77\u00b0F. Dry.",
@@ -569,10 +569,10 @@
      "dir": "N",
      "dir_deg": 353,
      "temp": 76,
-     "rain": 16,
+     "rain": 22,
      "precip_in": 0.01,
      "snow": false,
-     "text": "76\u00b0F. Dry.",
+     "text": "76\u00b0F. A slight chance of rain (22 percent, little if any).",
      "field": {
       "kind": "light",
       "text": "Too light to matter",
@@ -637,7 +637,7 @@
      "t": "2026-12-27T18:00:00+00:00",
      "wind": 3,
      "gust": 7,
-     "rain": 14,
+     "rain": 16,
      "temp": 77,
      "sources": 5,
      "label": "1 PM"
@@ -646,7 +646,7 @@
      "t": "2026-12-27T19:00:00+00:00",
      "wind": 2,
      "gust": 8,
-     "rain": 16,
+     "rain": 22,
      "temp": 76,
      "sources": 5,
      "label": "2 PM"
@@ -857,7 +857,7 @@
      "dir": "E",
      "dir_deg": 81,
      "temp": 45,
-     "rain": 5,
+     "rain": 6,
      "precip_in": 0.0,
      "snow": false,
      "text": "45\u00b0F. Dry.",
@@ -897,7 +897,7 @@
      "t": "2026-12-27T20:00:00+00:00",
      "wind": 3,
      "gust": 7,
-     "rain": 1,
+     "rain": 2,
      "temp": 45,
      "sources": 5,
      "label": "3 PM"
@@ -906,7 +906,7 @@
      "t": "2026-12-27T21:00:00+00:00",
      "wind": 3,
      "gust": 6,
-     "rain": 5,
+     "rain": 6,
      "temp": 45,
      "sources": 5,
      "label": "4 PM"
