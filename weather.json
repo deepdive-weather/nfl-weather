@@ -1,7 +1,7 @@
 {
  "week": 16,
- "updated": "2026-12-28T06:10:02.412289+00:00",
- "updated_label": "Mon 12/28, 1:10 AM ET",
+ "updated": "2026-12-28T09:10:02.483500+00:00",
+ "updated_label": "Mon 12/28, 4:10 AM ET",
  "floors": {
   "wind": 12,
   "rain": 40,
@@ -10,17 +10,6 @@
  },
  "games": [],
  "roofed": [
-  {
-   "rot": 129,
-   "away": "Jacksonville Jaguars",
-   "home": "Dallas Cowboys",
-   "kickoff": "2026-12-27T20:20:00-05:00",
-   "week": 16,
-   "kickoff_label": "Sun 12/27 8:20 PM ET",
-   "slate": "Sunday night",
-   "slate_order": 2,
-   "roof": "retractable roof, expected closed"
-  },
   {
    "rot": 131,
    "away": "New York Giants",
