@@ -1,5 +1,38 @@
 [
  {
+  "time": "2026-12-29T00:10:03.144262+00:00",
+  "rot": 430,
+  "game": "Philadelphia Eagles at San Francisco 49ers",
+  "kickoff": "2027-01-03T16:25:00-05:00",
+  "kickoff_label": "Sun 01/03 4:25 PM ET",
+  "kind": "added",
+  "tag": "Wind",
+  "text": "Wind tag added for Philadelphia Eagles at San Francisco 49ers (wind 14 mph, was 11)",
+  "id": "430-added-Wind-2026-12-29T00:10"
+ },
+ {
+  "time": "2026-12-29T00:10:03.144262+00:00",
+  "rot": 432,
+  "game": "Houston Texans at Green Bay Packers",
+  "kickoff": "2027-01-04T20:15:00-05:00",
+  "kickoff_label": "Mon 01/04 8:15 PM ET",
+  "kind": "added",
+  "tag": "Rain",
+  "text": "Rain tag added for Houston Texans at Green Bay Packers (chance 45%, was 35%)",
+  "id": "432-added-Rain-2026-12-29T00:10"
+ },
+ {
+  "time": "2026-12-29T00:10:03.144262+00:00",
+  "rot": 432,
+  "game": "Houston Texans at Green Bay Packers",
+  "kickoff": "2027-01-04T20:15:00-05:00",
+  "kickoff_label": "Mon 01/04 8:15 PM ET",
+  "kind": "added",
+  "tag": "Wind",
+  "text": "Wind tag added for Houston Texans at Green Bay Packers (wind 12 mph, was 9)",
+  "id": "432-added-Wind-2026-12-29T00:10"
+ },
+ {
   "time": "2026-12-28T18:10:02.894481+00:00",
   "rot": 430,
   "game": "Philadelphia Eagles at San Francisco 49ers",
