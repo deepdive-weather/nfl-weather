@@ -1,5 +1,16 @@
 [
  {
+  "time": "2026-12-30T06:10:02.666205+00:00",
+  "rot": 428,
+  "game": "Detroit Lions at Chicago Bears",
+  "kickoff": "2027-01-03T16:25:00-05:00",
+  "kickoff_label": "Sun 01/03 4:25 PM ET",
+  "kind": "added",
+  "tag": "Wind",
+  "text": "Wind tag added for Detroit Lions at Chicago Bears (wind 14 mph, was 11)",
+  "id": "428-added-Wind-2026-12-30T06:10"
+ },
+ {
   "time": "2026-12-29T00:10:03.144262+00:00",
   "rot": 430,
   "game": "Philadelphia Eagles at San Francisco 49ers",
