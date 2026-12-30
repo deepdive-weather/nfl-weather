@@ -1,5 +1,27 @@
 [
  {
+  "time": "2026-12-30T09:10:02.598198+00:00",
+  "rot": 431,
+  "game": "Houston Texans at Green Bay Packers",
+  "kickoff": "2027-01-04T20:15:00-05:00",
+  "kickoff_label": "Mon 01/04 8:15 PM ET",
+  "kind": "added",
+  "tag": "Rain",
+  "text": "Rain tag added for Houston Texans at Green Bay Packers (chance 48%, was 44%)",
+  "id": "431-added-Rain-2026-12-30T09:10"
+ },
+ {
+  "time": "2026-12-30T09:10:02.598198+00:00",
+  "rot": 431,
+  "game": "Houston Texans at Green Bay Packers",
+  "kickoff": "2027-01-04T20:15:00-05:00",
+  "kickoff_label": "Mon 01/04 8:15 PM ET",
+  "kind": "dropped",
+  "tag": "Rain or snow",
+  "text": "Rain or snow tag dropped for Houston Texans at Green Bay Packers (chance 48%, was 44%)",
+  "id": "431-dropped-Rain or snow-2026-12-30T09:10"
+ },
+ {
   "time": "2026-12-30T06:10:02.666205+00:00",
   "rot": 428,
   "game": "Detroit Lions at Chicago Bears",
