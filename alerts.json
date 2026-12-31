@@ -1,5 +1,16 @@
 [
  {
+  "time": "2026-12-31T15:10:03.222081+00:00",
+  "rot": 405,
+  "game": "Kansas City Chiefs at Los Angeles Chargers",
+  "kickoff": "2027-01-02T20:00:00-05:00",
+  "kickoff_label": "Sat 01/02 8:00 PM ET",
+  "kind": "dropped",
+  "tag": "Wind",
+  "text": "Wind tag dropped for Kansas City Chiefs at Los Angeles Chargers (wind 9 mph, was 12)",
+  "id": "405-dropped-Wind-2026-12-31T15:10"
+ },
+ {
   "time": "2026-12-31T12:10:03.556675+00:00",
   "rot": 405,
   "game": "Kansas City Chiefs at Los Angeles Chargers",
