@@ -1,5 +1,16 @@
 [
  {
+  "time": "2026-12-31T03:10:03.951896+00:00",
+  "rot": 431,
+  "game": "Houston Texans at Green Bay Packers",
+  "kickoff": "2027-01-04T20:15:00-05:00",
+  "kickoff_label": "Mon 01/04 8:15 PM ET",
+  "kind": "added",
+  "tag": "Rain",
+  "text": "Rain tag added for Houston Texans at Green Bay Packers (chance 45%, was 33%)",
+  "id": "431-added-Rain-2026-12-31T03:10"
+ },
+ {
   "time": "2026-12-30T21:10:02.751030+00:00",
   "rot": 431,
   "game": "Houston Texans at Green Bay Packers",

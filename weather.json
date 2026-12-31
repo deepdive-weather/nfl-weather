@@ -1,7 +1,7 @@
 {
  "week": 17,
- "updated": "2026-12-30T21:10:02.751030+00:00",
- "updated_label": "Wed 12/30, 4:10 PM ET",
+ "updated": "2026-12-31T03:10:03.951896+00:00",
+ "updated_label": "Wed 12/30, 10:10 PM ET",
  "floors": {
   "wind": 12,
   "rain": 40,
@@ -35,7 +35,7 @@
    "forecasts": 5,
    "forecast_winds": [
     2,
-    2,
+    3,
     4,
     5,
     7
@@ -55,7 +55,7 @@
      "dir": "S",
      "dir_deg": 172,
      "temp": 34,
-     "rain": 1,
+     "rain": 0,
      "precip_in": 0.0,
      "snow": false,
      "text": "34\u00b0F, feels like 30\u00b0F. Dry.",
@@ -76,12 +76,12 @@
      "wind_hi": 4,
      "gust": 10,
      "dir": "S",
-     "dir_deg": 171,
-     "temp": 33,
+     "dir_deg": 172,
+     "temp": 32,
      "rain": 0,
      "precip_in": 0.0,
      "snow": false,
-     "text": "33\u00b0F, feels like 29\u00b0F. Dry.",
+     "text": "32\u00b0F, feels like 28\u00b0F. Dry.",
      "field": {
       "kind": "light",
       "text": "Too light to matter",
@@ -98,8 +98,8 @@
      "wind": 4,
      "wind_hi": 4,
      "gust": 10,
-     "dir": "SSE",
-     "dir_deg": 169,
+     "dir": "S",
+     "dir_deg": 171,
      "temp": 32,
      "rain": 0,
      "precip_in": 0.0,
@@ -121,8 +121,8 @@
      "wind": 4,
      "wind_hi": 4,
      "gust": 10,
-     "dir": "SSE",
-     "dir_deg": 169,
+     "dir": "S",
+     "dir_deg": 171,
      "temp": 32,
      "rain": 0,
      "precip_in": 0.0,
@@ -156,7 +156,7 @@
      "wind": 4,
      "gust": 10,
      "rain": 0,
-     "temp": 33,
+     "temp": 32,
      "sources": 5,
      "label": "9 PM"
     },
@@ -229,9 +229,9 @@
    "place": "EverBank Stadium, Jacksonville, Florida",
    "open_sides": false,
    "wind": 4,
-   "wind_hi": 5,
+   "wind_hi": 4,
    "gust": 7,
-   "gust_max": 8,
+   "gust_max": 7,
    "dir": "W",
    "temp": 59,
    "temp_lo": 55,
@@ -243,7 +243,7 @@
    "forecasts": 4,
    "forecast_winds": [
     2,
-    4,
+    3,
     4,
     5
    ],
@@ -304,9 +304,9 @@
      "sources": 4,
      "wind": 4,
      "wind_hi": 4,
-     "gust": 7,
+     "gust": 6,
      "dir": "W",
-     "dir_deg": 264,
+     "dir_deg": 265,
      "temp": 58,
      "rain": 0,
      "precip_in": 0.0,
@@ -327,7 +327,7 @@
      "sources": 4,
      "wind": 4,
      "wind_hi": 4,
-     "gust": 6,
+     "gust": 5,
      "dir": "W",
      "dir_deg": 264,
      "temp": 57,
@@ -369,10 +369,10 @@
     },
     {
      "t": "2027-01-02T23:30:00+00:00",
-     "wind": 4,
-     "gust": 7,
+     "wind": 3,
+     "gust": 6,
      "rain": 0,
-     "temp": 59,
+     "temp": 58,
      "sources": 4,
      "label": "6 PM"
     },
@@ -419,11 +419,11 @@
    "slate_order": -0.5,
    "place": "SoFi Stadium, Inglewood, California",
    "open_sides": true,
-   "wind": 10,
-   "wind_hi": 13,
-   "gust": 14,
+   "wind": 9,
+   "wind_hi": 11,
+   "gust": 15,
    "gust_max": 16,
-   "dir": "WNW",
+   "dir": "NW",
    "temp": 58,
    "temp_lo": 56,
    "temp_hi": 61,
@@ -433,12 +433,12 @@
    "flags": [],
    "forecasts": 4,
    "forecast_winds": [
-    4,
-    10,
+    2,
+    8,
     10,
     12
    ],
-   "agreement": "forecasts differ a little",
+   "agreement": "forecasts split",
    "img": "img/LAC.jpg",
    "img_across_m": 660,
    "quarters": [
@@ -447,11 +447,11 @@
      "start": "2027-01-03T01:00:00+00:00",
      "end": "2027-01-03T01:45:00+00:00",
      "sources": 4,
-     "wind": 13,
-     "wind_hi": 13,
-     "gust": 14,
-     "dir": "W",
-     "dir_deg": 280,
+     "wind": 11,
+     "wind_hi": 11,
+     "gust": 15,
+     "dir": "WNW",
+     "dir_deg": 301,
      "temp": 60,
      "rain": 0,
      "precip_in": 0.0,
@@ -465,16 +465,16 @@
      "start": "2027-01-03T01:45:00+00:00",
      "end": "2027-01-03T02:30:00+00:00",
      "sources": 4,
-     "wind": 12,
-     "wind_hi": 13,
-     "gust": 14,
+     "wind": 10,
+     "wind_hi": 11,
+     "gust": 15,
      "dir": "WNW",
-     "dir_deg": 285,
-     "temp": 60,
+     "dir_deg": 298,
+     "temp": 59,
      "rain": 0,
      "precip_in": 0.0,
      "snow": false,
-     "text": "60\u00b0F. Dry.",
+     "text": "59\u00b0F. Dry.",
      "field": null,
      "clock": "8:45 PM to 9:30 PM"
     },
@@ -483,11 +483,11 @@
      "start": "2027-01-03T02:50:00+00:00",
      "end": "2027-01-03T03:35:00+00:00",
      "sources": 4,
-     "wind": 9,
-     "wind_hi": 10,
-     "gust": 13,
-     "dir": "WNW",
-     "dir_deg": 296,
+     "wind": 8,
+     "wind_hi": 9,
+     "gust": 14,
+     "dir": "NW",
+     "dir_deg": 310,
      "temp": 58,
      "rain": 0,
      "precip_in": 0.0,
@@ -502,10 +502,10 @@
      "end": "2027-01-03T04:20:00+00:00",
      "sources": 4,
      "wind": 8,
-     "wind_hi": 9,
+     "wind_hi": 8,
      "gust": 13,
      "dir": "NW",
-     "dir_deg": 308,
+     "dir_deg": 318,
      "temp": 57,
      "rain": 0,
      "precip_in": 0.0,
@@ -522,8 +522,8 @@
    "hourly": [
     {
      "t": "2027-01-03T01:00:00+00:00",
-     "wind": 13,
-     "gust": 14,
+     "wind": 11,
+     "gust": 15,
      "rain": 0,
      "temp": 60,
      "sources": 4,
@@ -531,8 +531,8 @@
     },
     {
      "t": "2027-01-03T02:00:00+00:00",
-     "wind": 10,
-     "gust": 13,
+     "wind": 9,
+     "gust": 14,
      "rain": 0,
      "temp": 59,
      "sources": 4,
@@ -541,7 +541,7 @@
     {
      "t": "2027-01-03T03:00:00+00:00",
      "wind": 8,
-     "gust": 12,
+     "gust": 13,
      "rain": 0,
      "temp": 58,
      "sources": 4,
@@ -549,7 +549,7 @@
     },
     {
      "t": "2027-01-03T04:00:00+00:00",
-     "wind": 9,
+     "wind": 7,
      "gust": 13,
      "rain": 0,
      "temp": 57,
@@ -580,7 +580,7 @@
    },
    "changes": {
     "summary": [
-     "Wind steady since Mon, about 10 mph",
+     "Wind steady since Mon, about 9 mph",
      "Rain chance steady since Mon, about 0%"
     ],
     "events": []
@@ -606,14 +606,14 @@
    "slate_order": 2,
    "place": "Gillette Stadium, Foxborough, Massachusetts",
    "open_sides": false,
-   "wind": 7,
-   "wind_hi": 7,
-   "gust": 23,
-   "gust_max": 25,
+   "wind": 9,
+   "wind_hi": 9,
+   "gust": 24,
+   "gust_max": 27,
    "dir": "N",
    "temp": 27,
    "temp_lo": 24,
-   "temp_hi": 28,
+   "temp_hi": 29,
    "rain": 2,
    "precip_in": 0.0,
    "snow": false,
@@ -621,11 +621,11 @@
    "forecasts": 4,
    "forecast_winds": [
     5,
-    5,
     8,
-    9
+    9,
+    10
    ],
-   "agreement": "forecasts agree",
+   "agreement": "forecasts differ a little",
    "img": "img/NE.jpg",
    "img_across_m": 340,
    "quarters": [
@@ -634,22 +634,22 @@
      "start": "2027-01-04T01:20:00+00:00",
      "end": "2027-01-04T02:05:00+00:00",
      "sources": 4,
-     "wind": 7,
-     "wind_hi": 7,
-     "gust": 23,
+     "wind": 8,
+     "wind_hi": 9,
+     "gust": 24,
      "dir": "N",
      "dir_deg": 354,
-     "temp": 27,
+     "temp": 28,
      "rain": 2,
      "precip_in": 0.0,
      "snow": false,
-     "text": "27\u00b0F, feels like 19\u00b0F. Dry.",
+     "text": "28\u00b0F, feels like 20\u00b0F. Dry.",
      "field": {
       "kind": "down",
       "text": "Down the field toward the SSE end zone",
       "end": "SSE",
-      "along": 7,
-      "across": 1
+      "along": 8,
+      "across": 2
      },
      "clock": "8:20 PM to 9:05 PM"
     },
@@ -658,21 +658,21 @@
      "start": "2027-01-04T02:05:00+00:00",
      "end": "2027-01-04T02:50:00+00:00",
      "sources": 4,
-     "wind": 7,
-     "wind_hi": 7,
-     "gust": 23,
+     "wind": 9,
+     "wind_hi": 9,
+     "gust": 24,
      "dir": "N",
-     "dir_deg": 355,
-     "temp": 27,
+     "dir_deg": 353,
+     "temp": 28,
      "rain": 1,
      "precip_in": 0.0,
      "snow": false,
-     "text": "27\u00b0F, feels like 19\u00b0F. Dry.",
+     "text": "28\u00b0F, feels like 19\u00b0F. Dry.",
      "field": {
       "kind": "down",
       "text": "Down the field toward the SSE end zone",
       "end": "SSE",
-      "along": 7,
+      "along": 9,
       "across": 2
      },
      "clock": "9:05 PM to 9:50 PM"
@@ -682,21 +682,21 @@
      "start": "2027-01-04T03:10:00+00:00",
      "end": "2027-01-04T03:55:00+00:00",
      "sources": 4,
-     "wind": 7,
-     "wind_hi": 7,
-     "gust": 22,
+     "wind": 9,
+     "wind_hi": 9,
+     "gust": 23,
      "dir": "N",
-     "dir_deg": 357,
+     "dir_deg": 354,
      "temp": 27,
      "rain": 1,
      "precip_in": 0.0,
      "snow": false,
-     "text": "27\u00b0F, feels like 19\u00b0F. Dry.",
+     "text": "27\u00b0F, feels like 18\u00b0F. Dry.",
      "field": {
       "kind": "down",
       "text": "Down the field toward the SSE end zone",
       "end": "SSE",
-      "along": 7,
+      "along": 9,
       "across": 2
      },
      "clock": "10:10 PM to 10:55 PM"
@@ -706,44 +706,44 @@
      "start": "2027-01-04T03:55:00+00:00",
      "end": "2027-01-04T04:40:00+00:00",
      "sources": 4,
-     "wind": 7,
-     "wind_hi": 7,
-     "gust": 22,
+     "wind": 9,
+     "wind_hi": 9,
+     "gust": 23,
      "dir": "N",
      "dir_deg": 356,
-     "temp": 26,
+     "temp": 27,
      "rain": 1,
      "precip_in": 0.0,
      "snow": false,
-     "text": "26\u00b0F, feels like 18\u00b0F. Dry.",
+     "text": "27\u00b0F, feels like 18\u00b0F. Dry.",
      "field": {
       "kind": "down",
       "text": "Down the field toward the SSE end zone",
       "end": "SSE",
-      "along": 7,
+      "along": 9,
       "across": 2
      },
      "clock": "10:55 PM to 11:40 PM"
     }
    ],
    "field_bearing": 162,
-   "field_note": "The field runs SSE to NNW.",
-   "kick_note": "Kickers: The hard end to kick toward here is the open north end, by the lighthouse. Kickoffs reach the end zone for a touchback 40 percent of the time going north and 48 percent going south.",
+   "field_note": "The field runs SSE to NNW. With the wind blowing along the field, one offense has it at its back and the other throws and kicks into it, and they swap every quarter.",
+   "kick_note": "Kickers: The hard end to kick toward here is the open north end, by the lighthouse. Kickoffs reach the end zone for a touchback 40 percent of the time going north and 48 percent going south. Today the wind blows away from that end, so kicks toward it go into the wind.",
    "venue_note": null,
    "hourly": [
     {
      "t": "2027-01-04T01:20:00+00:00",
-     "wind": 7,
-     "gust": 23,
+     "wind": 8,
+     "gust": 24,
      "rain": 2,
-     "temp": 27,
+     "temp": 28,
      "sources": 4,
      "label": "8 PM"
     },
     {
      "t": "2027-01-04T02:20:00+00:00",
-     "wind": 7,
-     "gust": 23,
+     "wind": 9,
+     "gust": 24,
      "rain": 1,
      "temp": 27,
      "sources": 4,
@@ -751,8 +751,8 @@
     },
     {
      "t": "2027-01-04T03:20:00+00:00",
-     "wind": 7,
-     "gust": 22,
+     "wind": 9,
+     "gust": 23,
      "rain": 1,
      "temp": 27,
      "sources": 4,
@@ -760,10 +760,10 @@
     },
     {
      "t": "2027-01-04T04:20:00+00:00",
-     "wind": 7,
-     "gust": 22,
+     "wind": 9,
+     "gust": 23,
      "rain": 1,
-     "temp": 26,
+     "temp": 27,
      "sources": 4,
      "label": "11 PM"
     }
@@ -791,7 +791,7 @@
    },
    "changes": {
     "summary": [
-     "Wind steady since Mon, about 7 mph",
+     "Wind up 3 mph since Mon (6 to 9)",
      "Rain chance steady since Mon, about 2%"
     ],
     "events": []
@@ -803,8 +803,8 @@
      "text": "Nothing here should change a fantasy lineup or a prop. Play it as a normal game."
     }
    ],
-   "impact": "None",
-   "impact_score": 0
+   "impact": "Watch",
+   "impact_score": 1
   },
   {
    "rot": 409,
@@ -817,13 +817,13 @@
    "slate_order": 1,
    "place": "Raymond James Stadium, Tampa, Florida",
    "open_sides": false,
-   "wind": 7,
+   "wind": 6,
    "wind_hi": 7,
    "gust": 9,
    "gust_max": 10,
    "dir": "E",
    "temp": 70,
-   "temp_lo": 68,
+   "temp_lo": 69,
    "temp_hi": 73,
    "rain": 0,
    "precip_in": 0.0,
@@ -832,8 +832,8 @@
    "forecasts": 4,
    "forecast_winds": [
     6,
-    7,
-    7,
+    6,
+    6,
     7
    ],
    "agreement": "forecasts agree",
@@ -849,7 +849,7 @@
      "wind_hi": 7,
      "gust": 9,
      "dir": "E",
-     "dir_deg": 86,
+     "dir_deg": 92,
      "temp": 69,
      "rain": 0,
      "precip_in": 0.0,
@@ -868,11 +868,11 @@
      "start": "2027-01-03T18:45:00+00:00",
      "end": "2027-01-03T19:30:00+00:00",
      "sources": 4,
-     "wind": 7,
+     "wind": 6,
      "wind_hi": 7,
      "gust": 9,
      "dir": "E",
-     "dir_deg": 89,
+     "dir_deg": 94,
      "temp": 70,
      "rain": 0,
      "precip_in": 0.0,
@@ -882,7 +882,7 @@
       "kind": "cross",
       "text": "Crosswind, sideline to sideline",
       "along": 0,
-      "across": 7
+      "across": 6
      },
      "clock": "1:45 PM to 2:30 PM"
     },
@@ -891,11 +891,11 @@
      "start": "2027-01-03T19:50:00+00:00",
      "end": "2027-01-03T20:35:00+00:00",
      "sources": 4,
-     "wind": 7,
-     "wind_hi": 7,
+     "wind": 6,
+     "wind_hi": 6,
      "gust": 9,
      "dir": "E",
-     "dir_deg": 89,
+     "dir_deg": 93,
      "temp": 70,
      "rain": 0,
      "precip_in": 0.0,
@@ -905,7 +905,7 @@
       "kind": "cross",
       "text": "Crosswind, sideline to sideline",
       "along": 0,
-      "across": 7
+      "across": 6
      },
      "clock": "2:50 PM to 3:35 PM"
     },
@@ -914,11 +914,11 @@
      "start": "2027-01-03T20:35:00+00:00",
      "end": "2027-01-03T21:20:00+00:00",
      "sources": 4,
-     "wind": 7,
-     "wind_hi": 7,
+     "wind": 6,
+     "wind_hi": 6,
      "gust": 9,
      "dir": "E",
-     "dir_deg": 88,
+     "dir_deg": 90,
      "temp": 70,
      "rain": 0,
      "precip_in": 0.0,
@@ -928,7 +928,7 @@
       "kind": "cross",
       "text": "Crosswind, sideline to sideline",
       "along": 0,
-      "across": 7
+      "across": 6
      },
      "clock": "3:35 PM to 4:20 PM"
     }
@@ -949,7 +949,7 @@
     },
     {
      "t": "2027-01-03T19:00:00+00:00",
-     "wind": 7,
+     "wind": 6,
      "gust": 9,
      "rain": 0,
      "temp": 70,
@@ -958,7 +958,7 @@
     },
     {
      "t": "2027-01-03T20:00:00+00:00",
-     "wind": 7,
+     "wind": 6,
      "gust": 9,
      "rain": 0,
      "temp": 70,
@@ -967,7 +967,7 @@
     },
     {
      "t": "2027-01-03T21:00:00+00:00",
-     "wind": 7,
+     "wind": 6,
      "gust": 9,
      "rain": 0,
      "temp": 70,
@@ -998,7 +998,7 @@
    },
    "changes": {
     "summary": [
-     "Wind steady since Mon, about 7 mph",
+     "Wind down 3 mph since Mon (9 to 6)",
      "Rain chance steady since Mon, about 0%"
     ],
     "events": []
@@ -1024,10 +1024,10 @@
    "slate_order": 1,
    "place": "MetLife Stadium, East Rutherford, New Jersey",
    "open_sides": false,
-   "wind": 8,
+   "wind": 9,
    "wind_hi": 10,
-   "gust": 20,
-   "gust_max": 21,
+   "gust": 23,
+   "gust_max": 25,
    "dir": "N",
    "temp": 39,
    "temp_lo": 36,
@@ -1040,10 +1040,10 @@
    "forecast_winds": [
     6,
     8,
-    9,
-    10
+    10,
+    11
    ],
-   "agreement": "forecasts agree",
+   "agreement": "forecasts differ a little",
    "img": "img/NYJ.jpg",
    "img_across_m": 340,
    "quarters": [
@@ -1054,9 +1054,9 @@
      "sources": 4,
      "wind": 10,
      "wind_hi": 10,
-     "gust": 20,
+     "gust": 21,
      "dir": "N",
-     "dir_deg": 355,
+     "dir_deg": 356,
      "temp": 39,
      "rain": 2,
      "precip_in": 0.0,
@@ -1076,22 +1076,22 @@
      "start": "2027-01-03T18:45:00+00:00",
      "end": "2027-01-03T19:30:00+00:00",
      "sources": 4,
-     "wind": 9,
+     "wind": 10,
      "wind_hi": 10,
-     "gust": 20,
+     "gust": 22,
      "dir": "N",
-     "dir_deg": 355,
+     "dir_deg": 356,
      "temp": 39,
      "rain": 2,
      "precip_in": 0.0,
      "snow": false,
-     "text": "39\u00b0F, feels like 33\u00b0F. Dry.",
+     "text": "39\u00b0F, feels like 32\u00b0F. Dry.",
      "field": {
       "kind": "down",
       "text": "Down the field toward the SSE end zone",
       "end": "SSE",
-      "along": 9,
-      "across": 1
+      "along": 10,
+      "across": 2
      },
      "clock": "1:45 PM to 2:30 PM"
     },
@@ -1102,7 +1102,7 @@
      "sources": 4,
      "wind": 9,
      "wind_hi": 9,
-     "gust": 20,
+     "gust": 22,
      "dir": "N",
      "dir_deg": 355,
      "temp": 39,
@@ -1125,10 +1125,10 @@
      "end": "2027-01-03T21:20:00+00:00",
      "sources": 4,
      "wind": 8,
-     "wind_hi": 8,
-     "gust": 19,
+     "wind_hi": 9,
+     "gust": 22,
      "dir": "N",
-     "dir_deg": 355,
+     "dir_deg": 354,
      "temp": 39,
      "rain": 1,
      "precip_in": 0.0,
@@ -1152,7 +1152,7 @@
     {
      "t": "2027-01-03T18:00:00+00:00",
      "wind": 10,
-     "gust": 20,
+     "gust": 21,
      "rain": 2,
      "temp": 39,
      "sources": 4,
@@ -1161,7 +1161,7 @@
     {
      "t": "2027-01-03T19:00:00+00:00",
      "wind": 9,
-     "gust": 20,
+     "gust": 21,
      "rain": 1,
      "temp": 39,
      "sources": 4,
@@ -1169,8 +1169,8 @@
     },
     {
      "t": "2027-01-03T20:00:00+00:00",
-     "wind": 8,
-     "gust": 19,
+     "wind": 9,
+     "gust": 22,
      "rain": 1,
      "temp": 39,
      "sources": 4,
@@ -1178,8 +1178,8 @@
     },
     {
      "t": "2027-01-03T21:00:00+00:00",
-     "wind": 7,
-     "gust": 18,
+     "wind": 8,
+     "gust": 22,
      "rain": 1,
      "temp": 39,
      "sources": 4,
@@ -1209,7 +1209,7 @@
    },
    "changes": {
     "summary": [
-     "Wind steady since Mon, about 8 mph",
+     "Wind steady since Mon, about 9 mph",
      "Rain chance steady since Mon, about 2%"
     ],
     "events": []
@@ -1221,8 +1221,8 @@
      "text": "Nothing here should change a fantasy lineup or a prop. Play it as a normal game."
     }
    ],
-   "impact": "None",
-   "impact_score": 0
+   "impact": "Watch",
+   "impact_score": 1
   },
   {
    "rot": 413,
@@ -1235,13 +1235,13 @@
    "slate_order": 1,
    "place": "Nissan Stadium, Nashville, Tennessee",
    "open_sides": false,
-   "wind": 9,
+   "wind": 8,
    "wind_hi": 9,
-   "gust": 21,
+   "gust": 20,
    "gust_max": 21,
-   "dir": "SE",
-   "temp": 57,
-   "temp_lo": 52,
+   "dir": "SSE",
+   "temp": 58,
+   "temp_lo": 53,
    "temp_hi": 63,
    "rain": 5,
    "precip_in": 0.0,
@@ -1249,8 +1249,8 @@
    "flags": [],
    "forecasts": 4,
    "forecast_winds": [
-    6,
-    8,
+    7,
+    7,
     10,
     10
    ],
@@ -1265,20 +1265,20 @@
      "sources": 4,
      "wind": 8,
      "wind_hi": 8,
-     "gust": 17,
-     "dir": "SE",
-     "dir_deg": 141,
-     "temp": 57,
+     "gust": 16,
+     "dir": "SSE",
+     "dir_deg": 151,
+     "temp": 59,
      "rain": 5,
      "precip_in": 0.0,
      "snow": false,
-     "text": "57\u00b0F. Dry.",
+     "text": "59\u00b0F. Dry.",
      "field": {
       "kind": "down",
       "text": "Down the field toward the NNW end zone",
       "end": "NNW",
       "along": 8,
-      "across": 2
+      "across": 1
      },
      "clock": "1:00 PM to 1:45 PM"
     },
@@ -1287,22 +1287,22 @@
      "start": "2027-01-03T18:45:00+00:00",
      "end": "2027-01-03T19:30:00+00:00",
      "sources": 4,
-     "wind": 9,
-     "wind_hi": 9,
-     "gust": 20,
-     "dir": "SE",
-     "dir_deg": 141,
-     "temp": 57,
+     "wind": 8,
+     "wind_hi": 8,
+     "gust": 18,
+     "dir": "SSE",
+     "dir_deg": 152,
+     "temp": 58,
      "rain": 5,
      "precip_in": 0.0,
      "snow": false,
-     "text": "57\u00b0F. Dry.",
+     "text": "58\u00b0F. Dry.",
      "field": {
       "kind": "down",
       "text": "Down the field toward the NNW end zone",
       "end": "NNW",
-      "along": 9,
-      "across": 2
+      "along": 8,
+      "across": 1
      },
      "clock": "1:45 PM to 2:30 PM"
     },
@@ -1311,22 +1311,22 @@
      "start": "2027-01-03T19:50:00+00:00",
      "end": "2027-01-03T20:35:00+00:00",
      "sources": 4,
-     "wind": 9,
+     "wind": 8,
      "wind_hi": 9,
      "gust": 20,
-     "dir": "SE",
-     "dir_deg": 145,
-     "temp": 57,
+     "dir": "SSE",
+     "dir_deg": 153,
+     "temp": 58,
      "rain": 5,
      "precip_in": 0.0,
      "snow": false,
-     "text": "57\u00b0F. Dry.",
+     "text": "58\u00b0F. Dry.",
      "field": {
       "kind": "down",
       "text": "Down the field toward the NNW end zone",
       "end": "NNW",
-      "along": 9,
-      "across": 2
+      "along": 8,
+      "across": 0
      },
      "clock": "2:50 PM to 3:35 PM"
     },
@@ -1337,20 +1337,20 @@
      "sources": 4,
      "wind": 9,
      "wind_hi": 9,
-     "gust": 21,
-     "dir": "SE",
-     "dir_deg": 145,
-     "temp": 57,
+     "gust": 20,
+     "dir": "SSE",
+     "dir_deg": 148,
+     "temp": 58,
      "rain": 5,
      "precip_in": 0.0,
      "snow": false,
-     "text": "57\u00b0F. Dry.",
+     "text": "58\u00b0F. Dry.",
      "field": {
       "kind": "down",
       "text": "Down the field toward the NNW end zone",
       "end": "NNW",
       "along": 9,
-      "across": 2
+      "across": 1
      },
      "clock": "3:35 PM to 4:20 PM"
     }
@@ -1363,18 +1363,18 @@
     {
      "t": "2027-01-03T18:00:00+00:00",
      "wind": 8,
-     "gust": 17,
+     "gust": 16,
      "rain": 5,
-     "temp": 57,
+     "temp": 59,
      "sources": 4,
      "label": "1 PM"
     },
     {
      "t": "2027-01-03T19:00:00+00:00",
-     "wind": 9,
-     "gust": 20,
+     "wind": 8,
+     "gust": 18,
      "rain": 5,
-     "temp": 57,
+     "temp": 58,
      "sources": 4,
      "label": "2 PM"
     },
@@ -1390,9 +1390,9 @@
     {
      "t": "2027-01-03T21:00:00+00:00",
      "wind": 9,
-     "gust": 21,
+     "gust": 20,
      "rain": 5,
-     "temp": 57,
+     "temp": 58,
      "sources": 4,
      "label": "4 PM"
     }
@@ -1420,7 +1420,7 @@
    },
    "changes": {
     "summary": [
-     "Wind steady since Mon, about 9 mph",
+     "Wind steady since Mon, about 8 mph",
      "Rain chance steady since Mon, about 5%"
     ],
     "events": []
@@ -1432,8 +1432,8 @@
      "text": "Nothing here should change a fantasy lineup or a prop. Play it as a normal game."
     }
    ],
-   "impact": "Watch",
-   "impact_score": 1
+   "impact": "None",
+   "impact_score": 0
   },
   {
    "rot": 417,
@@ -1446,9 +1446,9 @@
    "slate_order": 1,
    "place": "Hard Rock Stadium, Miami Gardens, Florida",
    "open_sides": false,
-   "wind": 9,
+   "wind": 8,
    "wind_hi": 9,
-   "gust": 11,
+   "gust": 10,
    "gust_max": 12,
    "dir": "ENE",
    "temp": 73,
@@ -1460,12 +1460,12 @@
    "flags": [],
    "forecasts": 4,
    "forecast_winds": [
-    4,
+    5,
     8,
     9,
-    11
+    9
    ],
-   "agreement": "forecasts differ a little",
+   "agreement": "forecasts agree",
    "img": "img/MIA.jpg",
    "img_across_m": 420,
    "quarters": [
@@ -1478,30 +1478,7 @@
      "wind_hi": 8,
      "gust": 10,
      "dir": "ENE",
-     "dir_deg": 59,
-     "temp": 74,
-     "rain": 1,
-     "precip_in": 0.0,
-     "snow": false,
-     "text": "74\u00b0F. Dry.",
-     "field": {
-      "kind": "cross",
-      "text": "Crosswind, sideline to sideline",
-      "along": 4,
-      "across": 7
-     },
-     "clock": "1:00 PM to 1:45 PM"
-    },
-    {
-     "label": "2nd quarter",
-     "start": "2027-01-03T18:45:00+00:00",
-     "end": "2027-01-03T19:30:00+00:00",
-     "sources": 4,
-     "wind": 9,
-     "wind_hi": 9,
-     "gust": 10,
-     "dir": "ENE",
-     "dir_deg": 66,
+     "dir_deg": 74,
      "temp": 73,
      "rain": 1,
      "precip_in": 0.0,
@@ -1512,7 +1489,31 @@
       "text": "Diagonal toward the WNW end zone",
       "end": "WNW",
       "along": 5,
-      "across": 7
+      "across": 6
+     },
+     "clock": "1:00 PM to 1:45 PM"
+    },
+    {
+     "label": "2nd quarter",
+     "start": "2027-01-03T18:45:00+00:00",
+     "end": "2027-01-03T19:30:00+00:00",
+     "sources": 4,
+     "wind": 8,
+     "wind_hi": 9,
+     "gust": 10,
+     "dir": "ENE",
+     "dir_deg": 77,
+     "temp": 73,
+     "rain": 1,
+     "precip_in": 0.0,
+     "snow": false,
+     "text": "73\u00b0F. Dry.",
+     "field": {
+      "kind": "diagonal",
+      "text": "Diagonal toward the WNW end zone",
+      "end": "WNW",
+      "along": 6,
+      "across": 6
      },
      "clock": "1:45 PM to 2:30 PM"
     },
@@ -1525,7 +1526,7 @@
      "wind_hi": 9,
      "gust": 10,
      "dir": "ENE",
-     "dir_deg": 67,
+     "dir_deg": 74,
      "temp": 73,
      "rain": 1,
      "precip_in": 0.0,
@@ -1535,7 +1536,7 @@
       "kind": "diagonal",
       "text": "Diagonal toward the WNW end zone",
       "end": "WNW",
-      "along": 5,
+      "along": 6,
       "across": 7
      },
      "clock": "2:50 PM to 3:35 PM"
@@ -1545,11 +1546,11 @@
      "start": "2027-01-03T20:35:00+00:00",
      "end": "2027-01-03T21:20:00+00:00",
      "sources": 4,
-     "wind": 9,
+     "wind": 8,
      "wind_hi": 9,
-     "gust": 11,
+     "gust": 10,
      "dir": "ENE",
-     "dir_deg": 67,
+     "dir_deg": 70,
      "temp": 73,
      "rain": 1,
      "precip_in": 0.0,
@@ -1560,7 +1561,7 @@
       "text": "Diagonal toward the WNW end zone",
       "end": "WNW",
       "along": 5,
-      "across": 7
+      "across": 6
      },
      "clock": "3:35 PM to 4:20 PM"
     }
@@ -1575,7 +1576,7 @@
      "wind": 8,
      "gust": 10,
      "rain": 1,
-     "temp": 74,
+     "temp": 73,
      "sources": 4,
      "label": "1 PM"
     },
@@ -1599,8 +1600,8 @@
     },
     {
      "t": "2027-01-03T21:00:00+00:00",
-     "wind": 9,
-     "gust": 11,
+     "wind": 8,
+     "gust": 10,
      "rain": 1,
      "temp": 73,
      "sources": 4,
@@ -1630,7 +1631,7 @@
    },
    "changes": {
     "summary": [
-     "Wind steady since Mon, about 9 mph",
+     "Wind steady since Mon, about 8 mph",
      "Rain chance steady since Mon, about 1%"
     ],
     "events": []
@@ -1642,8 +1643,8 @@
      "text": "Nothing here should change a fantasy lineup or a prop. Play it as a normal game."
     }
    ],
-   "impact": "Watch",
-   "impact_score": 1
+   "impact": "None",
+   "impact_score": 0
   },
   {
    "rot": 419,
@@ -1656,8 +1657,8 @@
    "slate_order": 1,
    "place": "Huntington Bank Field, Cleveland, Ohio",
    "open_sides": false,
-   "wind": 8,
-   "wind_hi": 9,
+   "wind": 7,
+   "wind_hi": 8,
    "gust": 13,
    "gust_max": 14,
    "dir": "ENE",
@@ -1670,7 +1671,7 @@
    "flags": [],
    "forecasts": 4,
    "forecast_winds": [
-    5,
+    4,
     7,
     8,
     10
@@ -1687,8 +1688,8 @@
      "wind": 7,
      "wind_hi": 7,
      "gust": 11,
-     "dir": "E",
-     "dir_deg": 82,
+     "dir": "ENE",
+     "dir_deg": 78,
      "temp": 40,
      "rain": 0,
      "precip_in": 0.0,
@@ -1709,10 +1710,10 @@
      "end": "2027-01-03T19:30:00+00:00",
      "sources": 4,
      "wind": 7,
-     "wind_hi": 8,
+     "wind_hi": 7,
      "gust": 12,
      "dir": "ENE",
-     "dir_deg": 77,
+     "dir_deg": 76,
      "temp": 40,
      "rain": 0,
      "precip_in": 0.0,
@@ -1723,7 +1724,7 @@
       "text": "Down the field toward the SW end zone",
       "end": "SW",
       "along": 7,
-      "across": 3
+      "across": 2
      },
      "clock": "1:45 PM to 2:30 PM"
     },
@@ -1734,9 +1735,9 @@
      "sources": 4,
      "wind": 8,
      "wind_hi": 8,
-     "gust": 13,
+     "gust": 12,
      "dir": "ENE",
-     "dir_deg": 77,
+     "dir_deg": 75,
      "temp": 40,
      "rain": 0,
      "precip_in": 0.0,
@@ -1746,7 +1747,7 @@
       "kind": "down",
       "text": "Down the field toward the SW end zone",
       "end": "SW",
-      "along": 7,
+      "along": 8,
       "across": 3
      },
      "clock": "2:50 PM to 3:35 PM"
@@ -1757,10 +1758,10 @@
      "end": "2027-01-03T21:20:00+00:00",
      "sources": 4,
      "wind": 8,
-     "wind_hi": 9,
+     "wind_hi": 8,
      "gust": 13,
-     "dir": "E",
-     "dir_deg": 79,
+     "dir": "ENE",
+     "dir_deg": 76,
      "temp": 41,
      "rain": 0,
      "precip_in": 0.0,
@@ -1770,14 +1771,14 @@
       "kind": "down",
       "text": "Down the field toward the SW end zone",
       "end": "SW",
-      "along": 7,
+      "along": 8,
       "across": 3
      },
      "clock": "3:35 PM to 4:20 PM"
     }
    ],
    "field_bearing": 56,
-   "field_note": "The field runs NE to SW.",
+   "field_note": "The field runs NE to SW. With the wind blowing along the field, one offense has it at its back and the other throws and kicks into it, and they swap every quarter.",
    "kick_note": null,
    "venue_note": null,
    "hourly": [
@@ -1792,7 +1793,7 @@
     },
     {
      "t": "2027-01-03T19:00:00+00:00",
-     "wind": 8,
+     "wind": 7,
      "gust": 12,
      "rain": 0,
      "temp": 40,
@@ -1802,7 +1803,7 @@
     {
      "t": "2027-01-03T20:00:00+00:00",
      "wind": 8,
-     "gust": 13,
+     "gust": 12,
      "rain": 0,
      "temp": 41,
      "sources": 4,
@@ -1841,7 +1842,7 @@
    },
    "changes": {
     "summary": [
-     "Wind steady since Mon, about 8 mph",
+     "Wind steady since Mon, about 7 mph",
      "Rain chance steady since Mon, about 0%"
     ],
     "events": []
@@ -1882,8 +1883,8 @@
    "forecasts": 4,
    "forecast_winds": [
     3,
+    3,
     4,
-    5,
     5
    ],
    "agreement": "forecasts agree",
@@ -1899,7 +1900,7 @@
      "wind_hi": 4,
      "gust": 7,
      "dir": "NE",
-     "dir_deg": 46,
+     "dir_deg": 53,
      "temp": 48,
      "rain": 0,
      "precip_in": 0.0,
@@ -1922,12 +1923,12 @@
      "wind_hi": 4,
      "gust": 7,
      "dir": "NE",
-     "dir_deg": 49,
-     "temp": 48,
+     "dir_deg": 52,
+     "temp": 49,
      "rain": 0,
      "precip_in": 0.0,
      "snow": false,
-     "text": "48\u00b0F. Dry.",
+     "text": "49\u00b0F. Dry.",
      "field": {
       "kind": "light",
       "text": "Too light to matter",
@@ -1945,7 +1946,7 @@
      "wind_hi": 4,
      "gust": 7,
      "dir": "NE",
-     "dir_deg": 49,
+     "dir_deg": 51,
      "temp": 49,
      "rain": 0,
      "precip_in": 0.0,
@@ -1968,7 +1969,7 @@
      "wind_hi": 4,
      "gust": 7,
      "dir": "NE",
-     "dir_deg": 50,
+     "dir_deg": 51,
      "temp": 49,
      "rain": 0,
      "precip_in": 0.0,
@@ -2079,10 +2080,10 @@
    "gust": 35,
    "gust_max": 36,
    "dir": "ESE",
-   "temp": 41,
-   "temp_lo": 36,
+   "temp": 42,
+   "temp_lo": 37,
    "temp_hi": 46,
-   "rain": 14,
+   "rain": 12,
    "precip_in": 0.0,
    "snow": false,
    "flags": [
@@ -2106,7 +2107,7 @@
      "sources": 4,
      "wind": 14,
      "wind_hi": 14,
-     "gust": 30,
+     "gust": 29,
      "dir": "ESE",
      "dir_deg": 118,
      "temp": 42,
@@ -2130,7 +2131,7 @@
      "sources": 4,
      "wind": 14,
      "wind_hi": 14,
-     "gust": 30,
+     "gust": 29,
      "dir": "ESE",
      "dir_deg": 119,
      "temp": 42,
@@ -2154,14 +2155,14 @@
      "sources": 4,
      "wind": 14,
      "wind_hi": 14,
-     "gust": 32,
+     "gust": 31,
      "dir": "ESE",
      "dir_deg": 118,
-     "temp": 41,
+     "temp": 42,
      "rain": 9,
      "precip_in": 0.0,
      "snow": false,
-     "text": "41\u00b0F, feels like 33\u00b0F. Dry.",
+     "text": "42\u00b0F, feels like 35\u00b0F. Dry.",
      "field": {
       "kind": "diagonal",
       "text": "Diagonal toward the N end zone",
@@ -2178,11 +2179,11 @@
      "sources": 4,
      "wind": 15,
      "wind_hi": 15,
-     "gust": 34,
+     "gust": 33,
      "dir": "ESE",
      "dir_deg": 119,
      "temp": 41,
-     "rain": 14,
+     "rain": 12,
      "precip_in": 0.0,
      "snow": false,
      "text": "41\u00b0F, feels like 33\u00b0F. Dry.",
@@ -2204,7 +2205,7 @@
     {
      "t": "2027-01-03T21:25:00+00:00",
      "wind": 14,
-     "gust": 30,
+     "gust": 29,
      "rain": 9,
      "temp": 42,
      "sources": 4,
@@ -2213,17 +2214,17 @@
     {
      "t": "2027-01-03T22:25:00+00:00",
      "wind": 14,
-     "gust": 32,
+     "gust": 31,
      "rain": 9,
-     "temp": 41,
+     "temp": 42,
      "sources": 4,
      "label": "5 PM"
     },
     {
      "t": "2027-01-03T23:25:00+00:00",
      "wind": 14,
-     "gust": 34,
-     "rain": 14,
+     "gust": 33,
+     "rain": 12,
      "temp": 41,
      "sources": 4,
      "label": "6 PM"
@@ -2232,8 +2233,8 @@
      "t": "2027-01-04T00:25:00+00:00",
      "wind": 15,
      "gust": 35,
-     "rain": 14,
-     "temp": 40,
+     "rain": 12,
+     "temp": 41,
      "sources": 4,
      "label": "7 PM"
     }
@@ -2282,12 +2283,12 @@
    "place": "Levi\u2019s Stadium, Santa Clara, California",
    "open_sides": false,
    "wind": 8,
-   "wind_hi": 11,
-   "gust": 18,
+   "wind_hi": 10,
+   "gust": 15,
    "gust_max": 25,
    "dir": "S",
-   "temp": 54,
-   "temp_lo": 49,
+   "temp": 55,
+   "temp_lo": 48,
    "temp_hi": 57,
    "rain": 90,
    "precip_in": 0.06,
@@ -2297,7 +2298,7 @@
    ],
    "forecasts": 4,
    "forecast_winds": [
-    4,
+    2,
     6,
     10,
     14
@@ -2312,58 +2313,10 @@
      "end": "2027-01-03T22:10:00+00:00",
      "sources": 4,
      "wind": 10,
-     "wind_hi": 11,
-     "gust": 18,
-     "dir": "SSE",
-     "dir_deg": 157,
-     "temp": 54,
-     "rain": 90,
-     "precip_in": 0.01,
-     "snow": false,
-     "text": "54\u00b0F. Rain likely (90 percent, little if any).",
-     "field": {
-      "kind": "down",
-      "text": "Down the field toward the NNW end zone",
-      "end": "NNW",
-      "along": 10,
-      "across": 1
-     },
-     "clock": "4:25 PM to 5:10 PM"
-    },
-    {
-     "label": "2nd quarter",
-     "start": "2027-01-03T22:10:00+00:00",
-     "end": "2027-01-03T22:55:00+00:00",
-     "sources": 4,
-     "wind": 9,
-     "wind_hi": 9,
-     "gust": 16,
-     "dir": "SSE",
-     "dir_deg": 154,
-     "temp": 54,
-     "rain": 90,
-     "precip_in": 0.01,
-     "snow": false,
-     "text": "54\u00b0F. Rain likely (90 percent, little if any).",
-     "field": {
-      "kind": "down",
-      "text": "Down the field toward the NNW end zone",
-      "end": "NNW",
-      "along": 9,
-      "across": 0
-     },
-     "clock": "5:10 PM to 5:55 PM"
-    },
-    {
-     "label": "3rd quarter",
-     "start": "2027-01-03T23:15:00+00:00",
-     "end": "2027-01-04T00:00:00+00:00",
-     "sources": 4,
-     "wind": 8,
-     "wind_hi": 8,
-     "gust": 13,
-     "dir": "SSE",
-     "dir_deg": 156,
+     "wind_hi": 10,
+     "gust": 15,
+     "dir": "S",
+     "dir_deg": 169,
      "temp": 55,
      "rain": 90,
      "precip_in": 0.01,
@@ -2373,8 +2326,56 @@
       "kind": "down",
       "text": "Down the field toward the NNW end zone",
       "end": "NNW",
-      "along": 8,
-      "across": 1
+      "along": 10,
+      "across": 3
+     },
+     "clock": "4:25 PM to 5:10 PM"
+    },
+    {
+     "label": "2nd quarter",
+     "start": "2027-01-03T22:10:00+00:00",
+     "end": "2027-01-03T22:55:00+00:00",
+     "sources": 4,
+     "wind": 10,
+     "wind_hi": 10,
+     "gust": 14,
+     "dir": "S",
+     "dir_deg": 169,
+     "temp": 55,
+     "rain": 90,
+     "precip_in": 0.01,
+     "snow": false,
+     "text": "55\u00b0F. Rain likely (90 percent, little if any).",
+     "field": {
+      "kind": "down",
+      "text": "Down the field toward the NNW end zone",
+      "end": "NNW",
+      "along": 10,
+      "across": 3
+     },
+     "clock": "5:10 PM to 5:55 PM"
+    },
+    {
+     "label": "3rd quarter",
+     "start": "2027-01-03T23:15:00+00:00",
+     "end": "2027-01-04T00:00:00+00:00",
+     "sources": 4,
+     "wind": 9,
+     "wind_hi": 9,
+     "gust": 13,
+     "dir": "S",
+     "dir_deg": 187,
+     "temp": 55,
+     "rain": 90,
+     "precip_in": 0.01,
+     "snow": false,
+     "text": "55\u00b0F. Rain likely (90 percent, little if any).",
+     "field": {
+      "kind": "diagonal",
+      "text": "Diagonal toward the NNW end zone",
+      "end": "NNW",
+      "along": 7,
+      "across": 5
      },
      "clock": "6:15 PM to 7:00 PM"
     },
@@ -2383,22 +2384,22 @@
      "start": "2027-01-04T00:00:00+00:00",
      "end": "2027-01-04T00:45:00+00:00",
      "sources": 4,
-     "wind": 5,
-     "wind_hi": 5,
+     "wind": 6,
+     "wind_hi": 6,
      "gust": 11,
      "dir": "SSW",
-     "dir_deg": 204,
-     "temp": 55,
+     "dir_deg": 212,
+     "temp": 56,
      "rain": 49,
      "precip_in": 0.0,
      "snow": false,
-     "text": "55\u00b0F. Rain possible (49 percent, little if any).",
+     "text": "56\u00b0F. Rain possible (49 percent, little if any).",
      "field": {
       "kind": "diagonal",
       "text": "Diagonal toward the NNW end zone",
       "end": "NNW",
       "along": 3,
-      "across": 4
+      "across": 5
      },
      "clock": "7:00 PM to 7:45 PM"
     }
@@ -2411,16 +2412,16 @@
     {
      "t": "2027-01-03T21:25:00+00:00",
      "wind": 10,
-     "gust": 18,
+     "gust": 15,
      "rain": 90,
-     "temp": 54,
+     "temp": 55,
      "sources": 4,
      "label": "4 PM"
     },
     {
      "t": "2027-01-03T22:25:00+00:00",
      "wind": 9,
-     "gust": 16,
+     "gust": 14,
      "rain": 90,
      "temp": 55,
      "sources": 4,
@@ -2428,7 +2429,7 @@
     },
     {
      "t": "2027-01-03T23:25:00+00:00",
-     "wind": 7,
+     "wind": 8,
      "gust": 13,
      "rain": 90,
      "temp": 55,
@@ -2483,26 +2484,27 @@
    "slate_order": 3,
    "place": "Lambeau Field, Green Bay, Wisconsin",
    "open_sides": false,
-   "wind": 13,
-   "wind_hi": 13,
-   "gust": 33,
-   "gust_max": 36,
+   "wind": 14,
+   "wind_hi": 14,
+   "gust": 32,
+   "gust_max": 34,
    "dir": "SE",
    "temp": 40,
    "temp_lo": 37,
    "temp_hi": 43,
-   "rain": 33,
+   "rain": 45,
    "precip_in": 0.01,
    "snow": false,
    "flags": [
-    "Wind"
+    "Wind",
+    "Rain"
    ],
    "forecasts": 4,
    "forecast_winds": [
     10,
-    10,
+    14,
     15,
-    18
+    16
    ],
    "agreement": "forecasts differ a little",
    "img": "img/GB.jpg",
@@ -2513,22 +2515,22 @@
      "start": "2027-01-05T01:15:00+00:00",
      "end": "2027-01-05T02:00:00+00:00",
      "sources": 4,
-     "wind": 13,
-     "wind_hi": 13,
-     "gust": 33,
+     "wind": 14,
+     "wind_hi": 14,
+     "gust": 32,
      "dir": "SE",
-     "dir_deg": 140,
+     "dir_deg": 139,
      "temp": 40,
-     "rain": 33,
+     "rain": 45,
      "precip_in": 0.0,
      "snow": false,
-     "text": "40\u00b0F, feels like 32\u00b0F. A slight chance of rain (33 percent, little if any).",
+     "text": "40\u00b0F, feels like 32\u00b0F. Rain possible (45 percent, little if any).",
      "field": {
       "kind": "diagonal",
       "text": "Diagonal toward the N end zone",
       "end": "N",
-      "along": 10,
-      "across": 8
+      "along": 11,
+      "across": 9
      },
      "clock": "8:15 PM to 9:00 PM"
     },
@@ -2537,22 +2539,22 @@
      "start": "2027-01-05T02:00:00+00:00",
      "end": "2027-01-05T02:45:00+00:00",
      "sources": 4,
-     "wind": 13,
-     "wind_hi": 13,
-     "gust": 33,
+     "wind": 14,
+     "wind_hi": 14,
+     "gust": 32,
      "dir": "SE",
-     "dir_deg": 141,
+     "dir_deg": 140,
      "temp": 40,
-     "rain": 33,
+     "rain": 45,
      "precip_in": 0.0,
      "snow": false,
-     "text": "40\u00b0F, feels like 32\u00b0F. A slight chance of rain (33 percent, little if any).",
+     "text": "40\u00b0F, feels like 32\u00b0F. Rain possible (45 percent, little if any).",
      "field": {
       "kind": "diagonal",
       "text": "Diagonal toward the N end zone",
       "end": "N",
-      "along": 10,
-      "across": 8
+      "along": 11,
+      "across": 9
      },
      "clock": "9:00 PM to 9:45 PM"
     },
@@ -2561,22 +2563,22 @@
      "start": "2027-01-05T03:05:00+00:00",
      "end": "2027-01-05T03:50:00+00:00",
      "sources": 4,
-     "wind": 13,
-     "wind_hi": 13,
-     "gust": 33,
+     "wind": 14,
+     "wind_hi": 14,
+     "gust": 31,
      "dir": "SE",
-     "dir_deg": 142,
+     "dir_deg": 140,
      "temp": 40,
-     "rain": 33,
+     "rain": 45,
      "precip_in": 0.0,
      "snow": false,
-     "text": "40\u00b0F, feels like 32\u00b0F. A slight chance of rain (33 percent, little if any).",
+     "text": "40\u00b0F, feels like 32\u00b0F. Rain possible (45 percent, little if any).",
      "field": {
       "kind": "diagonal",
       "text": "Diagonal toward the N end zone",
       "end": "N",
-      "along": 10,
-      "across": 8
+      "along": 11,
+      "across": 9
      },
      "clock": "10:05 PM to 10:50 PM"
     },
@@ -2585,22 +2587,22 @@
      "start": "2027-01-05T03:50:00+00:00",
      "end": "2027-01-05T04:35:00+00:00",
      "sources": 4,
-     "wind": 13,
-     "wind_hi": 13,
-     "gust": 33,
+     "wind": 14,
+     "wind_hi": 14,
+     "gust": 31,
      "dir": "SE",
      "dir_deg": 141,
      "temp": 40,
-     "rain": 33,
+     "rain": 45,
      "precip_in": 0.0,
      "snow": false,
-     "text": "40\u00b0F, feels like 32\u00b0F. A slight chance of rain (33 percent, little if any).",
+     "text": "40\u00b0F, feels like 32\u00b0F. Rain possible (45 percent, little if any).",
      "field": {
       "kind": "diagonal",
       "text": "Diagonal toward the N end zone",
       "end": "N",
-      "along": 10,
-      "across": 8
+      "along": 11,
+      "across": 9
      },
      "clock": "10:50 PM to 11:35 PM"
     }
@@ -2612,36 +2614,36 @@
    "hourly": [
     {
      "t": "2027-01-05T01:15:00+00:00",
-     "wind": 13,
-     "gust": 33,
-     "rain": 33,
+     "wind": 14,
+     "gust": 32,
+     "rain": 45,
      "temp": 40,
      "sources": 4,
      "label": "8 PM"
     },
     {
      "t": "2027-01-05T02:15:00+00:00",
-     "wind": 13,
-     "gust": 33,
-     "rain": 33,
+     "wind": 14,
+     "gust": 32,
+     "rain": 45,
      "temp": 40,
      "sources": 4,
      "label": "9 PM"
     },
     {
      "t": "2027-01-05T03:15:00+00:00",
-     "wind": 13,
-     "gust": 33,
-     "rain": 33,
+     "wind": 14,
+     "gust": 31,
+     "rain": 45,
      "temp": 40,
      "sources": 4,
      "label": "10 PM"
     },
     {
      "t": "2027-01-05T04:15:00+00:00",
-     "wind": 12,
-     "gust": 32,
-     "rain": 33,
+     "wind": 14,
+     "gust": 30,
+     "rain": 45,
      "temp": 40,
      "sources": 4,
      "label": "11 PM"
@@ -2676,13 +2678,18 @@
      "text": "The wind runs along the field, so deep throws and kicks into it are the hardest. The side facing it changes every quarter."
     },
     {
+     "icon": "\ud83c\udf27\ufe0f",
+     "head": "Rain",
+     "text": "Passing production runs about 12 to 15 percent lower in rain. Passing yards and receiving props are the most exposed."
+    },
+    {
      "icon": "\ud83d\udcc9",
      "head": "Market",
      "text": "The total is already down 3 since it reopened, so the market has moved on this weather."
     }
    ],
-   "impact": "Factor",
-   "impact_score": 2
+   "impact": "Big",
+   "impact_score": 3
   }
  ],
  "roofed": [
@@ -2721,6 +2728,17 @@
   }
  ],
  "alerts": [
+  {
+   "time": "2026-12-31T03:10:03.951896+00:00",
+   "rot": 431,
+   "game": "Houston Texans at Green Bay Packers",
+   "kickoff": "2027-01-04T20:15:00-05:00",
+   "kickoff_label": "Mon 01/04 8:15 PM ET",
+   "kind": "added",
+   "tag": "Rain",
+   "text": "Rain tag added for Houston Texans at Green Bay Packers (chance 45%, was 33%)",
+   "id": "431-added-Rain-2026-12-31T03:10"
+  },
   {
    "time": "2026-12-30T21:10:02.751030+00:00",
    "rot": 431,
