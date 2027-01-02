@@ -1,5 +1,16 @@
 [
  {
+  "time": "2027-01-02T15:10:03.798383+00:00",
+  "rot": 411,
+  "game": "Minnesota Vikings at New York Jets",
+  "kickoff": "2027-01-03T13:00:00-05:00",
+  "kickoff_label": "Sun 01/03 1:00 PM ET",
+  "kind": "dropped",
+  "tag": "Wind",
+  "text": "Wind tag dropped for Minnesota Vikings at New York Jets (wind 11 mph, was 12)",
+  "id": "411-dropped-Wind-2027-01-02T15:10"
+ },
+ {
   "time": "2027-01-02T09:10:03.111179+00:00",
   "rot": 411,
   "game": "Minnesota Vikings at New York Jets",
