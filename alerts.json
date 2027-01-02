@@ -1,5 +1,16 @@
 [
  {
+  "time": "2027-01-02T09:10:03.111179+00:00",
+  "rot": 411,
+  "game": "Minnesota Vikings at New York Jets",
+  "kickoff": "2027-01-03T13:00:00-05:00",
+  "kickoff_label": "Sun 01/03 1:00 PM ET",
+  "kind": "added",
+  "tag": "Wind",
+  "text": "Wind tag added for Minnesota Vikings at New York Jets (wind 12 mph, was 11)",
+  "id": "411-added-Wind-2027-01-02T09:10"
+ },
+ {
   "time": "2027-01-02T06:10:03.115165+00:00",
   "rot": 429,
   "game": "Philadelphia Eagles at San Francisco 49ers",
